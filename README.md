@@ -4,6 +4,24 @@ Convert Wikipedia into one enriched, article-level Parquet dataset per language.
 One workflow, one argument (the language prefix). Source text is preserved; the
 feature pass never removes articles.
 
+## Download and cite
+
+Browse the existing language editions and their article-embedding benchmarks:
+
+- [Kaggle — full-size Wikipedia corpora](https://www.kaggle.com/code/ffatty/plaintextwikipedia-full-size-editions)
+- [Kaggle — compact Wikipedia corpora](https://www.kaggle.com/code/ffatty/plaintextwikipedia-compact-editions)
+- [Hugging Face — datasets maintained by ffatty](https://huggingface.co/ffatty)
+- [Kaggle — maintainer profile](https://www.kaggle.com/ffatty)
+
+The catalogs link to individual editions and completed CPU-trained, article-aware
+subword embedding models. These experimental models are separate from the
+180-dimensional CBOW vectors distributed inside the enriched datasets.
+
+When citing a corpus, include the individual dataset URL, release version or
+revision, and access date. Credit the original Wikimedia contributors and
+observe the applicable attribution and share-alike terms. Kaggle dataset
+descriptions include edition-specific BibTeX.
+
 ## Output
 
 Each language build produces a verified bundle of **three files**:
