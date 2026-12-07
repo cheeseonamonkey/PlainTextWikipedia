@@ -1,0 +1,12 @@
+{
+  "title": "PlainTextWikipedia",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Huso, Alexander",
+      "orcid": "0009-0005-9369-1297"
+    }
+  ],
+  "keywords": ["wikipedia", "plain text", "corpus", "parquet", "nlp", "text corpus", "dataset"],
+  "access_right": "open"
+}
