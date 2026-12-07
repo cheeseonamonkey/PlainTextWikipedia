@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or the datasets it produces, please cite it as below."
+title: "PlainTextWikipedia"
+authors:
+  - family-names: "Huso"
+    given-names: "Alexander"
+    orcid: "https://orcid.org/0009-0005-9369-1297"
+repository-code: "https://github.com/cheeseonamonkey/PlainTextWikipedia"
+license: MIT
+keywords:
+  - wikipedia
+  - plain text
+  - corpus
+  - parquet
+  - nlp
+  - dataset
