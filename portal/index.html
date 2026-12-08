@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Text Wikipedia — All Languages</title>
+<meta name="description" content="Portal linking every Plain Text Wikipedia dataset edition on Hugging Face, Kaggle and Zenodo, with composing across language, article, format/source and operations.">
+<style>
+body{font-family:system-ui,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;line-height:1.45}
+a{color:#0645ad} table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #ddd;padding:.35rem .5rem;text-align:left;vertical-align:top}
+input[type=search],select{padding:.4rem;font-size:1rem} .muted{color:#666}
+#compose{border:1px solid #ccc;border-radius:8px;padding:1rem;margin:1.5rem 0;background:#fafafa}
+textarea{width:100%;min-height:140px;font-family:ui-monospace,monospace} button{padding:.45rem .9rem;margin-right:.5rem;cursor:pointer}
+.checkset{max-height:260px;overflow:auto;border:1px solid #ddd;border-radius:6px;padding:.6rem;margin:.6rem 0;background:#fff}
+.checkset label{display:block;padding:.12rem 0}
+#dimSummary{font-weight:600}
+.normloss{margin:.4rem 0;padding:.5rem .7rem;border:1px solid #ddd;border-radius:6px;background:#fff}
+.normwarn{border:2px solid #c0392b;background:#fdf0ef;color:#7b1a10;font-weight:600;padding:.5rem .7rem;border-radius:6px;margin:.4rem 0}
+@media (prefers-color-scheme:dark){.normloss{background:#151515}.normwarn{background:#2a100d;color:#ffb3a7}}
+fieldset{border:1px solid #ddd;border-radius:6px;margin:.6rem 0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}#compose{background:#1a1a1a}th,td,fieldset,.fieldset{border-color:#333}.checkset{background:#151515;border-color:#333}}
+</style></head><body>
+<h1>Plain Text Wikipedia</h1>
+<p>Every language edition, linked across Hugging Face, Kaggle and Zenodo. This portal is a consolidated skeleton: all 218 languages live in one <code>registry.json</code> and their full data manifests in one <code>manifests.json</code>; each language's page is rendered in the browser at <code>#/lang/&lt;key&gt;</code>. Packaged dataset chunks are not stored in this skeleton — manifests describe them and link their sources.</p>
+<p id="counts" class="muted">Loading registry…</p>
+<p id="liveStatus" class="muted">Live status: static registry data (live Hugging Face refresh not run yet).</p>
+<div id="discoveries"></div>
+
+<section id="compose">
+<h2>Compose a bundle</h2>
+<p>Composing is a selection across dimensions, plus basic filter operations.
+Use the select box to switch which checkbox set is shown — selections in the
+other sets are preserved while hidden.</p>
+
+<p><label for="dimSelect"><strong>Show:</strong></label>
+<select id="dimSelect">
+  <option value="language">Language</option>
+  <option value="article">Article</option>
+  <option value="format">Format / Source</option>
+  <option value="operations">Operations</option>
+  <option value="normalization">Normalization</option>
+</select></p>
+<p id="dimSummary" aria-live="polite">Language: 0 selected · Article: all · Format: all · Source: all · Operations: none</p>
+
+<div id="set-language" class="dimset">
+  <div class="checkset" id="langChecks"><span class="muted">Loading languages…</span></div>
+</div>
+
+<div id="set-article" class="dimset" hidden>
+  <fieldset><legend>Articles within the chosen languages</legend>
+    <label><input type="radio" name="artmode" value="all" checked> All articles</label>
+    <label><input type="radio" name="artmode" value="files"> Specific article files / shards (from a language's packaged data manifest)</label>
+    <div class="checkset" id="articleChecks"><span class="muted">Pick languages first, then open this set — article files are loaded from the merged <code>manifests.json</code> when an entry exists for that language. Where no manifest/index exists, article selection stays “all articles”.</span></div>
+    <p class="muted" id="articleNote"></p>
+  </fieldset>
+</div>
+
+<div id="set-format" class="dimset" hidden>
+  <fieldset><legend>Format</legend>
+    <label><input type="checkbox" class="fmtChk" value="txt" checked> txt shards (plaintext)</label>
+    <label><input type="checkbox" class="fmtChk" value="parquet" checked> Parquet (<code>articles.parquet</code>)</label>
+  </fieldset>
+  <fieldset><legend>Source</legend>
+    <label><input type="checkbox" class="srcChk" value="hf" checked> Hugging Face</label>
+    <label><input type="checkbox" class="srcChk" value="kaggle" checked> Kaggle</label>
+    <label><input type="checkbox" class="srcChk" value="zenodo" checked> Zenodo</label>
+    <label><input type="checkbox" class="srcChk" value="repo" checked> In-repo <code>data/</code> (packaged, chunked where big)</label>
+  </fieldset>
+  <p class="muted">A format/source is only included for a language where it actually exists — the manifest notes gaps instead of inventing files.</p>
+</div>
+
+<div id="set-operations" class="dimset" hidden>
+  <fieldset><legend>Basic operations (declarative filters — run by the generated Python, not over full corpora in the browser)</legend>
+    <p><label>Articles containing text: <input type="text" id="opText" placeholder="e.g. volcano"></label>
+    <label><input type="checkbox" id="opTextCI" checked> case-insensitive</label></p>
+    <p><label>Title containing: <input type="text" id="opTitle" placeholder="e.g. River"></label></p>
+  </fieldset>
+</div>
+
+<div id="set-normalization" class="dimset" hidden>
+  <fieldset><legend>Normalization — a derived edition, your choice (the pure original is always preserved)</legend>
+    <p class="muted">Normalization is applied by the generated Python <em>after</em> download, against the
+    pure downloaded text, and saved as a separate derived file. The stored/downloaded pure data is
+    never modified, and Pure stays the dataset of record. Levels keep only the N most frequent
+    characters of the text itself; every other character is replaced by your replacement character.</p>
+    <label><input type="radio" name="normlevel" value="pure" checked> Pure — original bytes, no normalization (default)</label><br>
+    <label><input type="radio" name="normlevel" value="4096"> 4096-char — mildest measured level</label><br>
+    <label><input type="radio" name="normlevel" value="1024"> 1024-char — the only level measured to fit a ≤2% loss cap on both measured languages</label><br>
+    <label><input type="radio" name="normlevel" value="128"> <strong>128-char — featured</strong> (heavily lossy for some orthographies — see measured losses below)</label><br>
+    <label><input type="radio" name="normlevel" value="64"> 64-char — most aggressive level offered</label>
+    <p><label>Replacement character (exactly one character): <input type="text" id="normRepl" value="�" size="3" maxlength="8"></label>
+    <span class="muted" id="normReplNote">Out-of-charset characters become this character in the derived file only.</span></p>
+    <div id="normLoss" class="normloss">Pick languages to see their measured loss at the chosen level.</div>
+  </fieldset>
+</div>
+
+<p><button id="copyBtn">Copy compose output</button>
+<button id="dlBtn">Download manifest (.json)</button>
+<button id="clearBtn">Clear selection</button>
+<button id="msdlBtn">Download (multi-source, cached)</button></p>
+<p class="muted" id="cacheStatus">Cache: checking…</p>
+<p class="muted" id="msdlStatus"></p>
+<p class="muted">Multi-source download (opt-in, nothing downloads on page load): for each
+selected language, files from its packaged data manifest that are ≤25 MB are fetched
+with byte ranges — <strong>striped across mirrors only where the manifest's
+<code>stripe_group</code> proves byte-identity (shared sha256)</strong>, otherwise raced /
+retried across mirrors per range — sha256-verified where a hash is known, and stored in the
+content-addressed browser cache (keyed by sha256, or URL+size) so later visits serve them
+locally. Larger files are listed as skipped, not silently fetched.</p>
+<textarea id="composeOut" readonly placeholder="Select at least one language…"></textarea>
+</section>
+
+<p><input type="search" id="q" placeholder="Search language / key / wiki code…" size="36">
+<select id="cov"><option value="">All coverage</option><option value="3">3 links (HF+Kaggle+Zenodo)</option><option value="2">2 links</option><option value="1">1 link</option></select></p>
+
+<table><thead><tr><th></th><th>Language</th><th>Hugging Face</th><th>Kaggle</th><th>Zenodo DOI</th><th>Downloads</th></tr></thead>
+<tbody id="rows"></tbody></table>
+
+<script src="live.js"></script>
+<script>
+let DATA=[];
+/* Cross-dimension compose state. Switching the visible set never touches this. */
+const CS = {
+  languages: new Set(),
+  articleMode: 'all',          // 'all' | 'files'
+  articleFiles: new Set(),     // "key:filename" from packaged data manifests
+  articleManifests: {},        // key -> fetched data/manifest.json (or null)
+  formats: new Set(['txt','parquet']),
+  sources: new Set(['hf','kaggle','zenodo','repo']),
+  ops: { text_contains:'', text_case_insensitive:true, title_contains:'' },
+  norm: { level:'pure', alphabet_size:null, replacement_char:'�' }
+};
+/* Measured differing-byte % for the rare-char replacement sweep in
+   TRANSFORMER-LOSSY.md (top-N alphabet kept, rest replaced).
+   Only Amis and Portuguese were measured — every other language is
+   honestly reported as unmeasured, never interpolated. */
+const NORM_LOSS = {
+  amis:       {4096:0.000, 1024:1.468, 512:3.189, 256:5.729, 128:9.210, 64:15.393},
+  portuguese: {4096:0.002, 1024:0.034, 512:0.057, 256:0.110, 128:0.176, 64:2.049}
+};
+const NORM_CAP = 2.5; // our own default cap (%) — exceeding it warns, never blocks
+function normSpec(){
+  return { level: CS.norm.level, alphabet_size: CS.norm.alphabet_size, replacement_char: CS.norm.replacement_char };
+}
+function updateNormLoss(){
+  const box=$('#normLoss'); if(!box) return;
+  if(CS.norm.level==='pure'){
+    box.className='normloss';
+    box.textContent='Pure: no normalization — 0% loss for every language, byte-identical to the dataset of record.';
+    return;
+  }
+  const n=CS.norm.alphabet_size, keys=[...CS.languages];
+  if(!keys.length){ box.className='normloss'; box.textContent='Pick languages to see their measured loss at the '+n+'-char level.'; return; }
+  const over=[];
+  const lines=keys.map(k=>{
+    const e=DATA.find(x=>x.key===k), name=e?e.language:k, m=NORM_LOSS[k];
+    if(!m) return name+': unmeasured — loss unknown at '+n+'-char.';
+    const v=m[n];
+    if(v===undefined) return name+': unmeasured at '+n+'-char — loss unknown.';
+    if(v>NORM_CAP) over.push(name+' '+v.toFixed(3)+'%');
+    return name+': '+v.toFixed(3)+'% of bytes differ at '+n+'-char (measured)'+(v>NORM_CAP?' — EXCEEDS the '+NORM_CAP+'% default cap':'');
+  });
+  box.className = over.length ? 'normwarn' : 'normloss';
+  box.innerHTML = lines.map(l=>l.replace(/&/g,'&amp;').replace(/</g,'&lt;')).join('<br>') +
+    (over.length ? '<br>⚠ Warning: measured loss exceeds our '+NORM_CAP+'% default cap for '+over.join(', ')+
+      '. This is heavily lossy for those languages. It is your choice on a derived edition — the pure version is preserved untouched as the dataset of record.' : '');
+}
+const $=s=>document.querySelector(s);
+const selected = CS.languages; // table checkboxes share the language dimension
+
+function opsList(){
+  const o=[];
+  if(CS.ops.text_contains) o.push({type:'text_contains', value:CS.ops.text_contains, case_insensitive:CS.ops.text_case_insensitive});
+  if(CS.ops.title_contains) o.push({type:'title_contains', value:CS.ops.title_contains, case_insensitive:true});
+  return o;
+}
+function composedManifest(){
+  const langs = DATA.filter(e=>CS.languages.has(e.key)).map(e=>{
+    const entry={key:e.key, language:e.language, urls:{}};
+    if(CS.sources.has('hf') && e.hf_url) entry.urls.hf=e.hf_url;
+    if(CS.sources.has('kaggle') && e.kaggle_url) entry.urls.kaggle=e.kaggle_url;
+    if(CS.sources.has('zenodo') && e.zenodo_doi) entry.urls.zenodo='https://doi.org/'+e.zenodo_doi;
+    if(CS.sources.has('repo')){
+      const m=CS.articleManifests[e.key];
+      entry.urls.repo='#/lang/'+e.key;
+      entry.data_manifest = m ? 'manifests.json#'+e.key
+        : null; // null = no manifest entry; nothing invented
+      if(m) entry.chunked_files = m.files.filter(f=>f.chunked).map(f=>({filename:f.filename, chunks:f.chunks.length, sha256:f.sha256}));
+    }
+    return entry;
+  });
+  return {
+    compose_version: 1,
+    kind: 'plaintext-wikipedia-compose-manifest',
+    selection: {
+      languages: [...CS.languages],
+      articles: CS.articleMode==='all' ? {mode:'all'}
+        : {mode:'files', files:[...CS.articleFiles],
+           note:'Files are the article containers (txt shards / parquet) listed in each language\u2019s packaged data manifest. No finer article index exists in the portal yet.'},
+      formats: [...CS.formats],
+      sources: [...CS.sources]
+    },
+    operations: opsList(),
+    normalization: normSpec(),
+    languages: langs
+  };
+}
+function pythonSnippet(m){
+  const ops=m.operations;
+  const tc=ops.find(o=>o.type==='text_contains'), tt=ops.find(o=>o.type==='title_contains');
+  let s='# Plain Text Wikipedia — composed bundle (generated by the portal)\n';
+  s+='# Languages: '+m.selection.languages.join(', ')+'\n';
+  s+='# Formats: '+m.selection.formats.join(', ')+' · Sources: '+m.selection.sources.join(', ')+'\n';
+  s+='import json\nmanifest = json.loads('+JSON.stringify(JSON.stringify(m,null,2))+')\n\n';
+  s+='def keep(title, text):\n';
+  if(tc) s+='    if '+JSON.stringify(tc.value)+(tc.case_insensitive?'.lower()':'')+' not in (text or \'\')'+(tc.case_insensitive?'.lower()':'')+': return False\n';
+  if(tt) s+='    if '+JSON.stringify(tt.value)+'.lower() not in (title or \'\').lower(): return False\n';
+  s+='    return True\n\n';
+  s+='# Parquet editions (needs pandas + pyarrow):\n#   import pandas as pd\n#   df = pd.read_parquet("articles.parquet")  # reassemble chunks first if chunked: python3 reassemble.py\n#   df = df[df.apply(lambda r: keep(r.get("title",""), r.get("text","")), axis=1)]\n';
+  s+='# Plaintext shards:\n#   for line in open("shard.txt", encoding="utf-8"):\n#       if keep("", line): print(line, end="")\n';
+  s+='\nfor lang in manifest["languages"]:\n    print(lang["key"], lang["urls"])\n';
+  const nm=m.normalization;
+  if(nm && nm.level!=='pure' && nm.alphabet_size){
+    s+='\n# --- Normalization (derived edition: '+nm.level+') ---\n';
+    s+='# Applied LOCALLY to the pure downloaded text. Pure files are never\n# modified; output is a clearly-named derived file next to the original.\n';
+    s+='from collections import Counter\n\n';
+    s+='NORM = manifest["normalization"]  # {level, alphabet_size, replacement_char}\n\n';
+    s+='def normalize_file(src_path):\n';
+    s+='    with open(src_path, encoding="utf-8") as f:\n        pure = f.read()\n';
+    s+='    # Alphabet = the N most frequent characters of THIS text itself.\n';
+    s+='    alphabet = {ch for ch, _ in Counter(pure).most_common(NORM["alphabet_size"])}\n';
+    s+='    repl = NORM["replacement_char"]\n';
+    s+='    derived = "".join(ch if ch in alphabet else repl for ch in pure)\n';
+    s+='    out_path = src_path + ".normalized-" + NORM["level"] + ".txt"\n';
+    s+='    with open(out_path, "w", encoding="utf-8") as f:\n        f.write(derived)\n';
+    s+='    a, b = pure.encode("utf-8"), derived.encode("utf-8")\n';
+    s+='    diff = sum(1 for x, y in zip(a, b) if x != y) + abs(len(a) - len(b))\n';
+    s+='    print(f"{src_path} -> {out_path}: {100.0 * diff / max(len(a), len(b), 1):.3f}% of bytes differ")\n';
+    s+='    return out_path\n\n';
+    s+='# Example: normalize_file("shard.txt")  # after downloading/reassembling it pure\n';
+  }
+  return s;
+}
+function summaryText(){
+  const art = CS.articleMode==='all' ? 'all' : CS.articleFiles.size+' file(s)';
+  const ops = opsList();
+  const opsTxt = ops.length ? ops.map(o=>o.type+' "'+o.value+'"').join('; ') : 'none';
+  return 'Language: '+CS.languages.size+' selected · Article: '+art+
+    ' · Format: '+([...CS.formats].join(', ')||'none')+
+    ' · Source: '+([...CS.sources].join(', ')||'none')+
+    ' · Operations: '+opsTxt+
+    ' · Normalization: '+(CS.norm.level==='pure' ? 'pure' : CS.norm.level+'-char, replace with '+JSON.stringify(CS.norm.replacement_char));
+}
+function renderCompose(){
+  $('#dimSummary').textContent = summaryText();
+  updateNormLoss();
+  // sync language-set checkboxes + table checkboxes with preserved state
+  document.querySelectorAll('.langChk').forEach(cb=>{ cb.checked = CS.languages.has(cb.dataset.key); });
+  document.querySelectorAll('input[data-key]').forEach(cb=>{ cb.checked = CS.languages.has(cb.dataset.key); });
+  if(!CS.languages.size){ $('#composeOut').value=''; return; }
+  const m = composedManifest();
+  $('#composeOut').value = pythonSnippet(m) + '\n# --- compose manifest (json) ---\n' + JSON.stringify(m,null,2);
+}
+function renderLangChecks(){
+  $('#langChecks').innerHTML = DATA.map(e=>'<label><input type="checkbox" class="langChk" data-key="'+e.key+'" '+(CS.languages.has(e.key)?'checked':'')+'> '+e.language+' <span class="muted">('+e.key+')</span></label>').join('');
+  document.querySelectorAll('.langChk').forEach(cb=>cb.addEventListener('change',()=>{
+    cb.checked ? CS.languages.add(cb.dataset.key) : CS.languages.delete(cb.dataset.key);
+    renderCompose();
+  }));
+}
+let MANIFESTS=null;
+async function loadManifests(){
+  if(MANIFESTS) return MANIFESTS;
+  try{ const r=await fetch('manifests.json'); MANIFESTS=r.ok?await r.json():{languages:{}}; }
+  catch(e){ MANIFESTS={languages:{}}; }
+  return MANIFESTS;
+}
+function manifestFor(k){ return (MANIFESTS && MANIFESTS.languages) ? (MANIFESTS.languages[k]||null) : null; }
+function loadArticleSet(){
+  const box=$('#articleChecks'), note=$('#articleNote');
+  const keys=[...CS.languages];
+  if(!keys.length){ box.innerHTML='<span class="muted">Pick languages first.</span>'; note.textContent=''; return; }
+  box.innerHTML='<span class="muted">Loading packaged data manifests…</span>';
+  Promise.all(keys.map(k=>
+    (CS.articleManifests[k]!==undefined ? Promise.resolve(CS.articleManifests[k])
+      : loadManifests().then(()=>{ const m=manifestFor(k); CS.articleManifests[k]=m; return m; })
+    ).then(m=>({k,m}))
+  )).then(results=>{
+    const withM = results.filter(r=>r.m), without = results.filter(r=>!r.m).map(r=>r.k);
+    if(!withM.length){
+      box.innerHTML='<span class="muted">No packaged data manifest for the chosen languages — article selection stays “all articles”. (Live HF/Zenodo file lists on each language page show what files exist upstream.)</span>';
+      CS.articleMode='all'; document.querySelector('input[name=artmode][value=all]').checked=true;
+    } else {
+      box.innerHTML = withM.map(({k,m})=>'<p><strong>'+k+'</strong> — formats: '+(m.formats_detected||[]).join(', ')+'</p>'+
+        m.files.map(f=>{ const id=k+':'+f.filename; return '<label><input type="checkbox" class="artChk" data-id="'+id+'" '+(CS.articleFiles.has(id)?'checked':'')+'> '+f.filename+' <span class="muted">('+f.format+', '+f.size+' bytes'+(f.chunked?', chunked ×'+f.chunks.length:'')+')</span></label>'; }).join('')).join('');
+      document.querySelectorAll('.artChk').forEach(cb=>cb.addEventListener('change',()=>{
+        cb.checked ? CS.articleFiles.add(cb.dataset.id) : CS.articleFiles.delete(cb.dataset.id);
+        if(CS.articleFiles.size){ CS.articleMode='files'; document.querySelector('input[name=artmode][value=files]').checked=true; }
+        renderCompose();
+      }));
+    }
+    note.textContent = without.length ? 'No in-repo data manifest for: '+without.join(', ')+' — those languages contribute all articles.' : '';
+    renderCompose();
+  });
+}
+/* Dimension switching: show exactly one set, preserve all state. */
+$('#dimSelect').addEventListener('change',()=>{
+  const v=$('#dimSelect').value;
+  document.querySelectorAll('.dimset').forEach(d=>{ d.hidden = d.id!=='set-'+v; });
+  if(v==='article') loadArticleSet();
+});
+document.querySelectorAll('input[name=artmode]').forEach(r=>r.addEventListener('change',()=>{
+  CS.articleMode=r.value; if(r.value==='all') CS.articleFiles.clear(); renderCompose();
+}));
+document.querySelectorAll('.fmtChk').forEach(cb=>cb.addEventListener('change',()=>{ cb.checked?CS.formats.add(cb.value):CS.formats.delete(cb.value); renderCompose(); }));
+document.querySelectorAll('.srcChk').forEach(cb=>cb.addEventListener('change',()=>{ cb.checked?CS.sources.add(cb.value):CS.sources.delete(cb.value); renderCompose(); }));
+$('#opText').addEventListener('input',()=>{ CS.ops.text_contains=$('#opText').value.trim(); renderCompose(); });
+$('#opTitle').addEventListener('input',()=>{ CS.ops.title_contains=$('#opTitle').value.trim(); renderCompose(); });
+$('#opTextCI').addEventListener('change',()=>{ CS.ops.text_case_insensitive=$('#opTextCI').checked; renderCompose(); });
+document.querySelectorAll('input[name=normlevel]').forEach(r=>r.addEventListener('change',()=>{
+  CS.norm.level = r.value;
+  CS.norm.alphabet_size = r.value==='pure' ? null : parseInt(r.value,10);
+  renderCompose();
+}));
+$('#normRepl').addEventListener('input',()=>{
+  const v=$('#normRepl').value, chars=[...v]; // spread counts Unicode code points, not UTF-16 units
+  if(chars.length===1){
+    CS.norm.replacement_char=v;
+    $('#normReplNote').textContent='Out-of-charset characters become this character in the derived file only.';
+  } else {
+    $('#normReplNote').textContent='⚠ Replacement must be exactly one character (currently '+chars.length+') — keeping '+JSON.stringify(CS.norm.replacement_char)+' until it is.';
+  }
+  renderCompose();
+});
+
+function render(){
+  const q=$('#q').value.toLowerCase(), cov=$('#cov').value;
+  $('#rows').innerHTML = DATA.filter(e=>
+    (!q || e.key.includes(q) || e.language.toLowerCase().includes(q) || (e.wiki_code||'').includes(q)) &&
+    (!cov || e.links_count==+cov)
+  ).map(e=>'<tr><td><input type="checkbox" data-key="'+e.key+'" '+(selected.has(e.key)?'checked':'')+'></td>'+
+    '<td>'+(e.live_only?e.language+' <span class="muted">(live only)</span>':'<a href="#/lang/'+e.key+'">'+e.language+'</a>')+'<br><span class="muted">'+e.key+(e.wiki_code?' · '+e.wiki_code:'')+(e.live&&e.live.lastModified?'<br>HF updated '+e.live.lastModified:'')+'</span></td>'+
+    '<td>'+(e.hf_url?'<a href="'+e.hf_url+'">HF</a>':'—')+'</td>'+
+    '<td>'+(e.kaggle_url?'<a href="'+e.kaggle_url+'">Kaggle</a>':'—')+'</td>'+
+    '<td>'+(e.zenodo_doi?'<a href="https://doi.org/'+e.zenodo_doi+'">'+e.zenodo_doi+'</a>':'—')+'</td>'+
+    '<td>'+[e.hf_downloads_last_month!=null?'HF '+e.hf_downloads_last_month+'/mo'+(e.live?' (live)':''):null, e.live&&e.live.likes!=null?'HF ♥ '+e.live.likes:null, e.kaggle_downloads_total!=null?'Kaggle '+e.kaggle_downloads_total:null, e.zenodo_downloads!=null?'Zenodo '+e.zenodo_downloads:null].filter(Boolean).join('<br>')+'</td></tr>').join('');
+  document.querySelectorAll('input[data-key]').forEach(cb=>cb.addEventListener('change',()=>{ cb.checked?selected.add(cb.dataset.key):selected.delete(cb.dataset.key); renderCompose(); }));
+}
+function refreshLive(){
+  const el=$('#liveStatus');
+  if(!window.PTWLive){ el.textContent='Cached / static · live helper failed to load, showing registry data.'; return; }
+  el.textContent='Live status: fetching live Hugging Face data…';
+  PTWLive.fetchAuthorDatasets().then(list=>{
+    if(!Array.isArray(list)) throw new Error('unexpected HF response');
+    const byKey={}; DATA.forEach(e=>byKey[e.key]=e);
+    let found=0; const discovered=[];
+    list.forEach(d=>{
+      const key=PTWLive.keyFromSlug(d.id||'');
+      if(!key) return;
+      const url='https://huggingface.co/datasets/'+d.id;
+      if(byKey[key]){
+        const e=byKey[key]; found++;
+        e.live={downloads:d.downloads, likes:d.likes, lastModified:d.lastModified};
+        if(d.downloads!=null) e.hf_downloads_last_month=d.downloads;
+        if(!e.hf_url) e.hf_url=url;
+      } else {
+        const e={key:key, language:key.replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase()), wiki_code:null,
+          hf_url:url, kaggle_url:null, zenodo_doi:null, zenodo_dois:[], zenodo_url:null,
+          hf_downloads_last_month:d.downloads!=null?d.downloads:null, kaggle_downloads_total:null,
+          zenodo_downloads:null, license:null, links_count:1, live_only:true,
+          live:{downloads:d.downloads, likes:d.likes, lastModified:d.lastModified}};
+        DATA.push(e); byKey[key]=e; discovered.push(e);
+      }
+    });
+    DATA.sort((a,b)=>a.key.localeCompare(b.key));
+    el.textContent='Live · Hugging Face data fetched '+new Date().toLocaleString()+' · '+found+' registry languages refreshed'+(discovered.length?', '+discovered.length+' live dataset(s) not in the registry':'');
+    if(discovered.length) $('#discoveries').innerHTML='<p><strong>Discovered live on HF (not in static registry):</strong> '+discovered.map(e=>'<a href="'+e.hf_url+'">'+e.key+'</a>').join(', ')+'</p>';
+    render(); renderLangChecks(); renderCompose();
+  }).catch(err=>{
+    el.textContent='Cached / static · live Hugging Face fetch failed ('+err.message+'), showing registry data as-is.';
+  });
+}
+fetch('registry.json').then(r=>r.json()).then(reg=>{
+  DATA=reg.languages;
+  $('#counts').textContent = reg.total_languages+' languages · '+reg.coverage.all_3_links+' with all 3 links · '+reg.coverage['2_links']+' with 2 · '+reg.coverage['1_link']+' with 1';
+  render(); renderLangChecks(); renderCompose();
+  refreshLive();
+}).catch(e=>{ $('#counts').textContent='Could not load registry.json — run: python3 build_registry.py'; });
+$('#q').addEventListener('input',render); $('#cov').addEventListener('change',render);
+$('#copyBtn').onclick=()=>{ if($('#composeOut').value) navigator.clipboard.writeText($('#composeOut').value); };
+$('#dlBtn').onclick=()=>{ const m=composedManifest(); const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='plaintext-wikipedia-manifest.json'; a.click(); };
+$('#clearBtn').onclick=()=>{ CS.languages.clear(); CS.articleFiles.clear(); CS.articleMode='all'; document.querySelector('input[name=artmode][value=all]').checked=true; render(); renderCompose(); };
+/* Multi-source cached download (opt-in) + cache status */
+function refreshCacheStatus(){
+  const el=$('#cacheStatus'); if(!el) return;
+  if(!window.PTWLive || !PTWLive.PTWCache){ el.textContent='Cache: unavailable (live helper failed to load).'; return; }
+  PTWLive.PTWCache.stats().then(s=>{
+    el.textContent = s.supported
+      ? 'Cache: ' + s.entries + ' entr' + (s.entries===1?'y':'ies') + ', ' + (PTWLive.fmtBytes(s.bytes)||'0 B') + ' stored locally (content-addressed; browser may evict under storage pressure)' + (s.opfs ? ' · OPFS available' : '')
+      : 'Cache: not supported in this browser (Cache Storage unavailable' + (s.opfs ? '; OPFS detected but unused by this prototype' : '') + ') — downloads still work, just uncached.';
+  });
+}
+refreshCacheStatus();
+$('#msdlBtn').onclick=async()=>{
+  const st=$('#msdlStatus');
+  if(!window.PTWLive || !PTWLive.MultiSourceFetcher){ st.textContent='Multi-source fetcher unavailable (live helper failed to load).'; return; }
+  const keys=[...CS.languages];
+  if(!keys.length){ st.textContent='Select at least one language first.'; return; }
+  const MAX=25*1024*1024;
+  const fetcher=new PTWLive.MultiSourceFetcher({});
+  const log=[];
+  for(const k of keys){
+    let m=CS.articleManifests[k];
+    if(m===undefined){ await loadManifests(); m=manifestFor(k); CS.articleManifests[k]=m; }
+    if(!m){ log.push(k+': no data manifest — skipped'); continue; }
+    for(const f of m.files){
+      if(CS.articleMode==='files' && !CS.articleFiles.has(k+':'+f.filename)) continue;
+      if(f.size>MAX){ log.push(k+'/'+f.filename+': '+f.size+' bytes — skipped (>25 MB prototype cap)'); continue; }
+      if(!f.sources){ log.push(k+'/'+f.filename+': no multi-source info in manifest — skipped'); continue; }
+      try{
+        const res=await fetcher.fetchFile(f,(p)=>{ st.textContent='Fetching '+k+'/'+f.filename+' — '+p.done+'/'+p.total+' bytes ('+p.mode+')'; });
+        const a=document.createElement('a'); a.href=URL.createObjectURL(res.blob); a.download=f.filename.split('/').pop(); a.click();
+        setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+        log.push(k+'/'+f.filename+': OK ('+res.mode+(res.fromCache?', from cache':'')+(res.shaVerified===true?', sha256 verified':res.shaVerified===false?', sha256 MISMATCH':'')+')');
+      }catch(err){ log.push(k+'/'+f.filename+': FAILED — '+err.message); }
+    }
+  }
+  st.textContent=log.join(' · ')||'Nothing to download for this selection.';
+  refreshCacheStatus();
+};
+</script>
+
+<section id="langView" hidden>
+<p><a href="#/">&larr; All languages</a></p>
+<h1 id="lvTitle">Language</h1>
+<div id="lvLinks"></div>
+<div id="lvManifest"></div>
+<h2>Live data</h2>
+<p id="live-status" style="color:#666">Static registry data above. Live enrichment has not run yet.</p>
+<h3>Hugging Face — live files &amp; format</h3>
+<div id="live-hf"><p>Loading live Hugging Face data…</p></div>
+<h3>Zenodo — live files &amp; stats</h3>
+<div id="live-zenodo"><p>Loading live Zenodo data…</p></div>
+<h3>Kaggle</h3>
+<div id="live-kaggle"><p>Live Kaggle file data isn&rsquo;t client-fetchable from a static page. The Kaggle link above is the static registry link.</p></div>
+</section>
+<script>
+(function(){
+  function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+  function route(){
+    var m = location.hash.match(/^#\/lang\/(.+)$/);
+    var view = document.getElementById('langView');
+    var others = document.querySelectorAll('body > *:not(#langView):not(script)');
+    if(!m){ view.hidden = true; others.forEach(function(el){ el.style.display=''; }); return; }
+    if(typeof DATA==='undefined' || !DATA.length){ setTimeout(route, 200); return; }
+    var key = decodeURIComponent(m[1]);
+    var e = DATA.find(function(x){ return x.key===key; });
+    if(!e){ view.hidden = true; others.forEach(function(el){ el.style.display=''; }); return; }
+    others.forEach(function(el){ el.style.display='none'; });
+    view.hidden = false;
+    document.getElementById('lvTitle').textContent = 'Plain Text Wikipedia — ' + e.language;
+    document.title = 'Plain Text Wikipedia — ' + e.language;
+    var lis = '';
+    if(e.wiki_code) lis += '<p>Wikipedia code: <code>'+esc(e.wiki_code)+'</code></p>';
+    lis += '<ul>';
+    if(e.hf_url) lis += '<li><strong>Hugging Face:</strong> <a href="'+esc(e.hf_url)+'">'+esc(e.hf_url)+'</a>'+(e.hf_downloads_last_month!=null?' — '+e.hf_downloads_last_month+' downloads last month':'')+'</li>';
+    if(e.kaggle_url) lis += '<li><strong>Kaggle:</strong> <a href="'+esc(e.kaggle_url)+'">'+esc(e.kaggle_url)+'</a>'+(e.kaggle_downloads_total!=null?' — '+e.kaggle_downloads_total+' downloads total':'')+'</li>';
+    (e.zenodo_dois||[]).forEach(function(d){ lis += '<li><strong>Zenodo DOI:</strong> <a href="https://doi.org/'+esc(d)+'">'+esc(d)+'</a></li>'; });
+    if(e.zenodo_url) lis += '<li><strong>Zenodo record:</strong> <a href="'+esc(e.zenodo_url)+'">'+esc(e.zenodo_url)+'</a></li>';
+    lis += '</ul>';
+    if(e.license) lis += '<p>License: '+esc(e.license)+'</p>';
+    lis += '<p class="muted">Machine-readable: <a href="registry.json">registry.json</a> · <a href="manifests.json">manifests.json</a> (entry <code>'+esc(key)+'</code>)</p>';
+    document.getElementById('lvLinks').innerHTML = lis;
+    var mv = document.getElementById('lvManifest');
+    mv.innerHTML = '<h2>Packaged data manifest</h2><p class="muted">Loading merged manifests…</p>';
+    loadManifests().then(function(){
+      var man = manifestFor(key);
+      if(!man){ mv.innerHTML = '<h2>Packaged data manifest</h2><p>No manifest entry for this language.</p>'; return; }
+      var files = man.files||[];
+      var chunks = files.reduce(function(a,f){ return a + ((f.chunks||[]).length); }, 0);
+      var total = man.total_size_bytes!=null ? man.total_size_bytes : files.reduce(function(a,f){ return a+(f.size||0); }, 0);
+      var h = '<h2>Packaged data manifest</h2>';
+      h += '<p>Status: <code>'+esc(man.status||'packaged_local')+'</code> · formats: '+esc((man.formats_detected||[]).join(', '))+
+           ' · '+files.length+' file(s) · '+chunks+' chunk(s) · '+total+' bytes total. '+
+           'Chunk files themselves are not stored in this portal skeleton — see the manifest entry in <a href="manifests.json">manifests.json</a> for per-file sources and hashes.</p>';
+      if(files.length){
+        h += '<table><tr><th>File</th><th>Format</th><th>Bytes</th><th>Chunks</th><th>sha256</th></tr>';
+        files.forEach(function(f){
+          h += '<tr><td>'+esc(f.filename)+'</td><td>'+esc(f.format||'')+'</td><td>'+(f.size||0)+'</td><td>'+((f.chunks||[]).length||'—')+'</td><td><code>'+esc(f.sha256||'pending')+'</code></td></tr>';
+        });
+        h += '</table>';
+      }
+      mv.innerHTML = h;
+    });
+    document.getElementById('live-hf').innerHTML = '<p>Loading live Hugging Face data…</p>';
+    document.getElementById('live-zenodo').innerHTML = '<p>Loading live Zenodo data…</p>';
+    document.getElementById('live-status').textContent = 'Static registry data above. Live enrichment has not run yet.';
+    if(window.PTWLive){
+      PTWLive.enrichLanguage({
+        hfSlug: e.hf_url ? e.hf_url.replace('https://huggingface.co/datasets/','') : null,
+        zenodoDois: e.zenodo_dois || [],
+        zenodoUrl: e.zenodo_url || null,
+        kaggleUrl: e.kaggle_url || null
+      });
+    } else {
+      document.getElementById('live-status').textContent = 'Cached / static · live helper failed to load, showing registry data';
+    }
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', route);
+  if(/^#\/lang\//.test(location.hash)) route();
+})();
+</script>
+</body></html>

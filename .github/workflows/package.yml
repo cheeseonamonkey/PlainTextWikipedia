@@ -1,0 +1,130 @@
+name: Package a language into the repo
+
+# Manual only. Fetches one or more languages' files from Hugging Face
+# (bulk fetching belongs in CI, not on a local VM), auto-inventories whatever
+# files each edition actually has, copies them into languages/<key>/data/,
+# splits files >90 MB into <90 MB chunks with a sha256 manifest, and commits
+# the result back to this repo. Groundwork only: no format conversion, no
+# normalization — files are stored exactly as published upstream.
+#
+# API keys: server-side ONLY, via GitHub Actions secrets (Settings ->
+# Secrets and variables -> Actions). They are referenced below purely as
+# ${{ secrets.* }} env values — never committed, never written into the
+# static site (index.html / live.js / language pages), which is public and
+# would leak any embedded key instantly. The browser portal stays
+# unauthenticated on purpose; see README "API keys, reliability, and not
+# pissing anyone off" for the setup list (names only) and what each unlocks.
+on:
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: "Comma-separated portal keys or wiki codes, or 'all'. Ready-to-run big set: english,french,german,spanish,serbian,chinese,portuguese"
+        required: true
+        default: "english,french,german,spanish,serbian,chinese"
+      hf_slug_prefix:
+        description: "HF dataset slug prefix (dataset = <prefix><language name>)"
+        required: false
+        default: "ffatty/plaintext-wikipedia-full-"
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install HF downloader
+        run: pip install --quiet "huggingface_hub[cli]"
+
+      - name: Authenticated metadata / hash checks (optional, secrets-gated)
+        # Each block skips cleanly when its secret is not configured, so the
+        # workflow still runs fully anonymously. Authenticated calls get
+        # higher rate limits and stable access for fleet-scale metadata and
+        # hash verification — they never fail the packaging run.
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
+        run: |
+          set +e
+          if [ -n "${HF_TOKEN:-}" ]; then
+            echo "HF_TOKEN present: authenticated HF metadata check"
+            curl -sS -o /dev/null -w "HF api/datasets/ffatty/plaintext-wikipedia-full-english -> %{http_code}\n" \
+              -H "Authorization: Bearer $HF_TOKEN" \
+              "https://huggingface.co/api/datasets/ffatty/plaintext-wikipedia-full-english"
+          else
+            echo "HF_TOKEN not set: using anonymous HF access"
+          fi
+          if [ -n "${KAGGLE_API_TOKEN:-}" ] || { [ -n "${KAGGLE_USERNAME:-}" ] && [ -n "${KAGGLE_KEY:-}" ]; }; then
+            echo "Kaggle credentials present: authenticated Kaggle metadata check"
+            pip install --quiet "kaggle>=2.2"
+            kaggle datasets list --user ffatty --max-size 5 2>&1 | head -20
+          else
+            echo "Kaggle credentials not set: skipping Kaggle metadata check"
+          fi
+          if [ -n "${ZENODO_ACCESS_TOKEN:-}" ]; then
+            echo "ZENODO_ACCESS_TOKEN present: authenticated Zenodo check"
+            curl -sS -o /dev/null -w "Zenodo api/records (authenticated) -> %{http_code}\n" \
+              -H "Authorization: Bearer $ZENODO_ACCESS_TOKEN" \
+              "https://zenodo.org/api/records?q=plaintext%20wikipedia&size=1"
+          else
+            echo "ZENODO_ACCESS_TOKEN not set: using anonymous Zenodo access"
+          fi
+          exit 0
+
+      - name: Fetch language files from Hugging Face
+        env:
+          LANGS: ${{ inputs.languages }}
+          PREFIX: ${{ inputs.hf_slug_prefix }}
+          # huggingface_hub reads HF_TOKEN from the environment: higher
+          # rate limits + stable authenticated access when the secret is set,
+          # anonymous access when it is not.
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/ptw-src
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          reg = json.loads(Path("registry.json").read_text())
+          rows = {r["key"]: r for r in reg["languages"]}
+          by_code = {r["wiki_code"]: r["key"] for r in reg["languages"] if r.get("wiki_code")}
+          want = os.environ["LANGS"].strip()
+          keys = list(rows) if want == "all" else [
+              by_code.get(w.strip(), w.strip()) for w in want.split(",") if w.strip()]
+          prefix = os.environ["PREFIX"]
+          for key in keys:
+              if key not in rows:
+                  print(f"SKIP unknown language: {key}"); continue
+              slug = rows[key]["hf_url"].rstrip("/").split("/datasets/")[-1] \
+                  if rows[key].get("hf_url") else prefix + key
+              dest = Path("/tmp/ptw-src") / key
+              dest.mkdir(parents=True, exist_ok=True)
+              print(f"== {key}: huggingface.co/datasets/{slug}")
+              subprocess.run(["huggingface-cli", "download", "--repo-type", "dataset",
+                              slug, "--local-dir", str(dest)], check=False)
+          PY
+
+      - name: Package (inventory, copy, chunk, manifest)
+        run: |
+          python3 package_languages.py --source-dir /tmp/ptw-src
+
+      - name: Commit packaged data back
+        run: |
+          git config user.name "ptw-packager[bot]"
+          git config user.email "actions@github.com"
+          git add languages/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Package dataset files: ${{ inputs.languages }}"
+            git push
+          fi
