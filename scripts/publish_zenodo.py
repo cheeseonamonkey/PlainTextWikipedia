@@ -97,9 +97,21 @@ def zenodo_publish(folder: Path, language: str, repo: str) -> str:
     }
 
     matches = list_matching_depositions(requests, url, headers, title)
-    if len(matches) > 1:
+    fingerprint_note = f"parquet-manifest-sha256:{fingerprint}"
+    matching = [item for item in matches if item.get("metadata", {}).get("notes") == fingerprint_note]
+    if len(matching) > 1:
+        raise RuntimeError("Multiple Zenodo records match this bundle; resolve manually")
+    if matching:
+        prior = matching[0]
+        if not prior.get("submitted") and any(item.get("submitted") for item in matches):
+            raise RuntimeError("A matching draft and a separate published record need manual review")
+    elif len(matches) == 1 and matches[0].get("submitted"):
+        prior = matches[0]
+    elif any(item.get("submitted") for item in matches):
         raise RuntimeError("Multiple Zenodo records already match this language; resolve manually")
-    prior = matches[0] if matches else None
+    else:
+        # Unrelated drafts belong to the user; leave them untouched.
+        prior = None
 
     if prior:
         unexpected = {item["filename"] for item in prior.get("files", [])} - set(BUNDLE_FILES)
