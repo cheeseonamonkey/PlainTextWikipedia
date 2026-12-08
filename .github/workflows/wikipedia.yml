@@ -12,6 +12,15 @@ on:
           - fr
           - de
           - en
+          - all
+      mode:
+        description: Inspect existing records or publish a verified bundle
+        type: choice
+        required: true
+        default: inspect
+        options:
+          - inspect
+          - publish
 permissions:
   contents: read
 jobs:
@@ -35,7 +44,34 @@ jobs:
         run: |
           python scripts/restore_vendor.py
           python -m pip install --no-index --find-links vendor/wheels -r requirements-features.txt
+      - name: Inspect owned Zenodo deposits without changing them
+        if: inputs.mode == 'inspect'
+        run: |
+          test -n "$ZENODO_TOKEN" || { echo 'Zenodo token is not configured'; exit 1; }
+          python - <<'PY'
+          import hashlib, json, os
+          import requests
+          from pathlib import Path
+          from huggingface_hub import hf_hub_download
+          from scripts.publish_zenodo import list_matching_depositions
+          from scripts.wiki_metadata import resolve_language
+          languages = ['pt', 'fr', 'de', 'en'] if os.environ['LANGUAGE'] == 'all' else [os.environ['LANGUAGE']]
+          for code in languages:
+              repo, _, _ = resolve_language(code)
+              manifest = Path(hf_hub_download(repo, 'manifest.json', repo_type='dataset', token=False)).read_bytes()
+              fingerprint = hashlib.sha256(manifest).hexdigest()
+              title = f'Plaintext Wikipedia ({code}) — Parquet edition'
+              matches = list_matching_depositions(requests, 'https://zenodo.org/api/deposit/depositions',
+                  {'Authorization': f'Bearer {os.environ["ZENODO_TOKEN"]}'}, title)
+              print(json.dumps({'language': code, 'hf_manifest_sha256': fingerprint,
+                  'matches': [{'id': item.get('id'), 'submitted': item.get('submitted'),
+                               'doi': item.get('doi'), 'conceptdoi': item.get('conceptdoi'),
+                               'notes': item.get('metadata', {}).get('notes'),
+                               'files': [{'name': f.get('filename'), 'bytes': f.get('filesize')}
+                                         for f in item.get('files', [])]} for item in matches]}), flush=True)
+          PY
       - name: Download exact HF bundle without changing source repositories
+        if: inputs.mode == 'publish' && inputs.language != 'all'
         run: |
           test -n "$ZENODO_TOKEN" || { echo 'Zenodo token is not configured'; exit 1; }
           python - <<'PY'
@@ -64,4 +100,5 @@ jobs:
               raise RuntimeError('HF bundle language does not match requested language')
           PY
       - name: Publish and verify Zenodo record
+        if: inputs.mode == 'publish' && inputs.language != 'all'
         run: python -m scripts.publish_zenodo --language "$LANGUAGE" --folder release
