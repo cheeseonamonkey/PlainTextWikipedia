@@ -28,7 +28,7 @@ jobs:
       - name: Stage portal files
         run: |
           mkdir -p _site
-          cp portal/index.html portal/live.js portal/registry.json portal/manifests.json portal/README.md _site/
+          cp portal/index.html portal/live.js portal/registry.json portal/manifests.json portal/README.md portal/dois.html portal/dois.json _site/
           cp portal/POOL-DESIGN.md portal/TRANSFORMER-LOSSY.md _site/ 2>/dev/null || true
           echo "Staged site size:"; du -sh _site
       - uses: actions/upload-pages-artifact@v3
