@@ -1,0 +1,2339 @@
+{
+ "generated_at": "2026-12-08T18:22:51Z",
+ "author": {
+  "name": "Alexander Huso",
+  "orcid": "0009-0005-9369-1297",
+  "aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ]
+ },
+ "totals": {
+  "zenodo": 215,
+  "kaggle": 12,
+  "huggingface": 63,
+  "all": 290
+ },
+ "entries": [
+  {
+   "doi": "10.5281/zenodo.24192017",
+   "platform": "zenodo",
+   "language": "Abkhaz",
+   "title": "Plain Text Wikipedia (Abkhaz)",
+   "url": "https://doi.org/10.5281/zenodo.24192017",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192769",
+   "platform": "zenodo",
+   "language": "Acehnese",
+   "title": "Plain Text Wikipedia (Acehnese)",
+   "url": "https://doi.org/10.5281/zenodo.24192769",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192477",
+   "platform": "zenodo",
+   "language": "Adyghe",
+   "title": "Plain Text Wikipedia (Adyghe)",
+   "url": "https://doi.org/10.5281/zenodo.24192477",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194250",
+   "platform": "zenodo",
+   "language": "Afrikaans",
+   "title": "Plain Text Wikipedia (Afrikaans)",
+   "url": "https://doi.org/10.5281/zenodo.24194250",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196719",
+   "platform": "zenodo",
+   "language": "Albanian",
+   "title": "Plain Text Wikipedia (Albanian)",
+   "url": "https://doi.org/10.5281/zenodo.24196719",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192988",
+   "platform": "zenodo",
+   "language": "Altai",
+   "title": "Plain Text Wikipedia (Altai)",
+   "url": "https://doi.org/10.5281/zenodo.24192988",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192893",
+   "platform": "zenodo",
+   "language": "Amharic",
+   "title": "Plain Text Wikipedia (Amharic)",
+   "url": "https://doi.org/10.5281/zenodo.24192893",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192916",
+   "platform": "zenodo",
+   "language": "Amis",
+   "title": "Plain Text Wikipedia (Amis)",
+   "url": "https://doi.org/10.5281/zenodo.24192916",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24198020",
+   "platform": "zenodo",
+   "language": "Arabic",
+   "title": "Plain Text Wikipedia (Arabic)",
+   "url": "https://doi.org/10.5281/zenodo.24198020",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194039",
+   "platform": "zenodo",
+   "language": "Aragonese",
+   "title": "Plain Text Wikipedia (Aragonese)",
+   "url": "https://doi.org/10.5281/zenodo.24194039",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192726",
+   "platform": "zenodo",
+   "language": "Aramaic Syriac",
+   "title": "Plain Text Wikipedia (Aramaic Syriac)",
+   "url": "https://doi.org/10.5281/zenodo.24192726",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195330",
+   "platform": "zenodo",
+   "language": "Armenian",
+   "title": "Plain Text Wikipedia (Armenian)",
+   "url": "https://doi.org/10.5281/zenodo.24195330",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193991",
+   "platform": "zenodo",
+   "language": "Arpitan",
+   "title": "Plain Text Wikipedia (Arpitan)",
+   "url": "https://doi.org/10.5281/zenodo.24193991",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193454",
+   "platform": "zenodo",
+   "language": "Assamese",
+   "title": "Plain Text Wikipedia (Assamese)",
+   "url": "https://doi.org/10.5281/zenodo.24193454",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194463",
+   "platform": "zenodo",
+   "language": "Asturian",
+   "title": "Plain Text Wikipedia (Asturian)",
+   "url": "https://doi.org/10.5281/zenodo.24194463",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196561",
+   "platform": "zenodo",
+   "language": "Atayal",
+   "title": "Plain Text Wikipedia (Atayal)",
+   "url": "https://doi.org/10.5281/zenodo.24196561",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192152",
+   "platform": "zenodo",
+   "language": "Atikamekw",
+   "title": "Plain Text Wikipedia (Atikamekw)",
+   "url": "https://doi.org/10.5281/zenodo.24192152",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193860",
+   "platform": "zenodo",
+   "language": "Aymara",
+   "title": "Plain Text Wikipedia (Aymara)",
+   "url": "https://doi.org/10.5281/zenodo.24193860",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194443",
+   "platform": "zenodo",
+   "language": "Azerbaijani",
+   "title": "Plain Text Wikipedia (Azerbaijani)",
+   "url": "https://doi.org/10.5281/zenodo.24194443",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192937",
+   "platform": "zenodo",
+   "language": "Balinese",
+   "title": "Plain Text Wikipedia (Balinese)",
+   "url": "https://doi.org/10.5281/zenodo.24192937",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192824",
+   "platform": "zenodo",
+   "language": "Bambara",
+   "title": "Plain Text Wikipedia (Bambara)",
+   "url": "https://doi.org/10.5281/zenodo.24192824",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193600",
+   "platform": "zenodo",
+   "language": "Bashkir",
+   "title": "Plain Text Wikipedia (Bashkir)",
+   "url": "https://doi.org/10.5281/zenodo.24193600",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194550",
+   "platform": "zenodo",
+   "language": "Basque",
+   "title": "Plain Text Wikipedia (Basque)",
+   "url": "https://doi.org/10.5281/zenodo.24194550",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194404",
+   "platform": "zenodo",
+   "language": "Belarusian",
+   "title": "Plain Text Wikipedia (Belarusian)",
+   "url": "https://doi.org/10.5281/zenodo.24194404",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194607",
+   "platform": "zenodo",
+   "language": "Bengali",
+   "title": "Plain Text Wikipedia (Bengali)",
+   "url": "https://doi.org/10.5281/zenodo.24194607",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193085",
+   "platform": "zenodo",
+   "language": "Bislama",
+   "title": "Plain Text Wikipedia (Bislama)",
+   "url": "https://doi.org/10.5281/zenodo.24193085",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194224",
+   "platform": "zenodo",
+   "language": "Bosnian",
+   "title": "Plain Text Wikipedia (Bosnian)",
+   "url": "https://doi.org/10.5281/zenodo.24194224",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193572",
+   "platform": "zenodo",
+   "language": "Breton",
+   "title": "Plain Text Wikipedia (Breton)",
+   "url": "https://doi.org/10.5281/zenodo.24193572",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195315",
+   "platform": "zenodo",
+   "language": "Bulgarian",
+   "title": "Plain Text Wikipedia (Bulgarian)",
+   "url": "https://doi.org/10.5281/zenodo.24195315",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195665",
+   "platform": "zenodo",
+   "language": "Burmese",
+   "title": "Plain Text Wikipedia (Burmese)",
+   "url": "https://doi.org/10.5281/zenodo.24195665",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192999",
+   "platform": "zenodo",
+   "language": "Buryat",
+   "title": "Plain Text Wikipedia (Buryat)",
+   "url": "https://doi.org/10.5281/zenodo.24192999",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197429",
+   "platform": "zenodo",
+   "language": "Catalan",
+   "title": "Plain Text Wikipedia (Catalan)",
+   "url": "https://doi.org/10.5281/zenodo.24197429",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24198198",
+   "platform": "zenodo",
+   "language": "Cebuano",
+   "title": "Plain Text Wikipedia (Cebuano)",
+   "url": "https://doi.org/10.5281/zenodo.24198198",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192924",
+   "platform": "zenodo",
+   "language": "Central Bikol",
+   "title": "Plain Text Wikipedia (Central Bikol)",
+   "url": "https://doi.org/10.5281/zenodo.24192924",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193586",
+   "platform": "zenodo",
+   "language": "Central Dusun",
+   "title": "Plain Text Wikipedia (Central Dusun)",
+   "url": "https://doi.org/10.5281/zenodo.24193586",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192909",
+   "platform": "zenodo",
+   "language": "Chamorro",
+   "title": "Plain Text Wikipedia (Chamorro)",
+   "url": "https://doi.org/10.5281/zenodo.24192909",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194546",
+   "platform": "zenodo",
+   "language": "Chechen",
+   "title": "Plain Text Wikipedia (Chechen)",
+   "url": "https://doi.org/10.5281/zenodo.24194546",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193173",
+   "platform": "zenodo",
+   "language": "Cheyenne",
+   "title": "Plain Text Wikipedia (Cheyenne)",
+   "url": "https://doi.org/10.5281/zenodo.24193173",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195560",
+   "platform": "zenodo",
+   "language": "Chichewa",
+   "title": "Plain Text Wikipedia (Chichewa)",
+   "url": "https://doi.org/10.5281/zenodo.24195560",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24556174",
+   "platform": "zenodo",
+   "language": "Chinese",
+   "title": "Plain Text Wikipedia (Chinese)",
+   "url": "https://doi.org/10.5281/zenodo.24556174",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197207",
+   "platform": "zenodo",
+   "language": "Classical Chinese",
+   "title": "Plain Text Wikipedia (Classical Chinese)",
+   "url": "https://doi.org/10.5281/zenodo.24197207",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194846",
+   "platform": "zenodo",
+   "language": "Cornish",
+   "title": "Plain Text Wikipedia (Cornish)",
+   "url": "https://doi.org/10.5281/zenodo.24194846",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193063",
+   "platform": "zenodo",
+   "language": "Corsican",
+   "title": "Plain Text Wikipedia (Corsican)",
+   "url": "https://doi.org/10.5281/zenodo.24193063",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195123",
+   "platform": "zenodo",
+   "language": "Croatian",
+   "title": "Plain Text Wikipedia (Croatian)",
+   "url": "https://doi.org/10.5281/zenodo.24195123",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197463",
+   "platform": "zenodo",
+   "language": "Czech",
+   "title": "Plain Text Wikipedia (Czech)",
+   "url": "https://doi.org/10.5281/zenodo.24197463",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193761",
+   "platform": "zenodo",
+   "language": "Dagbani",
+   "title": "Plain Text Wikipedia (Dagbani)",
+   "url": "https://doi.org/10.5281/zenodo.24193761",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194554",
+   "platform": "zenodo",
+   "language": "Danish",
+   "title": "Plain Text Wikipedia (Danish)",
+   "url": "https://doi.org/10.5281/zenodo.24194554",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193221",
+   "platform": "zenodo",
+   "language": "Dinka",
+   "title": "Plain Text Wikipedia (Dinka)",
+   "url": "https://doi.org/10.5281/zenodo.24193221",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24200138",
+   "platform": "zenodo",
+   "language": "Dutch",
+   "title": "Plain Text Wikipedia (Dutch)",
+   "url": "https://doi.org/10.5281/zenodo.24200138",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193890",
+   "platform": "zenodo",
+   "language": "Emilian Romagnol",
+   "title": "Plain Text Wikipedia (Emilian Romagnol)",
+   "url": "https://doi.org/10.5281/zenodo.24193890",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24021398",
+   "platform": "zenodo",
+   "language": "English",
+   "title": "Plain Text Wikipedia (English)",
+   "url": "https://doi.org/10.5281/zenodo.24021398",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195513",
+   "platform": "zenodo",
+   "language": "Erzya",
+   "title": "Plain Text Wikipedia (Erzya)",
+   "url": "https://doi.org/10.5281/zenodo.24195513",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195040",
+   "platform": "zenodo",
+   "language": "Esperanto",
+   "title": "Plain Text Wikipedia (Esperanto)",
+   "url": "https://doi.org/10.5281/zenodo.24195040",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194634",
+   "platform": "zenodo",
+   "language": "Estonian",
+   "title": "Plain Text Wikipedia (Estonian)",
+   "url": "https://doi.org/10.5281/zenodo.24194634",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193401",
+   "platform": "zenodo",
+   "language": "Ewe",
+   "title": "Plain Text Wikipedia (Ewe)",
+   "url": "https://doi.org/10.5281/zenodo.24193401",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193995",
+   "platform": "zenodo",
+   "language": "Extremaduran",
+   "title": "Plain Text Wikipedia (Extremaduran)",
+   "url": "https://doi.org/10.5281/zenodo.24193995",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194000",
+   "platform": "zenodo",
+   "language": "Fijian",
+   "title": "Plain Text Wikipedia (Fijian)",
+   "url": "https://doi.org/10.5281/zenodo.24194000",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196972",
+   "platform": "zenodo",
+   "language": "Finnish",
+   "title": "Plain Text Wikipedia (Finnish)",
+   "url": "https://doi.org/10.5281/zenodo.24196972",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193839",
+   "platform": "zenodo",
+   "language": "Fon",
+   "title": "Plain Text Wikipedia (Fon)",
+   "url": "https://doi.org/10.5281/zenodo.24193839",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194103",
+   "platform": "zenodo",
+   "language": "Friulian",
+   "title": "Plain Text Wikipedia (Friulian)",
+   "url": "https://doi.org/10.5281/zenodo.24194103",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194097",
+   "platform": "zenodo",
+   "language": "Fulah",
+   "title": "Plain Text Wikipedia (Fulah)",
+   "url": "https://doi.org/10.5281/zenodo.24194097",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194049",
+   "platform": "zenodo",
+   "language": "Gagauz",
+   "title": "Plain Text Wikipedia (Gagauz)",
+   "url": "https://doi.org/10.5281/zenodo.24194049",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194675",
+   "platform": "zenodo",
+   "language": "Galician",
+   "title": "Plain Text Wikipedia (Galician)",
+   "url": "https://doi.org/10.5281/zenodo.24194675",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195188",
+   "platform": "zenodo",
+   "language": "Georgian",
+   "title": "Plain Text Wikipedia (Georgian)",
+   "url": "https://doi.org/10.5281/zenodo.24195188",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194082",
+   "platform": "zenodo",
+   "language": "Gothic",
+   "title": "Plain Text Wikipedia (Gothic)",
+   "url": "https://doi.org/10.5281/zenodo.24194082",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195435",
+   "platform": "zenodo",
+   "language": "Greek",
+   "title": "Plain Text Wikipedia (Greek)",
+   "url": "https://doi.org/10.5281/zenodo.24195435",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194136",
+   "platform": "zenodo",
+   "language": "Guarani",
+   "title": "Plain Text Wikipedia (Guarani)",
+   "url": "https://doi.org/10.5281/zenodo.24194136",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194199",
+   "platform": "zenodo",
+   "language": "Gujarati",
+   "title": "Plain Text Wikipedia (Gujarati)",
+   "url": "https://doi.org/10.5281/zenodo.24194199",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194329",
+   "platform": "zenodo",
+   "language": "Haitian Creole",
+   "title": "Plain Text Wikipedia (Haitian Creole)",
+   "url": "https://doi.org/10.5281/zenodo.24194329",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194516",
+   "platform": "zenodo",
+   "language": "Hausa",
+   "title": "Plain Text Wikipedia (Hausa)",
+   "url": "https://doi.org/10.5281/zenodo.24194516",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194214",
+   "platform": "zenodo",
+   "language": "Hawaiian",
+   "title": "Plain Text Wikipedia (Hawaiian)",
+   "url": "https://doi.org/10.5281/zenodo.24194214",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197196",
+   "platform": "zenodo",
+   "language": "Hebrew",
+   "title": "Plain Text Wikipedia (Hebrew)",
+   "url": "https://doi.org/10.5281/zenodo.24197196",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195417",
+   "platform": "zenodo",
+   "language": "Hill Mari",
+   "title": "Plain Text Wikipedia (Hill Mari)",
+   "url": "https://doi.org/10.5281/zenodo.24195417",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194565",
+   "platform": "zenodo",
+   "language": "Hindi",
+   "title": "Plain Text Wikipedia (Hindi)",
+   "url": "https://doi.org/10.5281/zenodo.24194565",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197739",
+   "platform": "zenodo",
+   "language": "Hungarian",
+   "title": "Plain Text Wikipedia (Hungarian)",
+   "url": "https://doi.org/10.5281/zenodo.24197739",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194750",
+   "platform": "zenodo",
+   "language": "Icelandic",
+   "title": "Plain Text Wikipedia (Icelandic)",
+   "url": "https://doi.org/10.5281/zenodo.24194750",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194685",
+   "platform": "zenodo",
+   "language": "Ido",
+   "title": "Plain Text Wikipedia (Ido)",
+   "url": "https://doi.org/10.5281/zenodo.24194685",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194743",
+   "platform": "zenodo",
+   "language": "Igbo",
+   "title": "Plain Text Wikipedia (Igbo)",
+   "url": "https://doi.org/10.5281/zenodo.24194743",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194650",
+   "platform": "zenodo",
+   "language": "Ilocano",
+   "title": "Plain Text Wikipedia (Ilocano)",
+   "url": "https://doi.org/10.5281/zenodo.24194650",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196513",
+   "platform": "zenodo",
+   "language": "Inari Sami",
+   "title": "Plain Text Wikipedia (Inari Sami)",
+   "url": "https://doi.org/10.5281/zenodo.24196513",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197323",
+   "platform": "zenodo",
+   "language": "Indonesian",
+   "title": "Plain Text Wikipedia (Indonesian)",
+   "url": "https://doi.org/10.5281/zenodo.24197323",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194708",
+   "platform": "zenodo",
+   "language": "Inuktitut",
+   "title": "Plain Text Wikipedia (Inuktitut)",
+   "url": "https://doi.org/10.5281/zenodo.24194708",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194509",
+   "platform": "zenodo",
+   "language": "Inupiaq",
+   "title": "Plain Text Wikipedia (Inupiaq)",
+   "url": "https://doi.org/10.5281/zenodo.24194509",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194165",
+   "platform": "zenodo",
+   "language": "Irish",
+   "title": "Plain Text Wikipedia (Irish)",
+   "url": "https://doi.org/10.5281/zenodo.24194165",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24556394",
+   "platform": "zenodo",
+   "language": "Italian",
+   "title": "Plain Text Wikipedia (Italian)",
+   "url": "https://doi.org/10.5281/zenodo.24556394",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194693",
+   "platform": "zenodo",
+   "language": "Jamaican Patois",
+   "title": "Plain Text Wikipedia (Jamaican Patois)",
+   "url": "https://doi.org/10.5281/zenodo.24194693",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24203478",
+   "platform": "zenodo",
+   "language": "Japanese",
+   "title": "Plain Text Wikipedia (Japanese)",
+   "url": "https://doi.org/10.5281/zenodo.24203478",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194792",
+   "platform": "zenodo",
+   "language": "Javanese",
+   "title": "Plain Text Wikipedia (Javanese)",
+   "url": "https://doi.org/10.5281/zenodo.24194792",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194768",
+   "platform": "zenodo",
+   "language": "Kabardian",
+   "title": "Plain Text Wikipedia (Kabardian)",
+   "url": "https://doi.org/10.5281/zenodo.24194768",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194733",
+   "platform": "zenodo",
+   "language": "Kabyle",
+   "title": "Plain Text Wikipedia (Kabyle)",
+   "url": "https://doi.org/10.5281/zenodo.24194733",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197116",
+   "platform": "zenodo",
+   "language": "Kalmyk",
+   "title": "Plain Text Wikipedia (Kalmyk)",
+   "url": "https://doi.org/10.5281/zenodo.24197116",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194911",
+   "platform": "zenodo",
+   "language": "Kannada",
+   "title": "Plain Text Wikipedia (Kannada)",
+   "url": "https://doi.org/10.5281/zenodo.24194911",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195768",
+   "platform": "zenodo",
+   "language": "Kapampangan",
+   "title": "Plain Text Wikipedia (Kapampangan)",
+   "url": "https://doi.org/10.5281/zenodo.24195768",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194829",
+   "platform": "zenodo",
+   "language": "Karachay Balkar",
+   "title": "Plain Text Wikipedia (Karachay Balkar)",
+   "url": "https://doi.org/10.5281/zenodo.24194829",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195067",
+   "platform": "zenodo",
+   "language": "Kazakh",
+   "title": "Plain Text Wikipedia (Kazakh)",
+   "url": "https://doi.org/10.5281/zenodo.24195067",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194805",
+   "platform": "zenodo",
+   "language": "Khmer",
+   "title": "Plain Text Wikipedia (Khmer)",
+   "url": "https://doi.org/10.5281/zenodo.24194805",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196162",
+   "platform": "zenodo",
+   "language": "Kinyarwanda",
+   "title": "Plain Text Wikipedia (Kinyarwanda)",
+   "url": "https://doi.org/10.5281/zenodo.24196162",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196024",
+   "platform": "zenodo",
+   "language": "Kirundi",
+   "title": "Plain Text Wikipedia (Kirundi)",
+   "url": "https://doi.org/10.5281/zenodo.24196024",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194861",
+   "platform": "zenodo",
+   "language": "Komi",
+   "title": "Plain Text Wikipedia (Komi)",
+   "url": "https://doi.org/10.5281/zenodo.24194861",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194817",
+   "platform": "zenodo",
+   "language": "Komi Permyak",
+   "title": "Plain Text Wikipedia (Komi Permyak)",
+   "url": "https://doi.org/10.5281/zenodo.24194817",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194752",
+   "platform": "zenodo",
+   "language": "Kongo",
+   "title": "Plain Text Wikipedia (Kongo)",
+   "url": "https://doi.org/10.5281/zenodo.24194752",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197631",
+   "platform": "zenodo",
+   "language": "Korean",
+   "title": "Plain Text Wikipedia (Korean)",
+   "url": "https://doi.org/10.5281/zenodo.24197631",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194898",
+   "platform": "zenodo",
+   "language": "Kurdish",
+   "title": "Plain Text Wikipedia (Kurdish)",
+   "url": "https://doi.org/10.5281/zenodo.24194898",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194923",
+   "platform": "zenodo",
+   "language": "Kyrgyz",
+   "title": "Plain Text Wikipedia (Kyrgyz)",
+   "url": "https://doi.org/10.5281/zenodo.24194923",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194902",
+   "platform": "zenodo",
+   "language": "Ladino",
+   "title": "Plain Text Wikipedia (Ladino)",
+   "url": "https://doi.org/10.5281/zenodo.24194902",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195163",
+   "platform": "zenodo",
+   "language": "Lao",
+   "title": "Plain Text Wikipedia (Lao)",
+   "url": "https://doi.org/10.5281/zenodo.24195163",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195087",
+   "platform": "zenodo",
+   "language": "Latin",
+   "title": "Plain Text Wikipedia (Latin)",
+   "url": "https://doi.org/10.5281/zenodo.24195087",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195945",
+   "platform": "zenodo",
+   "language": "Latvian",
+   "title": "Plain Text Wikipedia (Latvian)",
+   "url": "https://doi.org/10.5281/zenodo.24195945",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195012",
+   "platform": "zenodo",
+   "language": "Ligurian",
+   "title": "Plain Text Wikipedia (Ligurian)",
+   "url": "https://doi.org/10.5281/zenodo.24195012",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195138",
+   "platform": "zenodo",
+   "language": "Lingala",
+   "title": "Plain Text Wikipedia (Lingala)",
+   "url": "https://doi.org/10.5281/zenodo.24195138",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196509",
+   "platform": "zenodo",
+   "language": "Lithuanian",
+   "title": "Plain Text Wikipedia (Lithuanian)",
+   "url": "https://doi.org/10.5281/zenodo.24196509",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195575",
+   "platform": "zenodo",
+   "language": "Livvi Karelian",
+   "title": "Plain Text Wikipedia (Livvi Karelian)",
+   "url": "https://doi.org/10.5281/zenodo.24195575",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194725",
+   "platform": "zenodo",
+   "language": "Lojban",
+   "title": "Plain Text Wikipedia (Lojban)",
+   "url": "https://doi.org/10.5281/zenodo.24194725",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195168",
+   "platform": "zenodo",
+   "language": "Lombard",
+   "title": "Plain Text Wikipedia (Lombard)",
+   "url": "https://doi.org/10.5281/zenodo.24195168",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194904",
+   "platform": "zenodo",
+   "language": "Luganda",
+   "title": "Plain Text Wikipedia (Luganda)",
+   "url": "https://doi.org/10.5281/zenodo.24194904",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195036",
+   "platform": "zenodo",
+   "language": "Luxembourgish",
+   "title": "Plain Text Wikipedia (Luxembourgish)",
+   "url": "https://doi.org/10.5281/zenodo.24195036",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196593",
+   "platform": "zenodo",
+   "language": "Macedonian",
+   "title": "Plain Text Wikipedia (Macedonian)",
+   "url": "https://doi.org/10.5281/zenodo.24196593",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195357",
+   "platform": "zenodo",
+   "language": "Malagasy",
+   "title": "Plain Text Wikipedia (Malagasy)",
+   "url": "https://doi.org/10.5281/zenodo.24195357",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196660",
+   "platform": "zenodo",
+   "language": "Malay",
+   "title": "Plain Text Wikipedia (Malay)",
+   "url": "https://doi.org/10.5281/zenodo.24196660",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196062",
+   "platform": "zenodo",
+   "language": "Malayalam",
+   "title": "Plain Text Wikipedia (Malayalam)",
+   "url": "https://doi.org/10.5281/zenodo.24196062",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195482",
+   "platform": "zenodo",
+   "language": "Maltese",
+   "title": "Plain Text Wikipedia (Maltese)",
+   "url": "https://doi.org/10.5281/zenodo.24195482",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194158",
+   "platform": "zenodo",
+   "language": "Manx",
+   "title": "Plain Text Wikipedia (Manx)",
+   "url": "https://doi.org/10.5281/zenodo.24194158",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195399",
+   "platform": "zenodo",
+   "language": "Maori",
+   "title": "Plain Text Wikipedia (Maori)",
+   "url": "https://doi.org/10.5281/zenodo.24195399",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195592",
+   "platform": "zenodo",
+   "language": "Marathi",
+   "title": "Plain Text Wikipedia (Marathi)",
+   "url": "https://doi.org/10.5281/zenodo.24195592",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195262",
+   "platform": "zenodo",
+   "language": "Meadow Mari",
+   "title": "Plain Text Wikipedia (Meadow Mari)",
+   "url": "https://doi.org/10.5281/zenodo.24195262",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195373",
+   "platform": "zenodo",
+   "language": "Minangkabau",
+   "title": "Plain Text Wikipedia (Minangkabau)",
+   "url": "https://doi.org/10.5281/zenodo.24195373",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195477",
+   "platform": "zenodo",
+   "language": "Mirandese",
+   "title": "Plain Text Wikipedia (Mirandese)",
+   "url": "https://doi.org/10.5281/zenodo.24195477",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195206",
+   "platform": "zenodo",
+   "language": "Moksha",
+   "title": "Plain Text Wikipedia (Moksha)",
+   "url": "https://doi.org/10.5281/zenodo.24195206",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195517",
+   "platform": "zenodo",
+   "language": "Mongolian",
+   "title": "Plain Text Wikipedia (Mongolian)",
+   "url": "https://doi.org/10.5281/zenodo.24195517",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195466",
+   "platform": "zenodo",
+   "language": "Nahuatl",
+   "title": "Plain Text Wikipedia (Nahuatl)",
+   "url": "https://doi.org/10.5281/zenodo.24195466",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195571",
+   "platform": "zenodo",
+   "language": "Navajo",
+   "title": "Plain Text Wikipedia (Navajo)",
+   "url": "https://doi.org/10.5281/zenodo.24195571",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195496",
+   "platform": "zenodo",
+   "language": "Neapolitan",
+   "title": "Plain Text Wikipedia (Neapolitan)",
+   "url": "https://doi.org/10.5281/zenodo.24195496",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195584",
+   "platform": "zenodo",
+   "language": "Nepali",
+   "title": "Plain Text Wikipedia (Nepali)",
+   "url": "https://doi.org/10.5281/zenodo.24195584",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195843",
+   "platform": "zenodo",
+   "language": "Nigerian Pidgin",
+   "title": "Plain Text Wikipedia (Nigerian Pidgin)",
+   "url": "https://doi.org/10.5281/zenodo.24195843",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195532",
+   "platform": "zenodo",
+   "language": "Norman",
+   "title": "Plain Text Wikipedia (Norman)",
+   "url": "https://doi.org/10.5281/zenodo.24195532",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196088",
+   "platform": "zenodo",
+   "language": "Northern Sami",
+   "title": "Plain Text Wikipedia (Northern Sami)",
+   "url": "https://doi.org/10.5281/zenodo.24196088",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195550",
+   "platform": "zenodo",
+   "language": "Northern Sotho",
+   "title": "Plain Text Wikipedia (Northern Sotho)",
+   "url": "https://doi.org/10.5281/zenodo.24195550",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24551985",
+   "platform": "zenodo",
+   "language": "Norwegian",
+   "title": "Plain Text Wikipedia (Norwegian)",
+   "url": "https://doi.org/10.5281/zenodo.24551985",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196070",
+   "platform": "zenodo",
+   "language": "Occitan",
+   "title": "Plain Text Wikipedia (Occitan)",
+   "url": "https://doi.org/10.5281/zenodo.24196070",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195828",
+   "platform": "zenodo",
+   "language": "Odia",
+   "title": "Plain Text Wikipedia (Odia)",
+   "url": "https://doi.org/10.5281/zenodo.24195828",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24192063",
+   "platform": "zenodo",
+   "language": "Old English",
+   "title": "Plain Text Wikipedia (Old English)",
+   "url": "https://doi.org/10.5281/zenodo.24192063",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195566",
+   "platform": "zenodo",
+   "language": "Oromo",
+   "title": "Plain Text Wikipedia (Oromo)",
+   "url": "https://doi.org/10.5281/zenodo.24195566",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195907",
+   "platform": "zenodo",
+   "language": "Paiwan",
+   "title": "Plain Text Wikipedia (Paiwan)",
+   "url": "https://doi.org/10.5281/zenodo.24195907",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195728",
+   "platform": "zenodo",
+   "language": "Pangasinan",
+   "title": "Plain Text Wikipedia (Pangasinan)",
+   "url": "https://doi.org/10.5281/zenodo.24195728",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195830",
+   "platform": "zenodo",
+   "language": "Papiamento",
+   "title": "Plain Text Wikipedia (Papiamento)",
+   "url": "https://doi.org/10.5281/zenodo.24195830",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196315",
+   "platform": "zenodo",
+   "language": "Pashto",
+   "title": "Plain Text Wikipedia (Pashto)",
+   "url": "https://doi.org/10.5281/zenodo.24196315",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196645",
+   "platform": "zenodo",
+   "language": "Persian",
+   "title": "Plain Text Wikipedia (Persian)",
+   "url": "https://doi.org/10.5281/zenodo.24196645",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195951",
+   "platform": "zenodo",
+   "language": "Picard",
+   "title": "Plain Text Wikipedia (Picard)",
+   "url": "https://doi.org/10.5281/zenodo.24195951",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195965",
+   "platform": "zenodo",
+   "language": "Piedmontese",
+   "title": "Plain Text Wikipedia (Piedmontese)",
+   "url": "https://doi.org/10.5281/zenodo.24195965",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195897",
+   "platform": "zenodo",
+   "language": "Pipil Nawat",
+   "title": "Plain Text Wikipedia (Pipil Nawat)",
+   "url": "https://doi.org/10.5281/zenodo.24195897",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24199238",
+   "platform": "zenodo",
+   "language": "Polish",
+   "title": "Plain Text Wikipedia (Polish)",
+   "url": "https://doi.org/10.5281/zenodo.24199238",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196135",
+   "platform": "zenodo",
+   "language": "Punjabi",
+   "title": "Plain Text Wikipedia (Punjabi)",
+   "url": "https://doi.org/10.5281/zenodo.24196135",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195987",
+   "platform": "zenodo",
+   "language": "Quechua",
+   "title": "Plain Text Wikipedia (Quechua)",
+   "url": "https://doi.org/10.5281/zenodo.24195987",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24195961",
+   "platform": "zenodo",
+   "language": "Romani",
+   "title": "Plain Text Wikipedia (Romani)",
+   "url": "https://doi.org/10.5281/zenodo.24195961",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197532",
+   "platform": "zenodo",
+   "language": "Romanian",
+   "title": "Plain Text Wikipedia (Romanian)",
+   "url": "https://doi.org/10.5281/zenodo.24197532",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24560564",
+   "platform": "zenodo",
+   "language": "Russian",
+   "title": "Plain Text Wikipedia (Russian)",
+   "url": "https://doi.org/10.5281/zenodo.24560564",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196248",
+   "platform": "zenodo",
+   "language": "Sakha",
+   "title": "Plain Text Wikipedia (Sakha)",
+   "url": "https://doi.org/10.5281/zenodo.24196248",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196565",
+   "platform": "zenodo",
+   "language": "Sakizaya",
+   "title": "Plain Text Wikipedia (Sakizaya)",
+   "url": "https://doi.org/10.5281/zenodo.24196565",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196505",
+   "platform": "zenodo",
+   "language": "Samoan",
+   "title": "Plain Text Wikipedia (Samoan)",
+   "url": "https://doi.org/10.5281/zenodo.24196505",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196263",
+   "platform": "zenodo",
+   "language": "Sardinian",
+   "title": "Plain Text Wikipedia (Sardinian)",
+   "url": "https://doi.org/10.5281/zenodo.24196263",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196405",
+   "platform": "zenodo",
+   "language": "Scots",
+   "title": "Plain Text Wikipedia (Scots)",
+   "url": "https://doi.org/10.5281/zenodo.24196405",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24193361",
+   "platform": "zenodo",
+   "language": "Scottish Gaelic",
+   "title": "Plain Text Wikipedia (Scottish Gaelic)",
+   "url": "https://doi.org/10.5281/zenodo.24193361",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196736",
+   "platform": "zenodo",
+   "language": "Seediq",
+   "title": "Plain Text Wikipedia (Seediq)",
+   "url": "https://doi.org/10.5281/zenodo.24196736",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24198511",
+   "platform": "zenodo",
+   "language": "Serbian",
+   "title": "Plain Text Wikipedia (Serbian)",
+   "url": "https://doi.org/10.5281/zenodo.24198511",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196960",
+   "platform": "zenodo",
+   "language": "Serbo Croatian",
+   "title": "Plain Text Wikipedia (Serbo Croatian)",
+   "url": "https://doi.org/10.5281/zenodo.24196960",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196230",
+   "platform": "zenodo",
+   "language": "Shilha",
+   "title": "Plain Text Wikipedia (Shilha)",
+   "url": "https://doi.org/10.5281/zenodo.24196230",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196515",
+   "platform": "zenodo",
+   "language": "Shona",
+   "title": "Plain Text Wikipedia (Shona)",
+   "url": "https://doi.org/10.5281/zenodo.24196515",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24148436",
+   "platform": "zenodo",
+   "language": "Simple English",
+   "title": "Plain Text Wikipedia (Simple English)",
+   "url": "https://doi.org/10.5281/zenodo.24148436",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24021254",
+   "platform": "zenodo",
+   "language": "Simple English",
+   "title": "Plain Text Wikipedia (Simple English)",
+   "url": "https://doi.org/10.5281/zenodo.24021254",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196458",
+   "platform": "zenodo",
+   "language": "Sindhi",
+   "title": "Plain Text Wikipedia (Sindhi)",
+   "url": "https://doi.org/10.5281/zenodo.24196458",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196559",
+   "platform": "zenodo",
+   "language": "Sinhala",
+   "title": "Plain Text Wikipedia (Sinhala)",
+   "url": "https://doi.org/10.5281/zenodo.24196559",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196861",
+   "platform": "zenodo",
+   "language": "Slovak",
+   "title": "Plain Text Wikipedia (Slovak)",
+   "url": "https://doi.org/10.5281/zenodo.24196861",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197250",
+   "platform": "zenodo",
+   "language": "Slovenian",
+   "title": "Plain Text Wikipedia (Slovenian)",
+   "url": "https://doi.org/10.5281/zenodo.24197250",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196537",
+   "platform": "zenodo",
+   "language": "Somali",
+   "title": "Plain Text Wikipedia (Somali)",
+   "url": "https://doi.org/10.5281/zenodo.24196537",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196533",
+   "platform": "zenodo",
+   "language": "Southern Sotho",
+   "title": "Plain Text Wikipedia (Southern Sotho)",
+   "url": "https://doi.org/10.5281/zenodo.24196533",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197139",
+   "platform": "zenodo",
+   "language": "Standard Moroccan Amazigh",
+   "title": "Plain Text Wikipedia (Standard Moroccan Amazigh)",
+   "url": "https://doi.org/10.5281/zenodo.24197139",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196571",
+   "platform": "zenodo",
+   "language": "Sundanese",
+   "title": "Plain Text Wikipedia (Sundanese)",
+   "url": "https://doi.org/10.5281/zenodo.24196571",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196578",
+   "platform": "zenodo",
+   "language": "Swahili",
+   "title": "Plain Text Wikipedia (Swahili)",
+   "url": "https://doi.org/10.5281/zenodo.24196578",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196553",
+   "platform": "zenodo",
+   "language": "Swati",
+   "title": "Plain Text Wikipedia (Swati)",
+   "url": "https://doi.org/10.5281/zenodo.24196553",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24198101",
+   "platform": "zenodo",
+   "language": "Swedish",
+   "title": "Plain Text Wikipedia (Swedish)",
+   "url": "https://doi.org/10.5281/zenodo.24198101",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196774",
+   "platform": "zenodo",
+   "language": "Tagalog",
+   "title": "Plain Text Wikipedia (Tagalog)",
+   "url": "https://doi.org/10.5281/zenodo.24196774",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196750",
+   "platform": "zenodo",
+   "language": "Tahitian",
+   "title": "Plain Text Wikipedia (Tahitian)",
+   "url": "https://doi.org/10.5281/zenodo.24196750",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196580",
+   "platform": "zenodo",
+   "language": "Tajik",
+   "title": "Plain Text Wikipedia (Tajik)",
+   "url": "https://doi.org/10.5281/zenodo.24196580",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197078",
+   "platform": "zenodo",
+   "language": "Tamil",
+   "title": "Plain Text Wikipedia (Tamil)",
+   "url": "https://doi.org/10.5281/zenodo.24197078",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197465",
+   "platform": "zenodo",
+   "language": "Tatar",
+   "title": "Plain Text Wikipedia (Tatar)",
+   "url": "https://doi.org/10.5281/zenodo.24197465",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196913",
+   "platform": "zenodo",
+   "language": "Telugu",
+   "title": "Plain Text Wikipedia (Telugu)",
+   "url": "https://doi.org/10.5281/zenodo.24196913",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197610",
+   "platform": "zenodo",
+   "language": "Thai",
+   "title": "Plain Text Wikipedia (Thai)",
+   "url": "https://doi.org/10.5281/zenodo.24197610",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196612",
+   "platform": "zenodo",
+   "language": "Tigre",
+   "title": "Plain Text Wikipedia (Tigre)",
+   "url": "https://doi.org/10.5281/zenodo.24196612",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196628",
+   "platform": "zenodo",
+   "language": "Tigrinya",
+   "title": "Plain Text Wikipedia (Tigrinya)",
+   "url": "https://doi.org/10.5281/zenodo.24196628",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196717",
+   "platform": "zenodo",
+   "language": "Tok Pisin",
+   "title": "Plain Text Wikipedia (Tok Pisin)",
+   "url": "https://doi.org/10.5281/zenodo.24196717",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196670",
+   "platform": "zenodo",
+   "language": "Toki Pona",
+   "title": "Plain Text Wikipedia (Toki Pona)",
+   "url": "https://doi.org/10.5281/zenodo.24196670",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196599",
+   "platform": "zenodo",
+   "language": "Tongan",
+   "title": "Plain Text Wikipedia (Tongan)",
+   "url": "https://doi.org/10.5281/zenodo.24196599",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196728",
+   "platform": "zenodo",
+   "language": "Tsonga",
+   "title": "Plain Text Wikipedia (Tsonga)",
+   "url": "https://doi.org/10.5281/zenodo.24196728",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196694",
+   "platform": "zenodo",
+   "language": "Tswana",
+   "title": "Plain Text Wikipedia (Tswana)",
+   "url": "https://doi.org/10.5281/zenodo.24196694",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197777",
+   "platform": "zenodo",
+   "language": "Turkish",
+   "title": "Plain Text Wikipedia (Turkish)",
+   "url": "https://doi.org/10.5281/zenodo.24197777",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196814",
+   "platform": "zenodo",
+   "language": "Tuvan",
+   "title": "Plain Text Wikipedia (Tuvan)",
+   "url": "https://doi.org/10.5281/zenodo.24196814",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196763",
+   "platform": "zenodo",
+   "language": "Twi",
+   "title": "Plain Text Wikipedia (Twi)",
+   "url": "https://doi.org/10.5281/zenodo.24196763",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196800",
+   "platform": "zenodo",
+   "language": "Udmurt",
+   "title": "Plain Text Wikipedia (Udmurt)",
+   "url": "https://doi.org/10.5281/zenodo.24196800",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24199517",
+   "platform": "zenodo",
+   "language": "Ukrainian",
+   "title": "Plain Text Wikipedia (Ukrainian)",
+   "url": "https://doi.org/10.5281/zenodo.24199517",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197648",
+   "platform": "zenodo",
+   "language": "Urdu",
+   "title": "Plain Text Wikipedia (Urdu)",
+   "url": "https://doi.org/10.5281/zenodo.24197648",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196827",
+   "platform": "zenodo",
+   "language": "Uyghur",
+   "title": "Plain Text Wikipedia (Uyghur)",
+   "url": "https://doi.org/10.5281/zenodo.24196827",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197267",
+   "platform": "zenodo",
+   "language": "Uzbek",
+   "title": "Plain Text Wikipedia (Uzbek)",
+   "url": "https://doi.org/10.5281/zenodo.24197267",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196837",
+   "platform": "zenodo",
+   "language": "Venda",
+   "title": "Plain Text Wikipedia (Venda)",
+   "url": "https://doi.org/10.5281/zenodo.24196837",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197016",
+   "platform": "zenodo",
+   "language": "Venetian",
+   "title": "Plain Text Wikipedia (Venetian)",
+   "url": "https://doi.org/10.5281/zenodo.24197016",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196868",
+   "platform": "zenodo",
+   "language": "Veps",
+   "title": "Plain Text Wikipedia (Veps)",
+   "url": "https://doi.org/10.5281/zenodo.24196868",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24198479",
+   "platform": "zenodo",
+   "language": "Vietnamese",
+   "title": "Plain Text Wikipedia (Vietnamese)",
+   "url": "https://doi.org/10.5281/zenodo.24198479",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196927",
+   "platform": "zenodo",
+   "language": "Volapuk",
+   "title": "Plain Text Wikipedia (Volapuk)",
+   "url": "https://doi.org/10.5281/zenodo.24196927",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196886",
+   "platform": "zenodo",
+   "language": "Walloon",
+   "title": "Plain Text Wikipedia (Walloon)",
+   "url": "https://doi.org/10.5281/zenodo.24196886",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197419",
+   "platform": "zenodo",
+   "language": "Waray",
+   "title": "Plain Text Wikipedia (Waray)",
+   "url": "https://doi.org/10.5281/zenodo.24197419",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194359",
+   "platform": "zenodo",
+   "language": "Welsh",
+   "title": "Plain Text Wikipedia (Welsh)",
+   "url": "https://doi.org/10.5281/zenodo.24194359",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24194222",
+   "platform": "zenodo",
+   "language": "West Frisian",
+   "title": "Plain Text Wikipedia (West Frisian)",
+   "url": "https://doi.org/10.5281/zenodo.24194222",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196964",
+   "platform": "zenodo",
+   "language": "Wolof",
+   "title": "Plain Text Wikipedia (Wolof)",
+   "url": "https://doi.org/10.5281/zenodo.24196964",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196946",
+   "platform": "zenodo",
+   "language": "Xhosa",
+   "title": "Plain Text Wikipedia (Xhosa)",
+   "url": "https://doi.org/10.5281/zenodo.24196946",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24197152",
+   "platform": "zenodo",
+   "language": "Yoruba",
+   "title": "Plain Text Wikipedia (Yoruba)",
+   "url": "https://doi.org/10.5281/zenodo.24197152",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.5281/zenodo.24196985",
+   "platform": "zenodo",
+   "language": "Zulu",
+   "title": "Plain Text Wikipedia (Zulu)",
+   "url": "https://doi.org/10.5281/zenodo.24196985",
+   "source": "publish/registry.json (zenodo_dois)"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22024569",
+   "platform": "kaggle",
+   "language": "Simple English",
+   "title": "Plaintext Wikipedia (Simple English) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22024569",
+   "source": "seo-audit-2026-12-01/kaggle-fleet-audit.md (flagship test mint, 2026-12-03)"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22202340",
+   "platform": "kaggle",
+   "language": "English (full)",
+   "title": "Plaintext Wikipedia (English (full)) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22202340",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/23585328",
+   "platform": "kaggle",
+   "language": "Russian",
+   "title": "Plaintext Wikipedia (Russian) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/23585328",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/23584497",
+   "platform": "kaggle",
+   "language": "Chinese",
+   "title": "Plaintext Wikipedia (Chinese) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/23584497",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/23584162",
+   "platform": "kaggle",
+   "language": "Ukrainian",
+   "title": "Plaintext Wikipedia (Ukrainian) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/23584162",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/23582466",
+   "platform": "kaggle",
+   "language": "German",
+   "title": "Plaintext Wikipedia (German) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/23582466",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22874955",
+   "platform": "kaggle",
+   "language": "French",
+   "title": "Plaintext Wikipedia (French) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22874955",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22111890",
+   "platform": "kaggle",
+   "language": "Dutch",
+   "title": "Plaintext Wikipedia (Dutch) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22111890",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22861686",
+   "platform": "kaggle",
+   "language": "Italian",
+   "title": "Plaintext Wikipedia (Italian) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22861686",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22120263",
+   "platform": "kaggle",
+   "language": "Japanese",
+   "title": "Plaintext Wikipedia (Japanese) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22120263",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22106447",
+   "platform": "kaggle",
+   "language": "Greek",
+   "title": "Plaintext Wikipedia (Greek) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22106447",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.34740/kaggle/dsv/22105410",
+   "platform": "kaggle",
+   "language": "Esperanto",
+   "title": "Plaintext Wikipedia (Esperanto) — Kaggle edition",
+   "url": "https://doi.org/10.34740/kaggle/dsv/22105410",
+   "source": "seo-audit-2026-12-01/DELTA-2026-12-06.md"
+  },
+  {
+   "doi": "10.57967/hf/12232",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/200k-python-functions",
+   "url": "https://doi.org/10.57967/hf/12232",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12233",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/350k-chess-positions-analyzed",
+   "url": "https://doi.org/10.57967/hf/12233",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12234",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/5000-chords",
+   "url": "https://doi.org/10.57967/hf/12234",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12235",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/cowrie-honeypot-tty-sessions",
+   "url": "https://doi.org/10.57967/hf/12235",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12236",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/english-news-sentence-corpus",
+   "url": "https://doi.org/10.57967/hf/12236",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12237",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/ilo-triplets-clean-v2",
+   "url": "https://doi.org/10.57967/hf/12237",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12238",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plain-text-wikipedia-simpleenglish",
+   "url": "https://doi.org/10.57967/hf/12238",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12239",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-abkhaz",
+   "url": "https://doi.org/10.57967/hf/12239",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12240",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-acehnese",
+   "url": "https://doi.org/10.57967/hf/12240",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12241",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-adyghe",
+   "url": "https://doi.org/10.57967/hf/12241",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12242",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-afrikaans",
+   "url": "https://doi.org/10.57967/hf/12242",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12243",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-albanian",
+   "url": "https://doi.org/10.57967/hf/12243",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12244",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-altai",
+   "url": "https://doi.org/10.57967/hf/12244",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12245",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-amharic",
+   "url": "https://doi.org/10.57967/hf/12245",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12246",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-amis",
+   "url": "https://doi.org/10.57967/hf/12246",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12247",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-arabic",
+   "url": "https://doi.org/10.57967/hf/12247",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12248",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-aragonese",
+   "url": "https://doi.org/10.57967/hf/12248",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12249",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-aramaic-syriac",
+   "url": "https://doi.org/10.57967/hf/12249",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12250",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-armenian",
+   "url": "https://doi.org/10.57967/hf/12250",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12251",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-arpitan",
+   "url": "https://doi.org/10.57967/hf/12251",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12252",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-assamese",
+   "url": "https://doi.org/10.57967/hf/12252",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12253",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-asturian",
+   "url": "https://doi.org/10.57967/hf/12253",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12254",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-atayal",
+   "url": "https://doi.org/10.57967/hf/12254",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12255",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-atikamekw",
+   "url": "https://doi.org/10.57967/hf/12255",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12256",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-aymara",
+   "url": "https://doi.org/10.57967/hf/12256",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12257",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-azerbaijani",
+   "url": "https://doi.org/10.57967/hf/12257",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12258",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-balinese",
+   "url": "https://doi.org/10.57967/hf/12258",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12259",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bambara",
+   "url": "https://doi.org/10.57967/hf/12259",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12260",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bashkir",
+   "url": "https://doi.org/10.57967/hf/12260",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12261",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-basque",
+   "url": "https://doi.org/10.57967/hf/12261",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12262",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-belarusian",
+   "url": "https://doi.org/10.57967/hf/12262",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12263",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bengali",
+   "url": "https://doi.org/10.57967/hf/12263",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12264",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-uyghur",
+   "url": "https://doi.org/10.57967/hf/12264",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12265",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bislama",
+   "url": "https://doi.org/10.57967/hf/12265",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12266",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bosnian",
+   "url": "https://doi.org/10.57967/hf/12266",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12267",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-breton",
+   "url": "https://doi.org/10.57967/hf/12267",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12268",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-bulgarian",
+   "url": "https://doi.org/10.57967/hf/12268",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12269",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-burmese",
+   "url": "https://doi.org/10.57967/hf/12269",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12270",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-buryat",
+   "url": "https://doi.org/10.57967/hf/12270",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12271",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-catalan",
+   "url": "https://doi.org/10.57967/hf/12271",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12272",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-cebuano",
+   "url": "https://doi.org/10.57967/hf/12272",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12273",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-central-bikol",
+   "url": "https://doi.org/10.57967/hf/12273",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12274",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-central-dusun",
+   "url": "https://doi.org/10.57967/hf/12274",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12275",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-chamorro",
+   "url": "https://doi.org/10.57967/hf/12275",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12276",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-chechen",
+   "url": "https://doi.org/10.57967/hf/12276",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12277",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-cheyenne",
+   "url": "https://doi.org/10.57967/hf/12277",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12278",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-chichewa",
+   "url": "https://doi.org/10.57967/hf/12278",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12279",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-chinese",
+   "url": "https://doi.org/10.57967/hf/12279",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12280",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-classical-chinese",
+   "url": "https://doi.org/10.57967/hf/12280",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12281",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-english",
+   "url": "https://doi.org/10.57967/hf/12281",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12282",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-japanese",
+   "url": "https://doi.org/10.57967/hf/12282",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12283",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-polish",
+   "url": "https://doi.org/10.57967/hf/12283",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12284",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-russian",
+   "url": "https://doi.org/10.57967/hf/12284",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12285",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-italian",
+   "url": "https://doi.org/10.57967/hf/12285",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12286",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-french",
+   "url": "https://doi.org/10.57967/hf/12286",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12287",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-galician",
+   "url": "https://doi.org/10.57967/hf/12287",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12288",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-romanian",
+   "url": "https://doi.org/10.57967/hf/12288",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12289",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-portuguese",
+   "url": "https://doi.org/10.57967/hf/12289",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12290",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-west-frisian",
+   "url": "https://doi.org/10.57967/hf/12290",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12291",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-erzya",
+   "url": "https://doi.org/10.57967/hf/12291",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12292",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-german",
+   "url": "https://doi.org/10.57967/hf/12292",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12293",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-tuvan",
+   "url": "https://doi.org/10.57967/hf/12293",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  },
+  {
+   "doi": "10.57967/hf/12294",
+   "platform": "huggingface",
+   "language": null,
+   "title": "ffatty/plaintext-wikipedia-full-greek",
+   "url": "https://doi.org/10.57967/hf/12294",
+   "source": "seo-audit-2026-12-01/hf-doi-mint-log.csv"
+  }
+ ]
+}
