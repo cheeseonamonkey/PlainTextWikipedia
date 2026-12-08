@@ -90,7 +90,7 @@ def zenodo_publish(folder: Path, language: str, repo: str) -> str:
                 f"<p>Maintained at {SOURCE}. Source: Wikimedia contributors (CC BY-SA 4.0). "
                 f"Dataset: https://huggingface.co/datasets/{repo}</p>"
             ),
-            "creators": [{"name": "cheeseonamonkey"}],
+            "creators": [{"name": "Huso, Alexander", "orcid": "0009-0005-9369-1297"}],
             "license": "cc-by-sa-4.0",
             "keywords": ["wikipedia", "corpus", "parquet", "multilingual", "fasttext"],
         }
@@ -100,6 +100,14 @@ def zenodo_publish(folder: Path, language: str, repo: str) -> str:
     if len(matches) > 1:
         raise RuntimeError("Multiple Zenodo records already match this language; resolve manually")
     prior = matches[0] if matches else None
+
+    if prior:
+        unexpected = {item["filename"] for item in prior.get("files", [])} - set(BUNDLE_FILES)
+        if unexpected:
+            raise RuntimeError(f"Existing Zenodo record contains unrelated files: {sorted(unexpected)}")
+        if not prior.get("submitted") and prior.get("metadata", {}).get("notes") != (
+                f"parquet-manifest-sha256:{fingerprint}"):
+            raise RuntimeError("Existing Zenodo draft does not match this bundle; refusing to change it")
 
     if prior and prior.get("submitted") and prior.get("metadata", {}).get("notes") == (
             f"parquet-manifest-sha256:{fingerprint}"):
@@ -137,11 +145,9 @@ def zenodo_publish(folder: Path, language: str, repo: str) -> str:
     print(f"Zenodo draft {draft['id']} ready: uploading {total / 1e9:.2f} GB", flush=True)
 
     old_files = {file["filename"]: file for file in draft.get("files", [])}
-    for name, file in old_files.items():
-        if name not in BUNDLE_FILES:
-            response = requests.delete(f"{url}/{draft['id']}/files/{file['id']}",
-                                       headers=headers, timeout=30)
-            response.raise_for_status()
+    unexpected = set(old_files) - set(BUNDLE_FILES)
+    if unexpected:
+        raise RuntimeError(f"Zenodo draft contains unrelated files: {sorted(unexpected)}")
 
     for name in BUNDLE_FILES:
         path = folder / name
