@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "nigerian-pidgin",
+ "catalog_key": "nigerian-pidgin",
+ "sample": false,
+ "articles": 1901,
+ "canonical_bytes": 3354040,
+ "canonical_sha256": "7e530fba22e152ce868e1e83fb873c4858e22ff7ade96a968581981994eae00e",
+ "packed_bytes": 1028586,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.260826027186837
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 1028586,
+   "sha256": "f226a544625676a79ae9a36f240611257e08814aa1e8ad2400eea767d7bc3237",
+   "articles": 1901,
+   "raw_bytes": 3354040
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 1901,
+    "first_ordinal": 0,
+    "last_ordinal": 1900,
+    "size": 424954,
+    "sha256": "2fbfb1a00a7b35dda3e742db49f4740b92d51f8be7a46b7eb3ac8a7327ddd6ac"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 950,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 1900,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 3354040,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T06:53:52Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/nigerian-pidgin/canonical.txt",
+   "dev-data/nigerian-pidgin/index.json"
+  ],
+  "language": "nigerian-pidgin"
+ }
+}

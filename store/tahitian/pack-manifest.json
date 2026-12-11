@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "tahitian",
+ "catalog_key": "tahitian",
+ "sample": false,
+ "articles": 1392,
+ "canonical_bytes": 405539,
+ "canonical_sha256": "b3174e63579e070fbb2edbe3bfabf06d0b98dab4cb6b8abc0f67c8e3b7ada96d",
+ "packed_bytes": 94009,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.313831654416067
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 94009,
+   "sha256": "5878cdfff9ea5dd15a07785380bcb9c0c2d9c0f1bac659b78e9adae4a04b34b5",
+   "articles": 1392,
+   "raw_bytes": 405539
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 1392,
+    "first_ordinal": 0,
+    "last_ordinal": 1391,
+    "size": 300865,
+    "sha256": "45e3bf723842a024f0ef352f29095414fd22497ce5a35eb168b3bd6c79a304c5"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 696,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 1391,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 405539,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T06:53:29Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/tahitian/canonical.txt",
+   "dev-data/tahitian/index.json"
+  ],
+  "language": "tahitian"
+ }
+}
