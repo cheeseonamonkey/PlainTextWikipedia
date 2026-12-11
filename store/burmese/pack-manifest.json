@@ -1,0 +1,90 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "burmese",
+ "catalog_key": "burmese",
+ "sample": false,
+ "articles": 114756,
+ "canonical_bytes": 347274844,
+ "canonical_sha256": "4990c22d8e14aa18cd5b22997efe3d5c0ea5f5dfc175f7cd72a8cf7cef62d924",
+ "packed_bytes": 35144217,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 9.881422141230233
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 35144217,
+   "sha256": "43083bc542b3988c625ab7c50b28ac6e6d8eb9988a8644462efa38db717ddbfb",
+   "articles": 114756,
+   "raw_bytes": 347274844
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 106255,
+    "first_ordinal": 0,
+    "last_ordinal": 106254,
+    "size": 50331460,
+    "sha256": "197ead19fa79745c2573c9a7959c15b53b222389dc1c3088bcb7a47f0c2cb326"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 8501,
+    "first_ordinal": 106255,
+    "last_ordinal": 114755,
+    "size": 3655710,
+    "sha256": "bdcc4ccd96bd825e6c042bd088956915082d53dd28c02ea18cdc05cfbf7c31f3"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 57378,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 114755,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 347274844,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T13:24:51Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/burmese/canonical.txt",
+   "dev-data/burmese/index.json"
+  ],
+  "language": "burmese"
+ }
+}

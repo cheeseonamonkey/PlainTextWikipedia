@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "marathi",
+ "catalog_key": "marathi",
+ "sample": false,
+ "articles": 103461,
+ "canonical_bytes": 357130397,
+ "canonical_sha256": "6db2d256dd9ec0a4b97d9a5a4a45edf016b29870d6664d7004d9c74bb9a69294",
+ "packed_bytes": 36870202,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 9.68615243822098
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 36870202,
+   "sha256": "a05d4242a0b6d38a91725ff87a1a54fe860398d3a59b96b87afc2b13cd02fcc9",
+   "articles": 103461,
+   "raw_bytes": 357130397
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 103461,
+    "first_ordinal": 0,
+    "last_ordinal": 103460,
+    "size": 38282406,
+    "sha256": "3c29cdd0f25da48d6144c5f06e3e6fed6db7f58cf680356df3715c98cee7c358"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 51730,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 103460,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 357130397,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T13:24:26Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/marathi/canonical.txt",
+   "dev-data/marathi/index.json"
+  ],
+  "language": "marathi"
+ }
+}
