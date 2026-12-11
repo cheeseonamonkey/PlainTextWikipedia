@@ -1,0 +1,269 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "vietnamese",
+ "catalog_key": "vietnamese",
+ "sample": false,
+ "articles": 1304751,
+ "canonical_bytes": 2070404104,
+ "canonical_sha256": "559fb5fdb049abee3485af7c779c616133113d9db454273ec0fc4d76db51f478",
+ "packed_bytes": 406693788,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 5.090818116946502
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71318069,
+   "sha256": "0ed0dee7d8a08ab657dc24569bc5c44412326cf0eba0cdf91d1a5f3a0f1029ac",
+   "articles": 37086,
+   "raw_bytes": 319164993
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 40926732,
+   "sha256": "3c4589b8b22f2e25a64d9fa07090100a5e8b0f57b42c19c6bdb739ad9740a02c",
+   "articles": 83900,
+   "raw_bytes": 198230987
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71321500,
+   "sha256": "209fbe416d07562972bf50bda6c8001323ba5f2c64e6c061d8842b22dcac0fbf",
+   "articles": 687585,
+   "raw_bytes": 454822617
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 11341973,
+   "sha256": "644a1ab1c38abbabe926ff37f649586121f66f793bc97aadc200cfcdc247398c",
+   "articles": 76014,
+   "raw_bytes": 63230057
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71306672,
+   "sha256": "791df5b7b70055abb0cf5e6738e1ea37b1a276c7a57331cd83c0963b5470e56d",
+   "articles": 279869,
+   "raw_bytes": 356647557
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 33910925,
+   "sha256": "b9632da9f9e95126ad86ca7a08383ad168f77b530ca6e8ad2aa01c88acc2f419",
+   "articles": 49841,
+   "raw_bytes": 161015296
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71330124,
+   "sha256": "aa1b35c6c2574acddc676af7bef8c6344a43793efa62802a1f1dded0d877d167",
+   "articles": 65249,
+   "raw_bytes": 334104445
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 35237793,
+   "sha256": "82921443afa6db4b9a8d29611c37ed836b3251a923001f1ff53f6a991ec3c262",
+   "articles": 25210,
+   "raw_bytes": 183188152
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 37086,
+    "first_ordinal": 0,
+    "last_ordinal": 37085,
+    "size": 9080265,
+    "sha256": "11c8c498dec3c2d3695590a0761b3930a6b3c43aa71aa59b635746f200d6c7db"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 83900,
+    "first_ordinal": 37086,
+    "last_ordinal": 120985,
+    "size": 19711768,
+    "sha256": "8a46cfbe421846dc9683f768227d834e49576497a981044ebd477b90a61fa175"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 211931,
+    "first_ordinal": 120986,
+    "last_ordinal": 332916,
+    "size": 50331561,
+    "sha256": "7775414570e34c50a2a1db41cd0df408fe06ca6ba32341498a8542b3baf92f5b"
+   },
+   {
+    "name": "block-0002.part-0001.json",
+    "block": 2,
+    "part": 1,
+    "articles": 206058,
+    "first_ordinal": 332917,
+    "last_ordinal": 538974,
+    "size": 50331474,
+    "sha256": "e04770be7f21d223b54a25c483c36c55b0912b0d9222eebfa0dacda9b19f03aa"
+   },
+   {
+    "name": "block-0002.part-0002.json",
+    "block": 2,
+    "part": 2,
+    "articles": 210304,
+    "first_ordinal": 538975,
+    "last_ordinal": 749278,
+    "size": 50331565,
+    "sha256": "b75d43a7337cf15f9500cd254fde1f71afae7456e456d9cdc39422f47a4a0380"
+   },
+   {
+    "name": "block-0002.part-0003.json",
+    "block": 2,
+    "part": 3,
+    "articles": 59291,
+    "first_ordinal": 749279,
+    "last_ordinal": 808569,
+    "size": 14144199,
+    "sha256": "c787675ce995c8693278323776b9fe9ceed10db6b8c23a9dd193c9a689ccb9c6"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 76014,
+    "first_ordinal": 808570,
+    "last_ordinal": 884583,
+    "size": 18132905,
+    "sha256": "643b76508381c41caff26d6433ff076bf7b0dd34d857739195c1083399cf11d9"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 211258,
+    "first_ordinal": 884584,
+    "last_ordinal": 1095841,
+    "size": 50331631,
+    "sha256": "550d529156c10992f782d941c133e1ca6a9f331e4c29c8d52afcc3c5a148ed85"
+   },
+   {
+    "name": "block-0004.part-0001.json",
+    "block": 4,
+    "part": 1,
+    "articles": 68610,
+    "first_ordinal": 1095842,
+    "last_ordinal": 1164451,
+    "size": 17553909,
+    "sha256": "dc24f29d8a84d0025deaef7e0bb7c8146c875e1e98f5a04bca4785ab2839671f"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 49841,
+    "first_ordinal": 1164452,
+    "last_ordinal": 1214292,
+    "size": 12357495,
+    "sha256": "479f47fad00807dabdde599cd1836f5b46f6d9ceefaade6dcf0766d2c909cd06"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 65248,
+    "first_ordinal": 1214293,
+    "last_ordinal": 1279540,
+    "size": 17134654,
+    "sha256": "a547022dff6d3a3b2d9d43dab3eae628c57f7a6a40710ee380d38403b12f30f4"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 25210,
+    "first_ordinal": 1279541,
+    "last_ordinal": 1304750,
+    "size": 6751500,
+    "sha256": "ec9c77247f527d96d572aec3c5771547ff4475c9378447b499f5c58e71dd98c1"
+   }
+  ]
+ },
+ "catalog_sha256": "c6840f687795144d8d7001abd78dc125044f7b46fa45635c932ea72305affcd6",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 60493,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 120985,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 502784,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 884583,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 1049438,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 1214292,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 1259521,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 1304750,
+    "block": 7,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 2070404104,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T23:03:35Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/vietnamese/canonical.txt",
+   "dev-data/vietnamese/index.json"
+  ],
+  "language": "vietnamese"
+ }
+}
