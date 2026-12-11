@@ -1,0 +1,327 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "arabic",
+ "catalog_key": "arabic",
+ "sample": false,
+ "articles": 1334051,
+ "canonical_bytes": 4250575566,
+ "canonical_sha256": "05f74032f7400da8bb732279b81c1073660372fea23e9e0d3ef60902e15c720f",
+ "packed_bytes": 734295135,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 5.788647320944051
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71321063,
+   "sha256": "702e8d10212e7619e08d306645adc38011dfd985ef774ab8163a9b447bc3e08a",
+   "articles": 29623,
+   "raw_bytes": 355992132
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 71316763,
+   "sha256": "6af6ed79efca25b8a3ab34ac36d881b0bd44e03565fa7a245b12b360f8ec190c",
+   "articles": 71630,
+   "raw_bytes": 365061467
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 63717201,
+   "sha256": "f34f7a1ce911e3a353933848e5f9a7ab4fefcc85362537fda46b15dfe7a526dc",
+   "articles": 79974,
+   "raw_bytes": 341438324
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 71319629,
+   "sha256": "3d05e88937ea147105e7d96eea784e6ac62391fd0d95046bd11478eaea355e5b",
+   "articles": 158449,
+   "raw_bytes": 445131023
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71313468,
+   "sha256": "4508236dbba666eaec4e29577177eb1bcd82ab738334e53e7e07ea75356d896b",
+   "articles": 187643,
+   "raw_bytes": 437744543
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 30061054,
+   "sha256": "fddbef37525d12e3bbf9c68a21f47e8cc96ed4c0e5691efa01188db655e6743a",
+   "articles": 65988,
+   "raw_bytes": 179847235
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71317677,
+   "sha256": "ec31a7459ea4c6c8f5741201068cddcf7d7ab6822d1fe7a040373834e7053a2a",
+   "articles": 385886,
+   "raw_bytes": 570436094
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 71322564,
+   "sha256": "2c6c6604966222d556e22545bb485137e13c08bfe49ffe66443e063de3ee003c",
+   "articles": 112787,
+   "raw_bytes": 384177708
+  },
+  {
+   "name": "block-0008.zst",
+   "size": 18383270,
+   "sha256": "67eabc92842fe00ad0cba9dab8d299b047d98af7ad97d824f15424c9b7c3163f",
+   "articles": 27851,
+   "raw_bytes": 108224250
+  },
+  {
+   "name": "block-0009.zst",
+   "size": 71321789,
+   "sha256": "404e01a10ed19f3ad62c2d9dcd89ed6e4f5d5dd1c1db72b7068a2d71f1740b84",
+   "articles": 104924,
+   "raw_bytes": 399115792
+  },
+  {
+   "name": "block-0010.zst",
+   "size": 71322029,
+   "sha256": "ea1873f138cb38125fc5c0177e8a8e0f9a24080077d82acf16b431a60d918f28",
+   "articles": 64435,
+   "raw_bytes": 384870897
+  },
+  {
+   "name": "block-0011.zst",
+   "size": 51578628,
+   "sha256": "a7f3c46be3f389c0fed3f502a4a5962cd29259a2ee74a4304eed3236ec21ff74",
+   "articles": 44864,
+   "raw_bytes": 278536101
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 29623,
+    "first_ordinal": 0,
+    "last_ordinal": 29622,
+    "size": 8400302,
+    "sha256": "97542a0b28b59c2a153b24eb5974dba4ade2a4dfad7c2830b7abdb224ea97dd2"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 71630,
+    "first_ordinal": 29623,
+    "last_ordinal": 101252,
+    "size": 21996620,
+    "sha256": "a713cf17290bb61af8901882b953a3116f70d4734f3f487ab878720b0efd3fa1"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 79974,
+    "first_ordinal": 101253,
+    "last_ordinal": 181226,
+    "size": 24438517,
+    "sha256": "e004d38f0073f030deb6b5ba934539543922ae389adad880465db6c7dbdafd6d"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 158448,
+    "first_ordinal": 181227,
+    "last_ordinal": 339674,
+    "size": 49820448,
+    "sha256": "30d00dea6f5eaa15c842a374a737abd947534a9a78e9a4ee7c09c9097827f478"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 155703,
+    "first_ordinal": 339675,
+    "last_ordinal": 495377,
+    "size": 50331507,
+    "sha256": "08fbf7e4d500f3e615ddcdbcd6c4a01c1bdd5d79168052644baec7c01183de34"
+   },
+   {
+    "name": "block-0004.part-0001.json",
+    "block": 4,
+    "part": 1,
+    "articles": 31940,
+    "first_ordinal": 495378,
+    "last_ordinal": 527317,
+    "size": 10080961,
+    "sha256": "29d76412e74b5c6dc31258fcc84ac33ef54f27d54e61c70462bafdcbd07a6770"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 65988,
+    "first_ordinal": 527318,
+    "last_ordinal": 593305,
+    "size": 19882431,
+    "sha256": "4b81678f2967cab09e9501a85d509a7fdcef6419a98f30aa10a0b47bfc1979b8"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 167755,
+    "first_ordinal": 593306,
+    "last_ordinal": 761060,
+    "size": 50331287,
+    "sha256": "9198a7116bfb3e5ce0cfed90ab713bc7563ab535839bfb847cfaf4c9673d78ac"
+   },
+   {
+    "name": "block-0006.part-0001.json",
+    "block": 6,
+    "part": 1,
+    "articles": 159333,
+    "first_ordinal": 761061,
+    "last_ordinal": 920393,
+    "size": 50331462,
+    "sha256": "4de4cc83e41a7fce87fff22ad6262b36e11ab16b0f5093b619b88a0ec4ca9d53"
+   },
+   {
+    "name": "block-0006.part-0002.json",
+    "block": 6,
+    "part": 2,
+    "articles": 58797,
+    "first_ordinal": 920394,
+    "last_ordinal": 979190,
+    "size": 17597932,
+    "sha256": "816702b760b877959a7eeb1d99a08406399b8cb5bed6aaa50e3343300f7dc66a"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 112787,
+    "first_ordinal": 979191,
+    "last_ordinal": 1091977,
+    "size": 36776637,
+    "sha256": "95b6bc9732feda5ba590c039b794c154fa39db3524296657278b6e99b3388dcc"
+   },
+   {
+    "name": "block-0008.json",
+    "block": 8,
+    "part": 0,
+    "articles": 27851,
+    "first_ordinal": 1091978,
+    "last_ordinal": 1119828,
+    "size": 9131551,
+    "sha256": "19ddbdd5f78a91285aef2172daea232eb23f09119f1091b7ab8851ab24f7ad80"
+   },
+   {
+    "name": "block-0009.json",
+    "block": 9,
+    "part": 0,
+    "articles": 104923,
+    "first_ordinal": 1119829,
+    "last_ordinal": 1224751,
+    "size": 33664432,
+    "sha256": "baf10b0a8fa5bf42ed7c0f6f1c915f1e0f0ede1bacd9d036040feb2df5be1575"
+   },
+   {
+    "name": "block-0010.json",
+    "block": 10,
+    "part": 0,
+    "articles": 64435,
+    "first_ordinal": 1224752,
+    "last_ordinal": 1289186,
+    "size": 21464417,
+    "sha256": "e9597f735730d645fd524e5fd0f03fa5cf18d35f7d267bb3f5a4ab43f31f5d90"
+   },
+   {
+    "name": "block-0011.json",
+    "block": 11,
+    "part": 0,
+    "articles": 44864,
+    "first_ordinal": 1289187,
+    "last_ordinal": 1334050,
+    "size": 14972295,
+    "sha256": "2d352830d55a42fe1994989d0777c70ec0fd955739a60a7c4350910348022363"
+   }
+  ]
+ },
+ "catalog_sha256": "61769cb44409bdb7ff81c1e958a8619a6c55a45e0ffc5220aefb4dfd53b81f6f",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 90613,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 181226,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 387266,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 593305,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 856567,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 1119828,
+    "block": 8,
+    "pass": true
+   },
+   {
+    "ordinal": 1226939,
+    "block": 10,
+    "pass": true
+   },
+   {
+    "ordinal": 1334050,
+    "block": 11,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 4250575566,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-11T10:39:35Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/arabic/canonical.txt",
+   "dev-data/arabic/index.json"
+  ],
+  "language": "arabic"
+ }
+}

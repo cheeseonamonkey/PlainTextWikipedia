@@ -1,0 +1,207 @@
+{"key": "cheyenne", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 50591, "articles": 1125, "canonical_bytes": 175356, "seconds": 0.9}
+{"key": "inupiaq", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 79250, "articles": 850, "canonical_bytes": 232187, "seconds": 1.0}
+{"key": "chamorro", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 61526, "articles": 639, "canonical_bytes": 215169, "seconds": 1.0}
+{"key": "tahitian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 94009, "articles": 1392, "canonical_bytes": 405539, "seconds": 1.3}
+{"key": "bislama", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 114327, "articles": 1614, "canonical_bytes": 412827, "seconds": 0.8}
+{"key": "tok-pisin", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 155729, "articles": 1451, "canonical_bytes": 532722, "seconds": 1.1}
+{"key": "inuktitut", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 123322, "articles": 619, "canonical_bytes": 533991, "seconds": 1.2}
+{"key": "dinka", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 189363, "articles": 473, "canonical_bytes": 580147, "seconds": 1.0}
+{"key": "bambara", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 190047, "articles": 1343, "canonical_bytes": 638065, "seconds": 1.4}
+{"key": "romani", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 238596, "articles": 840, "canonical_bytes": 671323, "seconds": 1.1}
+{"key": "aramaic-syriac", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 173060, "articles": 1961, "canonical_bytes": 759529, "seconds": 1.5}
+{"key": "kalmyk", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 162634, "articles": 1756, "canonical_bytes": 894561, "seconds": 1.8}
+{"key": "nahuatl", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 289145, "articles": 1492, "canonical_bytes": 972232, "seconds": 2.1}
+{"key": "atikamekw", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 247653, "articles": 2096, "canonical_bytes": 990799, "seconds": 2.3}
+{"key": "fijian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 275333, "articles": 1731, "canonical_bytes": 1026093, "seconds": 1.9}
+{"key": "paiwan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 304307, "articles": 442, "canonical_bytes": 1090553, "seconds": 1.9}
+{"key": "tongan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 277238, "articles": 1937, "canonical_bytes": 1095404, "seconds": 2.2}
+{"key": "tigrinya", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 265835, "articles": 551, "canonical_bytes": 1146897, "seconds": 2.0}
+{"key": "jamaican-patois", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 379685, "articles": 1786, "canonical_bytes": 1132530, "seconds": 2.2}
+{"key": "venda", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 301569, "articles": 1298, "canonical_bytes": 1200716, "seconds": 2.2}
+{"key": "samoan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 346193, "articles": 1274, "canonical_bytes": 1230653, "seconds": 2.1}
+{"key": "kirundi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 318444, "articles": 1170, "canonical_bytes": 1253458, "seconds": 2.1}
+{"key": "kongo", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 342229, "articles": 2245, "canonical_bytes": 1493952, "seconds": 2.5}
+{"key": "adyghe", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 325185, "articles": 804, "canonical_bytes": 1523370, "seconds": 2.8}
+{"key": "pangasinan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 307004, "articles": 2811, "canonical_bytes": 1668748, "seconds": 1.9}
+{"key": "gothic", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 271570, "articles": 1159, "canonical_bytes": 1549213, "seconds": 3.1}
+{"key": "pipil-nawat", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 529204, "articles": 989, "canonical_bytes": 1999868, "seconds": 3.8}
+{"key": "chichewa", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 565921, "articles": 1289, "canonical_bytes": 2026035, "seconds": 3.8}
+{"key": "swati", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 608838, "articles": 1472, "canonical_bytes": 2082205, "seconds": 4.1}
+{"key": "ewe", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 591369, "articles": 1723, "canonical_bytes": 2237922, "seconds": 4.7}
+{"key": "tsonga", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 660849, "articles": 1578, "canonical_bytes": 2504929, "seconds": 5.2}
+{"key": "lojban", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 444017, "articles": 1758, "canonical_bytes": 2691754, "seconds": 5.4}
+{"key": "emilian-romagnol", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 550018, "articles": 14145, "canonical_bytes": 2732944, "seconds": 5.3}
+{"key": "hawaiian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 657515, "articles": 3013, "canonical_bytes": 2768228, "seconds": 5.1}
+{"key": "gagauz", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 827320, "articles": 3143, "canonical_bytes": 2849777, "seconds": 4.0}
+{"key": "nigerian-pidgin", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1028586, "articles": 1901, "canonical_bytes": 3354040, "seconds": 3.8}
+{"key": "wolof", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 906677, "articles": 1811, "canonical_bytes": 3535559, "seconds": 6.8}
+{"key": "norman", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 794608, "articles": 5107, "canonical_bytes": 3578592, "seconds": 7.7}
+{"key": "kabardian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 688321, "articles": 1717, "canonical_bytes": 3411696, "seconds": 7.8}
+{"key": "livvi-karelian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 988134, "articles": 5412, "canonical_bytes": 3683287, "seconds": 8.7}
+{"key": "old-english", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1188164, "articles": 5399, "canonical_bytes": 3698060, "seconds": 8.3}
+{"key": "fon", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 657133, "articles": 6176, "canonical_bytes": 4029677, "seconds": 8.0}
+{"key": "northern-sami", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 985409, "articles": 8096, "canonical_bytes": 3772627, "seconds": 8.8}
+{"key": "acehnese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 656615, "articles": 13186, "canonical_bytes": 4228819, "seconds": 8.5}
+{"key": "maori", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 558953, "articles": 8117, "canonical_bytes": 4436757, "seconds": 7.2}
+{"key": "northern-sotho", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 835247, "articles": 9543, "canonical_bytes": 4262539, "seconds": 11.1}
+{"key": "toki-pona", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1043740, "articles": 4519, "canonical_bytes": 4629377, "seconds": 10.7}
+{"key": "southern-sotho", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1225752, "articles": 2713, "canonical_bytes": 4627462, "seconds": 11.4}
+{"key": "lingala", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1149048, "articles": 5600, "canonical_bytes": 4667870, "seconds": 9.9}
+{"key": "arpitan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1042938, "articles": 5873, "canonical_bytes": 4684897, "seconds": 12.0}
+{"key": "atayal", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1059980, "articles": 2954, "canonical_bytes": 5095994, "seconds": 10.5}
+{"key": "aymara", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 938229, "articles": 5474, "canonical_bytes": 4943282, "seconds": 11.1}
+{"key": "seediq", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1481646, "articles": 1973, "canonical_bytes": 5224079, "seconds": 13.5}
+{"key": "komi-permyak", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 918391, "articles": 3525, "canonical_bytes": 5414608, "seconds": 10.5}
+{"key": "xhosa", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1881325, "articles": 3097, "canonical_bytes": 5974973, "seconds": 12.2}
+{"key": "tigre", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1061858, "articles": 386, "canonical_bytes": 5292513, "seconds": 12.4}
+{"key": "oromo", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1465973, "articles": 2418, "canonical_bytes": 5390576, "seconds": 12.7}
+{"key": "ladino", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1619747, "articles": 4128, "canonical_bytes": 5976402, "seconds": 15.5}
+{"key": "cornish", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1754917, "articles": 7321, "canonical_bytes": 6004576, "seconds": 14.2}
+{"key": "kabyle", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1953546, "articles": 6373, "canonical_bytes": 6470829, "seconds": 16.2}
+{"key": "central-dusun", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1953360, "articles": 2242, "canonical_bytes": 6678733, "seconds": 16.4}
+{"key": "amis", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1737540, "articles": 1909, "canonical_bytes": 6914219, "seconds": 15.7}
+{"key": "neapolitan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1648090, "articles": 15059, "canonical_bytes": 6694218, "seconds": 17.0}
+{"key": "picard", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1994064, "articles": 6280, "canonical_bytes": 7299504, "seconds": 18.1}
+{"key": "buryat", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1509259, "articles": 2944, "canonical_bytes": 7528918, "seconds": 18.4}
+{"key": "udmurt", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1385182, "articles": 5923, "canonical_bytes": 7630786, "seconds": 17.8}
+{"key": "hill-mari", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1487233, "articles": 10545, "canonical_bytes": 8381058, "seconds": 18.0}
+{"key": "karachay-balkar", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1498677, "articles": 3019, "canonical_bytes": 8296608, "seconds": 21.4}
+{"key": "guarani", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2239485, "articles": 6061, "canonical_bytes": 8329217, "seconds": 21.5}
+{"key": "altai", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1147482, "articles": 1119, "canonical_bytes": 8474662, "seconds": 23.6}
+{"key": "manx", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2191127, "articles": 7126, "canonical_bytes": 8789727, "seconds": 28.7}
+{"key": "friulian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2521525, "articles": 6083, "canonical_bytes": 8982224, "seconds": 30.6}
+{"key": "papiamento", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2739839, "articles": 5777, "canonical_bytes": 10251289, "seconds": 34.2}
+{"key": "shona", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2317852, "articles": 12226, "canonical_bytes": 10355797, "seconds": 31.8}
+{"key": "inari-sami", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2335182, "articles": 6746, "canonical_bytes": 10906960, "seconds": 29.9}
+{"key": "komi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1887369, "articles": 6170, "canonical_bytes": 10913723, "seconds": 28.2}
+{"key": "kapampangan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2888432, "articles": 10514, "canonical_bytes": 11231933, "seconds": 32.2}
+{"key": "erzya", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1991611, "articles": 8559, "canonical_bytes": 11554421, "seconds": 38.1}
+{"key": "moksha", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1899426, "articles": 7722, "canonical_bytes": 12602834, "seconds": 33.1}
+{"key": "extremaduran", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3598532, "articles": 4424, "canonical_bytes": 12070341, "seconds": 41.7}
+{"key": "zulu", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3027170, "articles": 13617, "canonical_bytes": 11903065, "seconds": 42.7}
+{"key": "navajo", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 830064, "articles": 22621, "canonical_bytes": 12919968, "seconds": 35.2}
+{"key": "twi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3169924, "articles": 5633, "canonical_bytes": 13012946, "seconds": 40.9}
+{"key": "sardinian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3894770, "articles": 7981, "canonical_bytes": 13828300, "seconds": 52.3}
+{"key": "walloon", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3897132, "articles": 13064, "canonical_bytes": 14462266, "seconds": 54.2}
+{"key": "portuguese-sample", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3971807, "articles": 559, "canonical_bytes": 14908431, "seconds": 55.6}
+{"key": "abkhaz", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2383378, "articles": 6791, "canonical_bytes": 14938167, "seconds": 44.2}
+{"key": "corsican", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3354311, "articles": 9512, "canonical_bytes": 15000578, "seconds": 54.7}
+{"key": "scottish-gaelic", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3599130, "articles": 16153, "canonical_bytes": 15686099, "seconds": 55.9}
+{"key": "ligurian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 4352626, "articles": 11610, "canonical_bytes": 16246047, "seconds": 54.6}
+{"key": "veps", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3795563, "articles": 7113, "canonical_bytes": 16162390, "seconds": 55.1}
+{"key": "tuvan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3016301, "articles": 4221, "canonical_bytes": 16814539, "seconds": 52.1}
+{"key": "luganda", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 4075033, "articles": 7145, "canonical_bytes": 17435290, "seconds": 57.7}
+{"key": "sakizaya", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 4544076, "articles": 5625, "canonical_bytes": 18027424, "seconds": 52.3}
+{"key": "ilocano", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3866622, "articles": 15541, "canonical_bytes": 18408475, "seconds": 55.8}
+{"key": "lao", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2832993, "articles": 6143, "canonical_bytes": 19752662, "seconds": 56.4}
+{"key": "mirandese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 5659154, "articles": 4599, "canonical_bytes": 20425989, "seconds": 77.1}
+{"key": "meadow-mari", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2532056, "articles": 11437, "canonical_bytes": 20570853, "seconds": 56.6}
+{"key": "shilha", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 1771393, "articles": 10968, "canonical_bytes": 20994676, "seconds": 56.1}
+{"key": "quechua", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 4424707, "articles": 24900, "canonical_bytes": 21115402, "seconds": 70.5}
+{"key": "classical-chinese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 8025810, "articles": 14552, "canonical_bytes": 22716550, "seconds": 77.1}
+{"key": "kinyarwanda", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 5407714, "articles": 12370, "canonical_bytes": 21617040, "seconds": 85.5}
+{"key": "amharic", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 4761571, "articles": 14485, "canonical_bytes": 25220904, "seconds": 89.7}
+{"key": "volapuk", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 3701536, "articles": 56351, "canonical_bytes": 26832480, "seconds": 81.8}
+{"key": "somali", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 7647183, "articles": 15560, "canonical_bytes": 29608293, "seconds": 106.0}
+{"key": "tswana", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 7104557, "articles": 7323, "canonical_bytes": 30689733, "seconds": 107.1}
+{"key": "balinese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 6622943, "articles": 39277, "canonical_bytes": 37799221, "seconds": 94.7}
+{"key": "piedmontese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 6268761, "articles": 71562, "canonical_bytes": 37198340, "seconds": 123.9}
+{"key": "standard-moroccan-amazigh", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 2419854, "articles": 12253, "canonical_bytes": 38299631, "seconds": 84.3}
+{"key": "venetian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 8068869, "articles": 69653, "canonical_bytes": 38182587, "seconds": 128.0}
+{"key": "yoruba", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 9493263, "articles": 42333, "canonical_bytes": 43623121, "seconds": 129.8}
+{"key": "lombard", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 9709586, "articles": 80294, "canonical_bytes": 43893271, "seconds": 143.2}
+{"key": "central-bikol", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 12379945, "articles": 22899, "canonical_bytes": 47064018, "seconds": 172.6}
+{"key": "scots", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 11950735, "articles": 34313, "canonical_bytes": 47119545, "seconds": 165.3}
+{"key": "ido", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 8621965, "articles": 65194, "canonical_bytes": 49987517, "seconds": 160.4}
+{"key": "dagbani", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 11408462, "articles": 16009, "canonical_bytes": 51145524, "seconds": 147.4}
+{"key": "sundanese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 10946686, "articles": 62947, "canonical_bytes": 52139903, "seconds": 157.9}
+{"key": "fulah", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 13533633, "articles": 34222, "canonical_bytes": 56385566, "seconds": 192.0}
+{"key": "maltese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 14942611, "articles": 8039, "canonical_bytes": 58289804, "seconds": 208.9}
+{"key": "sakha", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 9516194, "articles": 18457, "canonical_bytes": 62208705, "seconds": 213.1}
+{"key": "kurdish", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 13977086, "articles": 92069, "canonical_bytes": 64803471, "seconds": 210.6}
+{"key": "haitian-creole", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 11329566, "articles": 73609, "canonical_bytes": 66130687, "seconds": 186.2}
+{"key": "uyghur", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 12815313, "articles": 10598, "canonical_bytes": 81427336, "seconds": 274.3}
+{"key": "irish", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 19882278, "articles": 64462, "canonical_bytes": 78901176, "seconds": 303.8}
+{"key": "javanese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 20209768, "articles": 76148, "canonical_bytes": 81722661, "seconds": 271.5}
+{"key": "odia", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 11576918, "articles": 21137, "canonical_bytes": 96107114, "seconds": 296.9}
+{"key": "aragonese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 20612730, "articles": 86975, "canonical_bytes": 97335253, "seconds": 343.1}
+{"key": "sindhi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 20850586, "articles": 23018, "canonical_bytes": 105562352, "seconds": 357.9}
+{"key": "luxembourgish", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 26442624, "articles": 67970, "canonical_bytes": 109716307, "seconds": 391.7}
+{"key": "minangkabau", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 9379272, "articles": 230269, "canonical_bytes": 110682519, "seconds": 418.7}
+{"key": "malagasy", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 17613450, "articles": 104115, "canonical_bytes": 111783639, "seconds": 384.6}
+{"key": "breton", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 30138220, "articles": 91840, "canonical_bytes": 116884725, "seconds": 426.1}
+{"key": "icelandic", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 28202913, "articles": 60593, "canonical_bytes": 118769241, "seconds": 424.5}
+{"key": "swahili", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 27117140, "articles": 129188, "canonical_bytes": 124058205, "seconds": 427.7}
+{"key": "gujarati", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 15218373, "articles": 31012, "canonical_bytes": 128375106, "seconds": 369.2}
+{"key": "khmer", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 15674912, "articles": 14558, "canonical_bytes": 129264862, "seconds": 376.8}
+{"key": "pashto", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 25822445, "articles": 23247, "canonical_bytes": 129390229, "seconds": 470.9}
+{"key": "tagalog", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 31004826, "articles": 49706, "canonical_bytes": 131591004, "seconds": 468.4}
+{"key": "mongolian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 22817701, "articles": 31958, "canonical_bytes": 137246575, "seconds": 455.4}
+{"key": "nepali", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 16754858, "articles": 30450, "canonical_bytes": 138807451, "seconds": 426.7}
+{"key": "occitan", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 34932927, "articles": 91101, "canonical_bytes": 138845669, "seconds": 534.2}
+{"key": "kyrgyz", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 22392027, "articles": 77015, "canonical_bytes": 169146819, "seconds": 528.4}
+{"key": "tajik", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 22619878, "articles": 119134, "canonical_bytes": 172416981, "seconds": 551.8}
+{"key": "latin", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 42024930, "articles": 142447, "canonical_bytes": 173428686, "seconds": 636.1}
+{"key": "igbo", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 41535633, "articles": 56505, "canonical_bytes": 174612510, "seconds": 670.1}
+{"key": "west-frisian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 44165471, "articles": 60885, "canonical_bytes": 176730907, "seconds": 704.0}
+{"key": "sinhala", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 26071612, "articles": 29036, "canonical_bytes": 191746035, "seconds": 646.2}
+{"key": "assamese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 28812681, "articles": 25902, "canonical_bytes": 216111250, "seconds": 749.1}
+{"key": "punjabi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 38839731, "articles": 60014, "canonical_bytes": 276188218, "seconds": 836.6}
+{"key": "bosnian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 69231663, "articles": 98781, "canonical_bytes": 290198847, "seconds": 869.9}
+{"key": "afrikaans", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 70340026, "articles": 131204, "canonical_bytes": 285078152, "seconds": 936.5}
+{"key": "albanian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 74886315, "articles": 116108, "canonical_bytes": 290803858, "seconds": 972.1}
+{"key": "bashkir", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 49245927, "articles": 64289, "canonical_bytes": 326893000, "seconds": 943.3}
+{"key": "marathi", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 36870202, "articles": 103461, "canonical_bytes": 357130397, "seconds": 896.5}
+{"key": "latvian", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 77028077, "articles": 146200, "canonical_bytes": 314424170, "seconds": 1045.8}
+{"key": "burmese", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 35144217, "articles": 114756, "canonical_bytes": 347274844, "seconds": 957.6}
+{"key": "welsh", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 50257460, "articles": 284725, "canonical_bytes": 400510257, "seconds": 940.5}
+{"key": "hausa", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 99861224, "articles": 123808, "canonical_bytes": 407527924, "seconds": 1387.4}
+{"key": "lithuanian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 104028582, "articles": 224286, "canonical_bytes": 409708245, "seconds": 1392.2}
+{"key": "simpleenglish", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 101184353, "articles": 286102, "canonical_bytes": 422649347, "seconds": 1388.6}
+{"key": "kannada", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 64166402, "articles": 36954, "canonical_bytes": 498319628, "seconds": 1514.5}
+{"key": "uzbek", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 110322964, "articles": 366563, "canonical_bytes": 491607676, "seconds": 1536.9}
+{"key": "slovak", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 136684470, "articles": 257300, "canonical_bytes": 544487741, "seconds": 1687.7}
+{"key": "asturian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 141734067, "articles": 141333, "canonical_bytes": 536088292, "seconds": 1838.1}
+{"key": "croatian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 151992343, "articles": 222271, "canonical_bytes": 548605391, "seconds": 1904.5}
+{"key": "estonian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 153998921, "articles": 262341, "canonical_bytes": 552992105, "seconds": 1933.4}
+{"key": "serbo-croatian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 126155819, "articles": 461894, "canonical_bytes": 572627794, "seconds": 1834.9}
+{"key": "malayalam", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 74335905, "articles": 89966, "canonical_bytes": 575271521, "seconds": 1808.8}
+{"key": "waray", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 34526569, "articles": 1267077, "canonical_bytes": 599336900, "seconds": 1314.8}
+{"key": "kazakh", "status": "packed", "reason": null, "blocks": 1, "packed_bytes": 79249683, "articles": 248574, "canonical_bytes": 585857083, "seconds": 1651.8}
+{"key": "azerbaijani", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 134115266, "articles": 217790, "canonical_bytes": 579509651, "seconds": 1873.5}
+{"key": "malay", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 142413578, "articles": 444993, "canonical_bytes": 623666723, "seconds": 1895.7}
+{"key": "slovenian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 169930714, "articles": 199166, "canonical_bytes": 633387000, "seconds": 2136.5}
+{"key": "galician", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 167973613, "articles": 235151, "canonical_bytes": 646553870, "seconds": 2335.8}
+{"key": "esperanto", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 164901812, "articles": 389454, "canonical_bytes": 659232086, "seconds": 2246.2}
+{"key": "hindi", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 103616844, "articles": 175670, "canonical_bytes": 797161648, "seconds": 3009.5}
+{"key": "danish", "status": "packed", "reason": null, "blocks": 3, "packed_bytes": 185961520, "articles": 316155, "canonical_bytes": 680174145, "seconds": 3057.6}
+{"key": "basque", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 165630035, "articles": 486647, "canonical_bytes": 752005388, "seconds": 3126.0}
+{"key": "belarusian", "status": "packed", "reason": null, "blocks": 2, "packed_bytes": 134706929, "articles": 267075, "canonical_bytes": 797645670, "seconds": 3375.1}
+{"key": "bulgarian", "status": "packed", "blocks": 4, "packed_bytes": 231147051, "articles": 312259, "canonical_bytes": 1336638435, "seconds": 764.5}
+{"key": "armenian", "status": "packed", "blocks": 7, "packed_bytes": 280590885, "articles": 332013, "canonical_bytes": 1747453540, "seconds": 1283.5}
+{"key": "bengali", "status": "packed", "blocks": 4, "packed_bytes": 201378914, "articles": 192123, "canonical_bytes": 1690555388, "seconds": 1319.0}
+{"key": "chechen", "status": "packed", "blocks": 4, "packed_bytes": 18478663, "articles": 868006, "canonical_bytes": 1449384061, "seconds": 351.8}
+{"key": "georgian", "status": "packed", "blocks": 4, "packed_bytes": 114117184, "articles": 199656, "canonical_bytes": 949051850, "seconds": 679.2}
+{"key": "greek", "status": "packed", "blocks": 8, "packed_bytes": 303238684, "articles": 273374, "canonical_bytes": 1781546844, "seconds": 1341.7}
+{"key": "macedonian", "status": "packed", "blocks": 4, "packed_bytes": 143205370, "articles": 165064, "canonical_bytes": 885959280, "seconds": 674.9}
+{"key": "norwegian", "status": "packed", "blocks": 8, "packed_bytes": 329544215, "articles": 691660, "canonical_bytes": 1307342424, "seconds": 1268.8}
+{"key": "tamil", "status": "packed", "blocks": 4, "packed_bytes": 112991881, "articles": 192428, "canonical_bytes": 1026929221, "seconds": 800.2}
+{"key": "tatar", "status": "packed", "blocks": 4, "packed_bytes": 45939961, "articles": 709451, "canonical_bytes": 1482708282, "seconds": 476.6}
+{"key": "telugu", "status": "packed", "blocks": 4, "packed_bytes": 113752133, "articles": 129539, "canonical_bytes": 1200779430, "seconds": 741.2}
+{"key": "thai", "status": "packed", "blocks": 4, "packed_bytes": 192799983, "articles": 188425, "canonical_bytes": 1524725013, "seconds": 1258.2}
+{"key": "urdu", "status": "packed", "blocks": 4, "packed_bytes": 122052199, "articles": 704428, "canonical_bytes": 981618244, "seconds": 745.4}
+{"key": "romanian", "status": "packed", "blocks": 7, "packed_bytes": 304050569, "articles": 549266, "canonical_bytes": 1260569837, "seconds": 1077.4}
+{"key": "turkish", "status": "packed", "blocks": 8, "packed_bytes": 346127609, "articles": 701576, "canonical_bytes": 1433520924, "seconds": 1243.1}
+{"key": "finnish", "status": "packed", "blocks": 8, "packed_bytes": 392940458, "articles": 626113, "canonical_bytes": 1496949573, "seconds": 1441.4}
+{"key": "spanish", "status": "packed", "blocks": 29, "packed_bytes": 1994895290, "articles": 2070348, "canonical_bytes": 8007804985, "seconds": 1103.4}
+{"key": "indonesian", "status": "packed", "blocks": 8, "packed_bytes": 425974363, "articles": 794532, "canonical_bytes": 1727929532, "seconds": 1362.7}
+{"key": "vietnamese", "status": "packed", "blocks": 8, "packed_bytes": 406693788, "articles": 1304751, "canonical_bytes": 2070404104, "seconds": 1478.1}
+{"key": "serbian", "status": "packed", "blocks": 8, "packed_bytes": 400219021, "articles": 709216, "canonical_bytes": 4293650734, "seconds": 2821.4}
+{"key": "hungarian", "status": "packed", "blocks": 12, "packed_bytes": 532572265, "articles": 574744, "canonical_bytes": 2073859170, "seconds": 1765.5}
+{"key": "hebrew", "status": "packed", "blocks": 8, "packed_bytes": 527358206, "articles": 395778, "canonical_bytes": 2570005116, "seconds": 2271.7}
+{"key": "persian", "status": "packed", "blocks": 8, "packed_bytes": 439217007, "articles": 1093898, "canonical_bytes": 2730916380, "seconds": 2143.4}
+{"key": "czech", "status": "packed", "blocks": 8, "packed_bytes": 553888248, "articles": 599162, "canonical_bytes": 2097021192, "seconds": 1782.3}
+{"key": "korean", "status": "packed", "blocks": 11, "packed_bytes": 590453164, "articles": 765873, "canonical_bytes": 2411626635, "seconds": 1871.7}
+{"key": "catalan", "status": "packed", "blocks": 12, "packed_bytes": 650188093, "articles": 804935, "canonical_bytes": 2582809436, "seconds": 2143.4}
+{"key": "swedish", "status": "packed", "blocks": 8, "packed_bytes": 494191548, "articles": 2628260, "canonical_bytes": 2579616334, "seconds": 1963.2}
+{"key": "arabic", "status": "packed", "blocks": 12, "packed_bytes": 734295135, "articles": 1334051, "canonical_bytes": 4250575566, "seconds": 3485.5}
