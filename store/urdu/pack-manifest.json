@@ -1,0 +1,181 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "urdu",
+ "catalog_key": "urdu",
+ "sample": false,
+ "articles": 704428,
+ "canonical_bytes": 981618244,
+ "canonical_sha256": "bd478bf8f301d4b36671e6573395ac10c53fbb690ae9a85b881f051449525e31",
+ "packed_bytes": 122052199,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 8.04261006391208
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 37716587,
+   "sha256": "928925c9506a2381b7de86e9bf2f8b319d3014685ba066764d0410da1c4a83d2",
+   "articles": 132766,
+   "raw_bytes": 245361512
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 39617424,
+   "sha256": "1b0e6e40b9699f0f6b5bc0e67b986a2c560255c006b6b6b92e63cd44a1c20e0d",
+   "articles": 73629,
+   "raw_bytes": 245334795
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 27578131,
+   "sha256": "c4824828e711b86122208bc2c3793da16ae51eae56bd329047b871013aedaa37",
+   "articles": 148866,
+   "raw_bytes": 245377954
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 17140057,
+   "sha256": "d4816958da1ed498175e24f850be1d93bb09ac61375a6729a9a1d4b9d3f04f47",
+   "articles": 349170,
+   "raw_bytes": 245543983
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 132766,
+    "first_ordinal": 0,
+    "last_ordinal": 132765,
+    "size": 40778378,
+    "sha256": "6f3c2c45c735a91a24cec9e3eb2ff40d5be2f55e9f43ab763eec92a3df64c723"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 73628,
+    "first_ordinal": 132766,
+    "last_ordinal": 206393,
+    "size": 23518293,
+    "sha256": "cf341e77578c51c2db3c51bb86fcacbaf240b4892bdc083cb6a89fe18c4d7dab"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 148865,
+    "first_ordinal": 206394,
+    "last_ordinal": 355258,
+    "size": 46546160,
+    "sha256": "77265555412e32b37b11ec25109fb6c32d6fa6f3946f42ae642e8c242390ccdf"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 165609,
+    "first_ordinal": 355259,
+    "last_ordinal": 520867,
+    "size": 50331513,
+    "sha256": "d96f327520ada27e79ab214b5fce3622a93c704ff9a10212f4d17f32a4e3b434"
+   },
+   {
+    "name": "block-0003.part-0001.json",
+    "block": 3,
+    "part": 1,
+    "articles": 166290,
+    "first_ordinal": 520868,
+    "last_ordinal": 687157,
+    "size": 50331585,
+    "sha256": "99e0c1f8fee949a2424d3c9c2f1ca9165a3881f0594d0c926b7e1c1240619110"
+   },
+   {
+    "name": "block-0003.part-0002.json",
+    "block": 3,
+    "part": 2,
+    "articles": 17270,
+    "first_ordinal": 687158,
+    "last_ordinal": 704427,
+    "size": 5316905,
+    "sha256": "5b73da85ef2522a06079b0cb1585e037b8c9627f9949523a9e6b2ba3dba277f7"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 66383,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 132765,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 169579,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 206393,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 280826,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 355258,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 529843,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 704427,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 981618244,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T05:49:49Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/urdu/canonical.txt",
+   "dev-data/urdu/index.json"
+  ],
+  "language": "urdu"
+ }
+}

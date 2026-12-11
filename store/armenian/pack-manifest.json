@@ -1,0 +1,212 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "armenian",
+ "catalog_key": "armenian",
+ "sample": false,
+ "articles": 332013,
+ "canonical_bytes": 1747453540,
+ "canonical_sha256": "feec69ed4802f285080309b6087ef805b7a9059b16a3bdcb3d40552488133627",
+ "packed_bytes": 280590885,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 6.227763029436968
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 59684672,
+   "sha256": "7856999384ed40394e57fd719a69db4d101693a5fca0c490b4215734c54532ba",
+   "articles": 140445,
+   "raw_bytes": 437025973
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 71316629,
+   "sha256": "2cdfb3c91731d1c30c369c49a7e3b36ec71d2d6861e71b983754517e7e84de5b",
+   "articles": 98129,
+   "raw_bytes": 431230877
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 1076720,
+   "sha256": "c0138a0b7208106b635f9a99022dfa9bcbad2fe1ae326c390dde184e77894eb6",
+   "articles": 829,
+   "raw_bytes": 5654703
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 71314444,
+   "sha256": "d9adeae0eabb3f4449d0765d8c618eba37d050e7063829081a34f784d9a841ca",
+   "articles": 55627,
+   "raw_bytes": 413552731
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 4143194,
+   "sha256": "b527c6bf44d12cc753f2c32c454d61abbe7d4d597e62f7e35ce128db674286f6",
+   "articles": 3230,
+   "raw_bytes": 23288764
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 71314664,
+   "sha256": "235a83e788bcea3f0d370cb9e2df9c8699d3035355464c1d886cd24ba0ccf0c2",
+   "articles": 33246,
+   "raw_bytes": 426773693
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 1740562,
+   "sha256": "ac3cd9cd09b3ddc47129da9754a6e7df68b7aa90bc7c1f30c7d2b1d096b2d9a1",
+   "articles": 510,
+   "raw_bytes": 9926799
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 140445,
+    "first_ordinal": 0,
+    "last_ordinal": 140444,
+    "size": 47489232,
+    "sha256": "f3e29598ad12455b6c56a8fd6681d1dd158a1d116f78b1eeee000c065499ccdf"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 98128,
+    "first_ordinal": 140445,
+    "last_ordinal": 238572,
+    "size": 31671963,
+    "sha256": "578f9beeb208f546140921c1556a74f29739324a1a92170388c270ce466378aa"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 829,
+    "first_ordinal": 238573,
+    "last_ordinal": 239401,
+    "size": 280304,
+    "sha256": "e3616fdcc78c9c659e831dff3024c7c8fd82ac1e47644e86585f77b0ffb11c96"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 55626,
+    "first_ordinal": 239402,
+    "last_ordinal": 295027,
+    "size": 18200929,
+    "sha256": "37a09e5753c50523faf8ed917d55aec5ed0048c159fa98ff3dc69162466a3daa"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 3230,
+    "first_ordinal": 295028,
+    "last_ordinal": 298257,
+    "size": 1061902,
+    "sha256": "bd9189163b884287455acb3dbf60f10ce0dbc29422ad72bbe157760e326720f0"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 33245,
+    "first_ordinal": 298258,
+    "last_ordinal": 331502,
+    "size": 11069361,
+    "sha256": "5d506d539e83711d2f1801df3d144956ee0a6757d196bb96754633aabb5a0485"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 510,
+    "first_ordinal": 331503,
+    "last_ordinal": 332012,
+    "size": 169914,
+    "sha256": "dbff7dc6639a97576755509e3dcaa4c05dbd7204217fa56da9b48924d1ced1fb"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 70222,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 140444,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 189923,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 239401,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 268829,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 298257,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 315135,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 332012,
+    "block": 6,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1747453540,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T02:43:35Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/armenian/canonical.txt",
+   "dev-data/armenian/index.json"
+  ],
+  "language": "armenian"
+ }
+}
