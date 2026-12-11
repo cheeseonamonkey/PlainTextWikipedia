@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "basque",
+ "catalog_key": "basque",
+ "sample": false,
+ "articles": 486647,
+ "canonical_bytes": 752005388,
+ "canonical_sha256": "0d6f521d0a0bef6c7b746ad9c9d79c7b347852d448f098437fda3cde6ddd3241",
+ "packed_bytes": 165630035,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.540271865546608
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92292162,
+   "sha256": "9d706f869604205296f5f44b6d4ffac561612c7927d4fb139b9a5d9cadbe2990",
+   "articles": 330678,
+   "raw_bytes": 458884011
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 73337873,
+   "sha256": "5fff36556eee01fb70e94ce3b9e900a353a1068cfdb724fac10b9171557bafd6",
+   "articles": 155969,
+   "raw_bytes": 293121377
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 215810,
+    "first_ordinal": 0,
+    "last_ordinal": 215809,
+    "size": 50331634,
+    "sha256": "6373f45d4523a1a82b1ea61d21160d81762df3c4f69ffdcd74138203ad3abb98"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 114868,
+    "first_ordinal": 215810,
+    "last_ordinal": 330677,
+    "size": 27104795,
+    "sha256": "083bd80d3f469edc65f56878995d4455b82a3d07ccffe038cb620cbe5019bce5"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 155969,
+    "first_ordinal": 330678,
+    "last_ordinal": 486646,
+    "size": 37071915,
+    "sha256": "3399035cfd29d7669497c87b1e7e4be4829720b35711c4c53f89c5f92f8512e8"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 243323,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 486646,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 752005388,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T19:45:29Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/basque/canonical.txt",
+   "dev-data/basque/index.json"
+  ],
+  "language": "basque"
+ }
+}

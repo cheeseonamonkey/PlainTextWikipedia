@@ -1,0 +1,161 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "bengali",
+ "catalog_key": "bengali",
+ "sample": false,
+ "articles": 192123,
+ "canonical_bytes": 1690555388,
+ "canonical_sha256": "f54567360b29333d2c0a681aced856849faa3add7e038d52278f2f336907cc2b",
+ "packed_bytes": 201378914,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 8.394897729957965
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 52384232,
+   "sha256": "7db06cfb1fb758116c5c9f05485b6f698ad0fa8880c4e34705d4cef3b9959e34",
+   "articles": 44086,
+   "raw_bytes": 422645269
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 50052707,
+   "sha256": "e5547fc3f3b04394f93a52b9dd63f56dab0db26e53dd2a729617267dd1e9f1f6",
+   "articles": 53206,
+   "raw_bytes": 422646181
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 49259239,
+   "sha256": "c9679d7cb6b7c6d9c22c8a33ce9c41444469ceccad4fcffc0e88af8673c979d9",
+   "articles": 61219,
+   "raw_bytes": 422661863
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 49682736,
+   "sha256": "1400e89d257ee0717ecb7f872ab9e56c6c347427e9d3d5b9f564b4145872d05b",
+   "articles": 33615,
+   "raw_bytes": 422602075
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 44086,
+    "first_ordinal": 0,
+    "last_ordinal": 44085,
+    "size": 16489890,
+    "sha256": "c6ea1c5d36d5e373ef116ad727a758a483d00c9bb63550edf7805cde16d23fe6"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 53205,
+    "first_ordinal": 44086,
+    "last_ordinal": 97290,
+    "size": 21241373,
+    "sha256": "968e83d44a11a758bedc705f6838c37dcfe2488c3ce2c3254bfa4bf9838c5eb1"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 61218,
+    "first_ordinal": 97291,
+    "last_ordinal": 158508,
+    "size": 24654248,
+    "sha256": "39ba80d17c97601396157185cc4501a1f7e7a8bd7cf8cf31593a97de2c107cc3"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 33614,
+    "first_ordinal": 158509,
+    "last_ordinal": 192122,
+    "size": 13641937,
+    "sha256": "37a1f67a04a3f747cda0f21ffa7f3e5b9c42df7673c002d9efe17e93e5a52a37"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 22043,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 44085,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 70688,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 97290,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 127899,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 158508,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 175315,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 192122,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1690555388,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T03:21:05Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/bengali/canonical.txt",
+   "dev-data/bengali/index.json"
+  ],
+  "language": "bengali"
+ }
+}
