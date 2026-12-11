@@ -1,0 +1,161 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "macedonian",
+ "catalog_key": "macedonian",
+ "sample": false,
+ "articles": 165064,
+ "canonical_bytes": 885959280,
+ "canonical_sha256": "7bc9e435ae9e5db8c58e61562420399327fd1dca20d2abf3cfd96fa9c34faac0",
+ "packed_bytes": 143205370,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 6.186634481653865
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 33197375,
+   "sha256": "3b875a77f4e376041b176af66c2328786586eab3970ec419c80f0a39cce019e8",
+   "articles": 42696,
+   "raw_bytes": 221492931
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 34472454,
+   "sha256": "c5e31e0e954cafeecff7e70316cbd72f6fdd17da89e5d3b360e7fcb1706edda0",
+   "articles": 43555,
+   "raw_bytes": 221516436
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 37719363,
+   "sha256": "193700fff65c92252a21f140f04ba5a9efebbe8cf03fd90eb71f1e6d205eb334",
+   "articles": 42847,
+   "raw_bytes": 221492118
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 37816178,
+   "sha256": "e6376459235c266fec48a1b53f8b659c92f77878222cd13837cb901d17d2d551",
+   "articles": 35969,
+   "raw_bytes": 221457795
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 42696,
+    "first_ordinal": 0,
+    "last_ordinal": 42695,
+    "size": 12862525,
+    "sha256": "8aa3a776b234062e6683c4fc94773942a23bd599373222f1da1584957293567d"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 43554,
+    "first_ordinal": 42696,
+    "last_ordinal": 86249,
+    "size": 13281356,
+    "sha256": "0a29a5aadd48430d1f21376a9943687115693c1d59325703f2d6bb7b52602a3e"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 42846,
+    "first_ordinal": 86250,
+    "last_ordinal": 129095,
+    "size": 13864392,
+    "sha256": "7f925eb109c7784ef5ac62dbc4e05e05c4f15e2e1021b9cd7a492eaaafc34182"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 35968,
+    "first_ordinal": 129096,
+    "last_ordinal": 165063,
+    "size": 11582915,
+    "sha256": "12efac4c5113fd90cab46f664f66db4d4522addd8981164af5a6de796cde9e83"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 21348,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 42695,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 64472,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 86249,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 107672,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 129095,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 147079,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 165063,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 885959280,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T04:11:52Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/macedonian/canonical.txt",
+   "dev-data/macedonian/index.json"
+  ],
+  "language": "macedonian"
+ }
+}

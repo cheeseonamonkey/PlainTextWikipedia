@@ -1,0 +1,161 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "georgian",
+ "catalog_key": "georgian",
+ "sample": false,
+ "articles": 199656,
+ "canonical_bytes": 949051850,
+ "canonical_sha256": "77ac9f32a4dc306132c6329b1acacc0b4e5d756caef8b59ac264090b55f59fea",
+ "packed_bytes": 114117184,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 8.316467483109292
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 28859382,
+   "sha256": "739498d93aa0c876ecec01e44d544042d36fcc63167aa64aa47fbc27feca31cf",
+   "articles": 53890,
+   "raw_bytes": 237267825
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 28844187,
+   "sha256": "e099a6bcb818bf7690ef96f864b4f97929b410f70c5a95e6de378b3308d9843e",
+   "articles": 57089,
+   "raw_bytes": 237286371
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 28158955,
+   "sha256": "c18f23f44da752604f768c4d4dd2484d43d2a39a34b83b38c6a48369a3a21f52",
+   "articles": 44776,
+   "raw_bytes": 237261917
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 28254660,
+   "sha256": "8913a98dfb9727c86121836975953cad6ab961842907b6ed2a203c8ccb3d330e",
+   "articles": 43904,
+   "raw_bytes": 237235737
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 53890,
+    "first_ordinal": 0,
+    "last_ordinal": 53889,
+    "size": 19240291,
+    "sha256": "2ee7785f88dcf7d3caecc5d0cf2854a440bba5e3604475bb09d0ace2e7862e45"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 57088,
+    "first_ordinal": 53890,
+    "last_ordinal": 110977,
+    "size": 20595365,
+    "sha256": "6553177fa1bbcb9ffb6a529254922a7c623114b5bb117d843d75a9710a548d7f"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 44775,
+    "first_ordinal": 110978,
+    "last_ordinal": 155752,
+    "size": 17825160,
+    "sha256": "dca7dca569102bfaac77679326eea37bcdfaee10a5d63be1911e654cdea0656e"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 43903,
+    "first_ordinal": 155753,
+    "last_ordinal": 199655,
+    "size": 17446475,
+    "sha256": "dae30a33cd7056424bd1ba00b1400dcaced4ad8913469e5a35acc4809449f8a2"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 26945,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 53889,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 82433,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 110977,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 133365,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 155752,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 177704,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 199655,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 949051850,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T03:38:16Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/georgian/canonical.txt",
+   "dev-data/georgian/index.json"
+  ],
+  "language": "georgian"
+ }
+}

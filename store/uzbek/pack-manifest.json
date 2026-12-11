@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "uzbek",
+ "catalog_key": "uzbek",
+ "sample": false,
+ "articles": 366563,
+ "canonical_bytes": 491607676,
+ "canonical_sha256": "5db199b698549b527de86d70ed19206fc4afb1ab35d584ab508d414a57231e7b",
+ "packed_bytes": 110322964,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.456077485372855
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92278177,
+   "sha256": "aa4ffaa09a080e999bf77433cde668dc109b0a0105558041b98139f007ca5b07",
+   "articles": 278848,
+   "raw_bytes": 409338806
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 18044787,
+   "sha256": "f00eb45a7dd757bc793b8d8945af8398909ba2ce0bdabb87e2d97aa2a8402f25",
+   "articles": 87715,
+   "raw_bytes": 82268870
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 216747,
+    "first_ordinal": 0,
+    "last_ordinal": 216746,
+    "size": 50331484,
+    "sha256": "38b543af24c5d0cd1113d1a211a790951753e5bb5da1bd359fa2d28a9940a174"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 62101,
+    "first_ordinal": 216747,
+    "last_ordinal": 278847,
+    "size": 14666554,
+    "sha256": "62d329791be70bd95a1ebb2625c797884aa8a2f3edda3d855c12e69e1453e624"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 87715,
+    "first_ordinal": 278848,
+    "last_ordinal": 366562,
+    "size": 20672959,
+    "sha256": "7113849a5c5deadc8f39244145478b09a034fd5a1b3ed279d11cf003a1289f2e"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 183281,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 366562,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 491607676,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T15:18:53Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/uzbek/canonical.txt",
+   "dev-data/uzbek/index.json"
+  ],
+  "language": "uzbek"
+ }
+}

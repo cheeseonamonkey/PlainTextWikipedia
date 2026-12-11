@@ -1,0 +1,161 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "tamil",
+ "catalog_key": "tamil",
+ "sample": false,
+ "articles": 192428,
+ "canonical_bytes": 1026929221,
+ "canonical_sha256": "aef0a4302d76bd814082af1104f1cdc8cb1da238cb4fda354594b50e09ba1c1f",
+ "packed_bytes": 112991881,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 9.088522218689324
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 30094799,
+   "sha256": "77ee1c97682cf48a05a118988a4f448882abfc2f5270bff9b5160679167ba265",
+   "articles": 36510,
+   "raw_bytes": 256733752
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 27706085,
+   "sha256": "fc260cab1b573feff942060320debd2b73dc1da2dd310b5b5f88831c49bd6320",
+   "articles": 51399,
+   "raw_bytes": 256738260
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 27242190,
+   "sha256": "0c1e96cc16690a01090cd95624fb7e1bf02e6645eec19777ccfd95882636b4ea",
+   "articles": 53858,
+   "raw_bytes": 256740629
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 27948807,
+   "sha256": "d57b33587c9ac6ed322dc237445e4af319b25944d071113fd2eafa27d1a49858",
+   "articles": 50664,
+   "raw_bytes": 256716580
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 36510,
+    "first_ordinal": 0,
+    "last_ordinal": 36509,
+    "size": 14372453,
+    "sha256": "2675f676e7785e82e627d832cdc86cd934096dce4876a23b4940286b37fa9c9a"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 51398,
+    "first_ordinal": 36510,
+    "last_ordinal": 87907,
+    "size": 22064480,
+    "sha256": "a13f1bad5ff4467ec2c768d236eba5bd15d100ee3e6fefac79a0f490aa55a758"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 53857,
+    "first_ordinal": 87908,
+    "last_ordinal": 141764,
+    "size": 23479800,
+    "sha256": "7b16b5b2a20d609f973086fc7cd81c602a1f172c3b207a4fc354834df8a8016d"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 50663,
+    "first_ordinal": 141765,
+    "last_ordinal": 192427,
+    "size": 21159598,
+    "sha256": "a4a5267e1d17c6352ae9fbe54058586fcbd609324cea39f437fa40bc9e08caa2"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 18255,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 36509,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 62208,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 87907,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 114836,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 141764,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 167096,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 192427,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1026929221,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T04:46:21Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/tamil/canonical.txt",
+   "dev-data/tamil/index.json"
+  ],
+  "language": "tamil"
+ }
+}
