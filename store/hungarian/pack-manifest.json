@@ -1,0 +1,317 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "hungarian",
+ "catalog_key": "hungarian",
+ "sample": false,
+ "articles": 574744,
+ "canonical_bytes": 2073859170,
+ "canonical_sha256": "a9030c2369913ce8ecfad9323101cc5926dbaabd37564a2de445772bde102fd9",
+ "packed_bytes": 532572265,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 3.894042754930169
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71318814,
+   "sha256": "148a8e747188a76ea612222549f67ef4354697c2146c2ab6c4de63f788743245",
+   "articles": 35702,
+   "raw_bytes": 271322424
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 20413480,
+   "sha256": "1e754c07348e10d4f9f9593b13c322d78d576ef37a933c43b7052de6fb33440d",
+   "articles": 12810,
+   "raw_bytes": 74275851
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71312739,
+   "sha256": "145b3ca5e5bcdaf00c1cee822b925e82832cde352fde29c4e00f00e385086ff2",
+   "articles": 51147,
+   "raw_bytes": 265818231
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 21346751,
+   "sha256": "8b751ed368b80d6f43e93b3d467bdca80a9dcb07c2e3f9d162d2a0452ac45463",
+   "articles": 19407,
+   "raw_bytes": 79802308
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71328584,
+   "sha256": "8f22ae2e9f6ea7356f0410329d7a7b64a8b45172d1f1124da00a841b4b057db6",
+   "articles": 80047,
+   "raw_bytes": 276824832
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 16725878,
+   "sha256": "621bceda7c2e8bbb2e29f2d27b570750f69224bc43f2a082fd25888542431e5a",
+   "articles": 28176,
+   "raw_bytes": 68832102
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71323252,
+   "sha256": "d16a67c1b2a78f39644abc0e7dcbb31a6db2428eff8520f9081a291604d5026d",
+   "articles": 106367,
+   "raw_bytes": 287182423
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 15219315,
+   "sha256": "a97909e6df880228a519fd53e7bca9e68d9f02029ba5bb70866a213a0a09d1ae",
+   "articles": 16887,
+   "raw_bytes": 58501656
+  },
+  {
+   "name": "block-0008.zst",
+   "size": 71322557,
+   "sha256": "d42b56de48744a7ebbfa7cfbec50f948034f89bb48c41230e8d32e188f3964ce",
+   "articles": 95764,
+   "raw_bytes": 283779757
+  },
+  {
+   "name": "block-0009.zst",
+   "size": 15938072,
+   "sha256": "6e44e43e12625aa61ff12cd2ed7b5b50bb234f927e679ec3a1621206cbcf3e9b",
+   "articles": 17891,
+   "raw_bytes": 61882957
+  },
+  {
+   "name": "block-0010.zst",
+   "size": 71307789,
+   "sha256": "125e4601768e292f9fcb2187e0d099711d7f6220fd789f2dfb174128b0b51832",
+   "articles": 94684,
+   "raw_bytes": 286659299
+  },
+  {
+   "name": "block-0011.zst",
+   "size": 15015034,
+   "sha256": "450a01d638d9db4f71c8bd4afa676cb8744fc3ab71b22c3c80147982e8fb529d",
+   "articles": 15867,
+   "raw_bytes": 58977330
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 35702,
+    "first_ordinal": 0,
+    "last_ordinal": 35701,
+    "size": 8411765,
+    "sha256": "1daee15ef2710de11277ab5eee02a804fb9fd1470f5455f9a761a9cfab597290"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 12810,
+    "first_ordinal": 35702,
+    "last_ordinal": 48511,
+    "size": 3083655,
+    "sha256": "0645469f502defe79f749627fbb17c43d698078fcfef5a0ccea2ff70e3b4c474"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 51146,
+    "first_ordinal": 48512,
+    "last_ordinal": 99657,
+    "size": 12527008,
+    "sha256": "cec861d2b7e4a14f0e1bffc39f51275aff241ba4d56f326fc04b47bc35cbee05"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 19407,
+    "first_ordinal": 99658,
+    "last_ordinal": 119064,
+    "size": 4794097,
+    "sha256": "49c82c827c811ad542dd56a6f857e2df2f9448be859801812f94359024db97d5"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 80046,
+    "first_ordinal": 119065,
+    "last_ordinal": 199110,
+    "size": 19816861,
+    "sha256": "726ee5fe81025287bf1fdb1ffeb2f97e7553a2fb76007cbe1a4300f689e0007e"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 28176,
+    "first_ordinal": 199111,
+    "last_ordinal": 227286,
+    "size": 6836584,
+    "sha256": "47235414783336eeafff5369fb1035f86f772c382048d84967fa22f6c78af701"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 106366,
+    "first_ordinal": 227287,
+    "last_ordinal": 333652,
+    "size": 26231486,
+    "sha256": "0181e646929dac973d8c0089196740da00ac861119653918fa1292157f46b927"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 16887,
+    "first_ordinal": 333653,
+    "last_ordinal": 350539,
+    "size": 4242459,
+    "sha256": "56b20cc6f814e91cab0c8867d8757dd97705610e21514690a68817b61dd67fdc"
+   },
+   {
+    "name": "block-0008.json",
+    "block": 8,
+    "part": 0,
+    "articles": 95763,
+    "first_ordinal": 350540,
+    "last_ordinal": 446302,
+    "size": 23883477,
+    "sha256": "92b4f3bf71ab8e00233dc0ab1a5ac6d4a223b0615244b40f3cc708dfdacc8fe0"
+   },
+   {
+    "name": "block-0009.json",
+    "block": 9,
+    "part": 0,
+    "articles": 17891,
+    "first_ordinal": 446303,
+    "last_ordinal": 464193,
+    "size": 4541639,
+    "sha256": "e515c2283ca62144d3c3b2a3d07dd8c9e443d3bd22854ee54afeff25e0f933c7"
+   },
+   {
+    "name": "block-0010.json",
+    "block": 10,
+    "part": 0,
+    "articles": 94683,
+    "first_ordinal": 464194,
+    "last_ordinal": 558876,
+    "size": 23707163,
+    "sha256": "f837f7a559c485eae4a1080a5629549b04fae3a1ee0faa34df451b792a8b4578"
+   },
+   {
+    "name": "block-0011.json",
+    "block": 11,
+    "part": 0,
+    "articles": 15867,
+    "first_ordinal": 558877,
+    "last_ordinal": 574743,
+    "size": 4040877,
+    "sha256": "f192d1b076e49d84717eb51435c6b2997e78376a4a6dec655a2e1bfc13efcc28"
+   }
+  ]
+ },
+ "catalog_sha256": "9e16740d8987f2b34a0831b58b77babc6addc960454d68b4fb63004b96d60333",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 24256,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 48511,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 83788,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 119064,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 173175,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 227286,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 288913,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 350539,
+    "block": 7,
+    "pass": true
+   },
+   {
+    "ordinal": 407366,
+    "block": 8,
+    "pass": true
+   },
+   {
+    "ordinal": 464193,
+    "block": 9,
+    "pass": true
+   },
+   {
+    "ordinal": 519468,
+    "block": 10,
+    "pass": true
+   },
+   {
+    "ordinal": 574743,
+    "block": 11,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 2073859170,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-11T00:56:47Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/hungarian/canonical.txt",
+   "dev-data/hungarian/index.json"
+  ],
+  "language": "hungarian"
+ }
+}
