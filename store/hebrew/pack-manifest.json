@@ -1,0 +1,229 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "hebrew",
+ "catalog_key": "hebrew",
+ "sample": false,
+ "articles": 395778,
+ "canonical_bytes": 2570005116,
+ "canonical_sha256": "0818e7eb173e4c4f8da314e7f75d246134ec55b3a6e101d1c066ae1390e3b912",
+ "packed_bytes": 527358206,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 4.873357590267592
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71323561,
+   "sha256": "886ed3225d17bba9a1584e64d27d3db92d6df2a75d539243fa0a791fdb7ed575",
+   "articles": 28844,
+   "raw_bytes": 339742313
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 63699626,
+   "sha256": "b8491ad777a9f1675c345c1682ce8f884b20ba2ee0a81961e048c0888fd1df5b",
+   "articles": 41541,
+   "raw_bytes": 302731131
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71328805,
+   "sha256": "db4c1e42991b7e635eca4786ab9c65f4f90ac8dce7ba48a2056f2695bc0178cf",
+   "articles": 52920,
+   "raw_bytes": 341059463
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 62051809,
+   "sha256": "09e886faa585c8e8fe57908199307a2e8826e798d1a9619abec17ce83d9e374d",
+   "articles": 49414,
+   "raw_bytes": 301449026
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71326822,
+   "sha256": "1d134fe65073aebb95152b0383dddf2f45f4a3c51d8f6faf415b6b01bd5ae20e",
+   "articles": 63323,
+   "raw_bytes": 353769948
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 58646635,
+   "sha256": "b183b8d338cf9e07f7b13ca1eccabaa7dc0843ac7b8dbd582057030addfe116d",
+   "articles": 49515,
+   "raw_bytes": 288747168
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71329714,
+   "sha256": "09bc5a79aae4dd8768a199fdcfb7c180293b2fbe13d02841637b9f17cdb465bd",
+   "articles": 63410,
+   "raw_bytes": 357695770
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 57651234,
+   "sha256": "65fb97c5848fb44ffa17017044c162a1e8a1294a73a5f87d362879432c77d3c8",
+   "articles": 46814,
+   "raw_bytes": 284810297
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 28844,
+    "first_ordinal": 0,
+    "last_ordinal": 28843,
+    "size": 8052745,
+    "sha256": "ea75bbe0ca834c81516b725cc5d9aa8d3d5525cbea0e7b03c517a8f60dda65d0"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 41541,
+    "first_ordinal": 28844,
+    "last_ordinal": 70384,
+    "size": 11877770,
+    "sha256": "4e816c6a255366a66cd960634c87fa91a3d73ab4a139c8d4c8526b18c59af20f"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 52919,
+    "first_ordinal": 70385,
+    "last_ordinal": 123303,
+    "size": 15508841,
+    "sha256": "329e2a9ede85f058757524b5ef0ce7f90fc354319eb346a0c39b1a1fef67123a"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 49414,
+    "first_ordinal": 123304,
+    "last_ordinal": 172717,
+    "size": 14676064,
+    "sha256": "f776451f8e91810341231b92c08b9461af19e0d98e9fc37876fcc657f10e1db5"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 63322,
+    "first_ordinal": 172718,
+    "last_ordinal": 236039,
+    "size": 19113549,
+    "sha256": "64659cf8500d69fce019973e61e3ba6bb4059d6a6c93825c56ca171399acc88c"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 49515,
+    "first_ordinal": 236040,
+    "last_ordinal": 285554,
+    "size": 14959675,
+    "sha256": "118c85606d232479d2daa2e292e669d451962bf8b3e84318b2b1936d2c1b5deb"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 63409,
+    "first_ordinal": 285555,
+    "last_ordinal": 348963,
+    "size": 19278479,
+    "sha256": "0982ed0bf50a7f7652a9763276c9f8b82df5f1b896764ebcdd66d95596da712c"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 46814,
+    "first_ordinal": 348964,
+    "last_ordinal": 395777,
+    "size": 14214671,
+    "sha256": "2369c8783c00eab398d3f3cebeb4ae5ae735a46ea2dc199a1f7c19026bf23f61"
+   }
+  ]
+ },
+ "catalog_sha256": "7cdcdc9f28d9cb494de1946f2f43a3c384acc554b23b10c04731848ba51bb5d9",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 35192,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 70384,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 121551,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 172717,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 229136,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 285554,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 340666,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 395777,
+    "block": 7,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 2570005116,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-11T02:11:26Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/hebrew/canonical.txt",
+   "dev-data/hebrew/index.json"
+  ],
+  "language": "hebrew"
+ }
+}
