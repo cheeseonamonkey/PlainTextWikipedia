@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "slovenian",
+ "catalog_key": "slovenian",
+ "sample": false,
+ "articles": 199166,
+ "canonical_bytes": 633387000,
+ "canonical_sha256": "fb0e91845bf182df862d889726c3ef28228c4bb3bbb4f42318ff2f7b67a1779e",
+ "packed_bytes": 169930714,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.727325008473748
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92306205,
+   "sha256": "a704cdd536a1c99c37a6e64e3784a754a89e0fe94e7b9bd79048fed007ecdddc",
+   "articles": 130144,
+   "raw_bytes": 359006509
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 77624509,
+   "sha256": "a62ea416d97a9f162f4e703ffae2a63620292427eed85af833c24f890fd4f0eb",
+   "articles": 69022,
+   "raw_bytes": 274380491
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 130144,
+    "first_ordinal": 0,
+    "last_ordinal": 130143,
+    "size": 30629599,
+    "sha256": "5bd7935f7e6cba759aab4fc06c54f82114bb80f4a7e6347c2a243068b292b3bb"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 69022,
+    "first_ordinal": 130144,
+    "last_ordinal": 199165,
+    "size": 16374699,
+    "sha256": "ebafb4aff5f78c615618620c0c2ae92a5225fbbf0462d0ea74d6cfae5d85a231"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 99583,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 199165,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 633387000,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:50:38Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/slovenian/canonical.txt",
+   "dev-data/slovenian/index.json"
+  ],
+  "language": "slovenian"
+ }
+}

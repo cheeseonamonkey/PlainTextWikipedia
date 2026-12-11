@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "estonian",
+ "catalog_key": "estonian",
+ "sample": false,
+ "articles": 262341,
+ "canonical_bytes": 552992105,
+ "canonical_sha256": "baf6a18f97883fe5310a25e1734c4d47f33cf65bf2898c4c4c14197bbe402c38",
+ "packed_bytes": 153998921,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.590882984173636
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92294548,
+   "sha256": "384fb2cda85fb25da5694a17066ebed9b06bd6bbe8f124dc45b5466f57654967",
+   "articles": 137390,
+   "raw_bytes": 326640875
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 61704373,
+   "sha256": "946a8c931ab2ef6fb6abfab6fda541f3e5ba8cd67b386609e7c7cbc7f1e8b19a",
+   "articles": 124951,
+   "raw_bytes": 226351230
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 137390,
+    "first_ordinal": 0,
+    "last_ordinal": 137389,
+    "size": 31815269,
+    "sha256": "16d9465d5c47179fdbf6145408624c59a889775d852dcd2c97d5d81f964852bb"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 124951,
+    "first_ordinal": 137390,
+    "last_ordinal": 262340,
+    "size": 29242423,
+    "sha256": "775bff4704af5b8de91871a87e57521f2cfef2ad83e52cc16e560ae4f9cd9463"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 131170,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 262340,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 552992105,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T15:51:06Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/estonian/canonical.txt",
+   "dev-data/estonian/index.json"
+  ],
+  "language": "estonian"
+ }
+}

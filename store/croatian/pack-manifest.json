@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "croatian",
+ "catalog_key": "croatian",
+ "sample": false,
+ "articles": 222271,
+ "canonical_bytes": 548605391,
+ "canonical_sha256": "8f3fa85f8795b18bc163964995dea59d3a9d35a0599e936b408fa33c4065dca8",
+ "packed_bytes": 151992343,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.609427818347402
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92297305,
+   "sha256": "433536ecd1dfdd71e58319c8324d565b2d1f74301414682f3d534e1d33ae894c",
+   "articles": 120226,
+   "raw_bytes": 319947907
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 59695038,
+   "sha256": "4eb754092d09fe52038e781b70ed6f4b447b48df84ab1947b669fa73e45998fc",
+   "articles": 102045,
+   "raw_bytes": 228657484
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 120226,
+    "first_ordinal": 0,
+    "last_ordinal": 120225,
+    "size": 28037163,
+    "sha256": "e8608f360d86a6b8396789d3c72f7f9db81602bae9b5ecb68db3952f884ac436"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 102045,
+    "first_ordinal": 120226,
+    "last_ordinal": 222270,
+    "size": 24280958,
+    "sha256": "73d81f9b1c03833bc38720fc70c8795215b8aa7c1e6cec62ce75308ebe7e58ec"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 111135,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 222270,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 548605391,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T15:50:15Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/croatian/canonical.txt",
+   "dev-data/croatian/index.json"
+  ],
+  "language": "croatian"
+ }
+}
