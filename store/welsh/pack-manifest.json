@@ -1,0 +1,90 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "welsh",
+ "catalog_key": "welsh",
+ "sample": false,
+ "articles": 284725,
+ "canonical_bytes": 400510257,
+ "canonical_sha256": "f0e84b0b9c4beaae71ce3e528961470c9974296d19532402e729395f231df117",
+ "packed_bytes": 50257460,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 7.969170288351222
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 50257460,
+   "sha256": "46558c9f015a341e1e5a07695de4037597ae5c089e4602fbb58dea7c5bceb229",
+   "articles": 284725,
+   "raw_bytes": 400510257
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 214187,
+    "first_ordinal": 0,
+    "last_ordinal": 214186,
+    "size": 50331436,
+    "sha256": "7ce4f9788fe3108ed23acf40026d01932ae95ffa273d895a35b07c86c9f0ccae"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 70538,
+    "first_ordinal": 214187,
+    "last_ordinal": 284724,
+    "size": 16803248,
+    "sha256": "2db247414ee15e04f432c0525936662e262b0a7dc8f69ac63cdb2bf8fc57a505"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 142362,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 284724,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 400510257,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T13:39:11Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/welsh/canonical.txt",
+   "dev-data/welsh/index.json"
+  ],
+  "language": "welsh"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "hausa",
+ "catalog_key": "hausa",
+ "sample": false,
+ "articles": 123808,
+ "canonical_bytes": 407527924,
+ "canonical_sha256": "14ffd10bb58fb53ee990738f7bd1f2aad0ed5e33a7e183b8b3e8054f659ecae5",
+ "packed_bytes": 99861224,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.080942608914948
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92297295,
+   "sha256": "91469a9dd0563980afa59cace805974f4e33ec012c69ffab4cf3e6cb2ffb7d3f",
+   "articles": 115215,
+   "raw_bytes": 376832407
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 7563929,
+   "sha256": "2dd56fe64bda2c255b9de1815285fb7849c6607d78b54807d126dff8e876140f",
+   "articles": 8593,
+   "raw_bytes": 30695517
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 115215,
+    "first_ordinal": 0,
+    "last_ordinal": 115214,
+    "size": 27265868,
+    "sha256": "dcf99c619d17e4d38a4993159d07829b00728452c874da2a44180b2d1f9eec5d"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 8593,
+    "first_ordinal": 115215,
+    "last_ordinal": 123807,
+    "size": 2069821,
+    "sha256": "805e287002e4ec95dac636dd04989725fef2ac2e8a2591af1ec17b14d33c121c"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 61904,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 123807,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 407527924,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T13:47:33Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/hausa/canonical.txt",
+   "dev-data/hausa/index.json"
+  ],
+  "language": "hausa"
+ }
+}

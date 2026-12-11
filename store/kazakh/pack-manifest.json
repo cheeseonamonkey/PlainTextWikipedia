@@ -1,0 +1,90 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "kazakh",
+ "catalog_key": "kazakh",
+ "sample": false,
+ "articles": 248574,
+ "canonical_bytes": 585857083,
+ "canonical_sha256": "939f3ba969142f7d2938e789e49632da6bb73a58fa1f0332ae0231443f718126",
+ "packed_bytes": 79249683,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 7.392547967668212
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 79249683,
+   "sha256": "3ac52ef9280e6cedfd25cb9c78846c554deb873bc778572db0346ebe7a4337d2",
+   "articles": 248574,
+   "raw_bytes": 585857083
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 161216,
+    "first_ordinal": 0,
+    "last_ordinal": 161215,
+    "size": 50331649,
+    "sha256": "197bb0ecb1b680ee4ee3de5f3d4c9a54fa52b45a1e6cae1c4b217aa68f878f0f"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 87358,
+    "first_ordinal": 161216,
+    "last_ordinal": 248573,
+    "size": 28044496,
+    "sha256": "1fbc0aaf3aa6eea3e868273e36544e3da7f864be9b6e5e32e50c00ab57212acc"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 124287,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 248573,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 585857083,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:20:39Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/kazakh/canonical.txt",
+   "dev-data/kazakh/index.json"
+  ],
+  "language": "kazakh"
+ }
+}
