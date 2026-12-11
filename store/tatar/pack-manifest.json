@@ -1,0 +1,181 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "tatar",
+ "catalog_key": "tatar",
+ "sample": false,
+ "articles": 709451,
+ "canonical_bytes": 1482708282,
+ "canonical_sha256": "fe168f3f3abd52fa87126fedaf8db112379750a578661de4b3e4966bf1c7d112",
+ "packed_bytes": 45939961,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 32.27491381631778
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 25901900,
+   "sha256": "20e9bf9ef4e5a19e18b5bef2b2e96492169eda3dbc1c458cc6c8a213618f219d",
+   "articles": 266859,
+   "raw_bytes": 370768232
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 9881210,
+   "sha256": "d144f3dca2723f91bc93b0eae46a3d92fde4a756452b6e68ebc1f8056cb1b96d",
+   "articles": 205528,
+   "raw_bytes": 370705646
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 6286180,
+   "sha256": "ec6e3f538538c9cc0daf229cd639a1dc1b0ebb8db4e575856cf818bf4d47cc63",
+   "articles": 127353,
+   "raw_bytes": 370627183
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 3870671,
+   "sha256": "09a94c29ba684b7ee3cc96e54ae466b0966dfdfce24777b8c8ff8d01e07f205b",
+   "articles": 109714,
+   "raw_bytes": 370607221
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 172997,
+    "first_ordinal": 0,
+    "last_ordinal": 172996,
+    "size": 50331410,
+    "sha256": "950885204db64bc811fabd46ed0a1e405c496c3600ed3e810cd8ef6d318b6e90"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 93862,
+    "first_ordinal": 172997,
+    "last_ordinal": 266858,
+    "size": 26848065,
+    "sha256": "28f277cba97125ac43e1830d59cf8be0766f9c0aa0f1451c5a0430048149f3e4"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 153145,
+    "first_ordinal": 266859,
+    "last_ordinal": 420003,
+    "size": 50331389,
+    "sha256": "4975946050cc1e99d6c5168cdb4e3d6bb4eea3984253889c30397dd0fcbeae13"
+   },
+   {
+    "name": "block-0001.part-0001.json",
+    "block": 1,
+    "part": 1,
+    "articles": 52382,
+    "first_ordinal": 420004,
+    "last_ordinal": 472385,
+    "size": 17082943,
+    "sha256": "1d4b8ba2ee792a10b202e7321fff856a95f5753a9ae81e7748b461ba0ab0387b"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 127352,
+    "first_ordinal": 472386,
+    "last_ordinal": 599737,
+    "size": 49958096,
+    "sha256": "d36afa8d6865dde50173d8d921deda9a26e18f53984e6dbcebb4e869a1c8a713"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 109713,
+    "first_ordinal": 599738,
+    "last_ordinal": 709450,
+    "size": 44391520,
+    "sha256": "cac0b1474abd8feca0f8a6638d36c961cb306867a02f12b502ab2cde0ebe438e"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 133429,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 266858,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 369622,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 472385,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 536061,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 599737,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 654594,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 709450,
+    "block": 3,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1482708282,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T05:02:07Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/tatar/canonical.txt",
+   "dev-data/tatar/index.json"
+  ],
+  "language": "tatar"
+ }
+}
