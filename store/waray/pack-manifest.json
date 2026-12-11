@@ -1,0 +1,130 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "waray",
+ "catalog_key": "waray",
+ "sample": false,
+ "articles": 1267077,
+ "canonical_bytes": 599336900,
+ "canonical_sha256": "3d2384db26ed220401996fab73f7b791679b9afdd86dc19903feb726e48e285f",
+ "packed_bytes": 34526569,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 17.358715834173967
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 34526569,
+   "sha256": "d09b3f826ec0d7b94bdcc60a401cbacfe8d996b04f85ad7abafb9aa58acb0507",
+   "articles": 1267077,
+   "raw_bytes": 599336900
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 216852,
+    "first_ordinal": 0,
+    "last_ordinal": 216851,
+    "size": 50331603,
+    "sha256": "8191d1cb6490e58747515418de5bedfd0bb0f0aeb4376d77ac7fbd5283809edb"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 210743,
+    "first_ordinal": 216852,
+    "last_ordinal": 427594,
+    "size": 50331518,
+    "sha256": "f3a81caf6fc77d8d084a52acf655d58ff996a2a7e107f9d872dcd3547f7b2d19"
+   },
+   {
+    "name": "block-0000.part-0002.json",
+    "block": 0,
+    "part": 2,
+    "articles": 210572,
+    "first_ordinal": 427595,
+    "last_ordinal": 638166,
+    "size": 50331464,
+    "sha256": "58294a36e458635cda7da7d051435866e8d099780ca197533c86c612cfddb9bb"
+   },
+   {
+    "name": "block-0000.part-0003.json",
+    "block": 0,
+    "part": 3,
+    "articles": 211158,
+    "first_ordinal": 638167,
+    "last_ordinal": 849324,
+    "size": 50331536,
+    "sha256": "9f72ba010f6ee1f28fc7d11d776bdafad47460d4120518ee26f332c210850308"
+   },
+   {
+    "name": "block-0000.part-0004.json",
+    "block": 0,
+    "part": 4,
+    "articles": 210124,
+    "first_ordinal": 849325,
+    "last_ordinal": 1059448,
+    "size": 50331421,
+    "sha256": "476ebcb569b206858d2f9e4dc8da61665bbf473dc7bdcdbd0d37dd74834f9aac"
+   },
+   {
+    "name": "block-0000.part-0005.json",
+    "block": 0,
+    "part": 5,
+    "articles": 207628,
+    "first_ordinal": 1059449,
+    "last_ordinal": 1267076,
+    "size": 49800671,
+    "sha256": "f891c37a1e91910cf4d742f27e59d544a7b82624d0cdb320935500f6032f3852"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 633538,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 1267076,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 599336900,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:15:02Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/waray/canonical.txt",
+   "dev-data/waray/index.json"
+  ],
+  "language": "waray"
+ }
+}
