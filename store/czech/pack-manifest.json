@@ -1,0 +1,229 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "czech",
+ "catalog_key": "czech",
+ "sample": false,
+ "articles": 599162,
+ "canonical_bytes": 2097021192,
+ "canonical_sha256": "6de90b82e1889f2544f4c63edad7a8b3de0a67273dc85bd33b19d3300391b1f6",
+ "packed_bytes": 553888248,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 3.786000514674216
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71315280,
+   "sha256": "4ab9a0accd8735b4bbf72d00af3ca5e375a85938c62f50e002ec61d25f0177af",
+   "articles": 36033,
+   "raw_bytes": 271846757
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 70191923,
+   "sha256": "1072ef64079150d25291660f2709cd994deb8a4039f2b3e32429cd9539baa81a",
+   "articles": 58621,
+   "raw_bytes": 252353674
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71330427,
+   "sha256": "9b400fb4eb5b02a8997ad1b4fda0824f87641af9cb2f1caf94ef49bee1988910",
+   "articles": 75187,
+   "raw_bytes": 263458517
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 68199471,
+   "sha256": "80adad6a7842ec4170e61d1575d987e67cc1b02dc0a70ec29d1f845423d039bd",
+   "articles": 90463,
+   "raw_bytes": 260814199
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71319791,
+   "sha256": "090793110ae932a296c2768bb9166fa213f175b4ff5b390c90c7cf367ed85b2d",
+   "articles": 94956,
+   "raw_bytes": 274731977
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 64892304,
+   "sha256": "42ad4562eec8215f0fa45299fd4cc1436c1ab20eaa44b90d8fbc11d1788bd9ca",
+   "articles": 86626,
+   "raw_bytes": 249557571
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71327350,
+   "sha256": "24c829d9554b3fd74ee9dc251648b9d0f018420b2ccc5b3dc25310ea981a39da",
+   "articles": 82278,
+   "raw_bytes": 269227343
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 65311702,
+   "sha256": "5b736865676335fd53927b9d97f38d99fa52e35d6418d73f49563093fb485afb",
+   "articles": 75001,
+   "raw_bytes": 255031154
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 36033,
+    "first_ordinal": 0,
+    "last_ordinal": 36032,
+    "size": 8402628,
+    "sha256": "2a708f86784694fcdece297872ab94028cf878de28be245028501e4373f9fda6"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 58621,
+    "first_ordinal": 36033,
+    "last_ordinal": 94653,
+    "size": 13897489,
+    "sha256": "1de6ec6f0fdac345e4f99e4daf2017b2134161f8913ca87cebf1987800c12733"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 75186,
+    "first_ordinal": 94654,
+    "last_ordinal": 169839,
+    "size": 18159849,
+    "sha256": "428a988e006140a24d78b209b7b68055d426092efbb06dd3da0b4bcb32292634"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 90463,
+    "first_ordinal": 169840,
+    "last_ordinal": 260302,
+    "size": 22220124,
+    "sha256": "0473cb7395064b151ef0d397fb109e00468db834cc867290183867858a155783"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 94955,
+    "first_ordinal": 260303,
+    "last_ordinal": 355257,
+    "size": 23366163,
+    "sha256": "23812f9b25a947cdf077d6bf30cca4368371b801809bdb02ca5317fe786b7a21"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 86626,
+    "first_ordinal": 355258,
+    "last_ordinal": 441883,
+    "size": 21432266,
+    "sha256": "d2c27e3086b5b398fca30518efa6415e2c45fe5ed63218ebdaf8d4838601feeb"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 82277,
+    "first_ordinal": 441884,
+    "last_ordinal": 524160,
+    "size": 20367194,
+    "sha256": "10db6e5be41da61799011605f21569a46bb0fad28e2dbf657ea6b417b72b2236"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 75001,
+    "first_ordinal": 524161,
+    "last_ordinal": 599161,
+    "size": 18575946,
+    "sha256": "7ee72e9038ba44ed4d50c7187b30222beef68c0b056d52b52f5dbc1bc94d788c"
+   }
+  ]
+ },
+ "catalog_sha256": "e0f1a8f93082782d4dc459e483f3623d91c04d515095cc1ad976656263820b34",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 47327,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 94653,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 177478,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 260302,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 351093,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 441883,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 520522,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 599161,
+    "block": 7,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 2097021192,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-11T04:02:26Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/czech/canonical.txt",
+   "dev-data/czech/index.json"
+  ],
+  "language": "czech"
+ }
+}
