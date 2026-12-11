@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "malay",
+ "catalog_key": "malay",
+ "sample": false,
+ "articles": 444993,
+ "canonical_bytes": 623666723,
+ "canonical_sha256": "3011a099c5bb7bad68b0b482f39d9170d436722cdc1c22c01267dbf379df6f9f",
+ "packed_bytes": 142413578,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.379264475751041
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92295095,
+   "sha256": "d5a9a4f0612333fdee50f8f7eabb3356989ec89b7cf98092fefe756e35c9d47e",
+   "articles": 320043,
+   "raw_bytes": 402916139
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 50118483,
+   "sha256": "75d6d9224d6de4514d150c04a93270a23141f15e17cfa3e733e52f88dae33dc9",
+   "articles": 124950,
+   "raw_bytes": 220750584
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 214271,
+    "first_ordinal": 0,
+    "last_ordinal": 214270,
+    "size": 50331429,
+    "sha256": "86608f3a7181193c51bd913f824fa3137398b9dba19b84e766a269f52cb8ea4e"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 105772,
+    "first_ordinal": 214271,
+    "last_ordinal": 320042,
+    "size": 24943585,
+    "sha256": "f80c44076459a02bede7d791a31731b5db39082cea632ee859e298f416ad3bc6"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 124950,
+    "first_ordinal": 320043,
+    "last_ordinal": 444992,
+    "size": 29611161,
+    "sha256": "908348eab135f7ed6e1448e55e4281312af6ccc56ad9b022d945e66dc86b7a16"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 222496,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 444992,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 623666723,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:24:43Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/malay/canonical.txt",
+   "dev-data/malay/index.json"
+  ],
+  "language": "malay"
+ }
+}

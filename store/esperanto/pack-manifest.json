@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "esperanto",
+ "catalog_key": "esperanto",
+ "sample": false,
+ "articles": 389454,
+ "canonical_bytes": 659232086,
+ "canonical_sha256": "4f0e07216bc6555b5f9c261eafbbd4d85e4cca5ca57367c50cd3ff74f8b7b222",
+ "packed_bytes": 164901812,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.9977249370673986
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92278972,
+   "sha256": "e3d8edc63de731b299d088b4c2b7fae8909f20943a8a4e565446c0bb2ebafd95",
+   "articles": 194998,
+   "raw_bytes": 352590120
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 72622840,
+   "sha256": "8ba898fc3b34c80b651397e0a1b52013fa810dbb8c717293024ca5c431d0fd4f",
+   "articles": 194456,
+   "raw_bytes": 306641966
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 194998,
+    "first_ordinal": 0,
+    "last_ordinal": 194997,
+    "size": 44748853,
+    "sha256": "28418252662d762aa7e1eafc61dfb5fcd9ed42ef0702e03bcc5be1824bc8b4d7"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 194456,
+    "first_ordinal": 194998,
+    "last_ordinal": 389453,
+    "size": 46151675,
+    "sha256": "2647a20b6bac9d3d55492960912819e7b81024fa0f785be9f2defd10a32fc02c"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 194727,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 389453,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 659232086,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T18:01:47Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/esperanto/canonical.txt",
+   "dev-data/esperanto/index.json"
+  ],
+  "language": "esperanto"
+ }
+}
