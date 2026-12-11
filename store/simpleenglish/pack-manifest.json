@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "simpleenglish",
+ "catalog_key": "simpleenglish",
+ "sample": false,
+ "articles": 286102,
+ "canonical_bytes": 422649347,
+ "canonical_sha256": "5095354f2020c048238a48f1eb9b22a5506b44d79c7f040cafe13368a5e9638d",
+ "packed_bytes": 101184353,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.177022775448295
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92310106,
+   "sha256": "948c0a0f754d8455e88e5e646afec8b527a94ab0804ab13c95456a2fb13b3475",
+   "articles": 262948,
+   "raw_bytes": 385351712
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 8874247,
+   "sha256": "3d1ee01c100f9b1b10f1b59117c6adf8cfd28d271fddfb34950646e423051d0f",
+   "articles": 23154,
+   "raw_bytes": 37297635
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 212934,
+    "first_ordinal": 0,
+    "last_ordinal": 212933,
+    "size": 50331603,
+    "sha256": "ecc963dfaac9d8c98f95f431fd795c8973b7c3f88482020d666e31a822e47cf9"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 50014,
+    "first_ordinal": 212934,
+    "last_ordinal": 262947,
+    "size": 12059304,
+    "sha256": "968ef6f9e77c55118a81b7b6929f4c2821eb441f4a56e9b5df2edbc011cbaf58"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 23154,
+    "first_ordinal": 262948,
+    "last_ordinal": 286101,
+    "size": 5591683,
+    "sha256": "81e0905a4237aa00b11b60853c741e1218ec5d8f2a186b88ce53d6b5f5c18a88"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 143051,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 286101,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 422649347,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T13:48:00Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/simpleenglish/canonical.txt",
+   "dev-data/simpleenglish/index.json"
+  ],
+  "language": "simpleenglish"
+ }
+}

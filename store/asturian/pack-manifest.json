@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "asturian",
+ "catalog_key": "asturian",
+ "sample": false,
+ "articles": 141333,
+ "canonical_bytes": 536088292,
+ "canonical_sha256": "395cac37f905dcd05214f11f8ce9afd21919fe2b4d71d61344d76a48aadacc04",
+ "packed_bytes": 141734067,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.7823531303874884
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92308866,
+   "sha256": "b553f19558dac84ca063744daf57d52cee4c2bfd2d23b0a2420afb85ab3ae6e5",
+   "articles": 91903,
+   "raw_bytes": 348664064
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 49425201,
+   "sha256": "aa6280a95d04bb6bd3c0811363c9f149a23eed16081672c163ef20860130f241",
+   "articles": 49430,
+   "raw_bytes": 187424228
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 91903,
+    "first_ordinal": 0,
+    "last_ordinal": 91902,
+    "size": 21530347,
+    "sha256": "8c5acde23859a1fdcd5ea412ffbf6ed579e93fe1803f52102ccf904b5827ecf0"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 49430,
+    "first_ordinal": 91903,
+    "last_ordinal": 141332,
+    "size": 11620522,
+    "sha256": "67107ea55383c8269b99cceb74ca4b6cdab2f30b628427ac88c26894010e820c"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 70666,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 141332,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 536088292,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T15:23:54Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/asturian/canonical.txt",
+   "dev-data/asturian/index.json"
+  ],
+  "language": "asturian"
+ }
+}

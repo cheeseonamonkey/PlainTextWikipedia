@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "hindi",
+ "catalog_key": "hindi",
+ "sample": false,
+ "articles": 175670,
+ "canonical_bytes": 797161648,
+ "canonical_sha256": "ab031ac7aedb2f1991ccab5d02af726cdb2c4c586b8b7be47378719883f03014",
+ "packed_bytes": 103616844,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 7.6933596626432665
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92283770,
+   "sha256": "be5298d90ef6edb6456520995c2da7d85b97a4a026b648b1252180aa699457ae",
+   "articles": 161066,
+   "raw_bytes": 709771170
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 11333074,
+   "sha256": "e41fde77e3c5489b3cd8e44b80ce3ab039221a70a8648da921cb0806d2e859ef",
+   "articles": 14604,
+   "raw_bytes": 87390478
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 129351,
+    "first_ordinal": 0,
+    "last_ordinal": 129350,
+    "size": 50331357,
+    "sha256": "e721a244c15879f8662aea39f6830c892529766e4d1f1e06b2cd810b7601d576"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 31715,
+    "first_ordinal": 129351,
+    "last_ordinal": 161065,
+    "size": 11695518,
+    "sha256": "548319ea40563d6c22632a83fd5f79fff2ba3bd18ddc2aa7ba58d687b55a600b"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 14604,
+    "first_ordinal": 161066,
+    "last_ordinal": 175669,
+    "size": 5527994,
+    "sha256": "86f009d71d2bd2dfd09fa947e2c0836d29c7dba20d5c97c643c4342a99e0b6fc"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 87835,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 175669,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 797161648,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T19:43:32Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/hindi/canonical.txt",
+   "dev-data/hindi/index.json"
+  ],
+  "language": "hindi"
+ }
+}

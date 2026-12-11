@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "azerbaijani",
+ "catalog_key": "azerbaijani",
+ "sample": false,
+ "articles": 217790,
+ "canonical_bytes": 579509651,
+ "canonical_sha256": "19b442703602966c445a6820c06c24b81a00773dc44fff45c4263b0e93078812",
+ "packed_bytes": 134115266,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.320982005135791
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92304762,
+   "sha256": "4d3eb7c250d584f4215f2e29123dc95e887df92899154b85d554acb60ce82bc4",
+   "articles": 158685,
+   "raw_bytes": 403047710
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 41810504,
+   "sha256": "912b9d3a7ee45fe3743cb3273804a0923fd1c5c3d19da5f232c6a17a22f2892e",
+   "articles": 59105,
+   "raw_bytes": 176461941
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 158685,
+    "first_ordinal": 0,
+    "last_ordinal": 158684,
+    "size": 38209383,
+    "sha256": "1fcd45e605a238785da98c94e226ea58e125a1564eaa3cc74ff39dd79785536a"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 59105,
+    "first_ordinal": 158685,
+    "last_ordinal": 217789,
+    "size": 14543047,
+    "sha256": "bf914bba0e7003ef2d692d5be0a2e7156e11b1f115a4e3f76993639217884b58"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 108895,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 217789,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 579509651,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:24:20Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/azerbaijani/canonical.txt",
+   "dev-data/azerbaijani/index.json"
+  ],
+  "language": "azerbaijani"
+ }
+}
