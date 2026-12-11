@@ -1,0 +1,229 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "norwegian",
+ "catalog_key": "norwegian",
+ "sample": false,
+ "articles": 691660,
+ "canonical_bytes": 1307342424,
+ "canonical_sha256": "eee87ebad2d5baa6b3005597f7460ffa0bd27c173c46d32bef51137c7864a781",
+ "packed_bytes": 329544215,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 3.967122967095629
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71329085,
+   "sha256": "c16bf9583bc3708a141baf8f98b63a2cab7fc193e15fa83032890d632a4ec714",
+   "articles": 67644,
+   "raw_bytes": 256639311
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 19497983,
+   "sha256": "c641d2b48a4da27f6e7809850b81a3dba0b53ee32fb0ce4d4c289341ea571922",
+   "articles": 30632,
+   "raw_bytes": 70122472
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71311011,
+   "sha256": "4b4eabe814478e170a344c7fb683d9affa7e0e9b3300c3e193abd9f7b0d6f644",
+   "articles": 136147,
+   "raw_bytes": 267526689
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 15202441,
+   "sha256": "b86594c38528fe212e0d380df000a3abc58ce46eb004f3c051cdfefad62cb8bf",
+   "articles": 32562,
+   "raw_bytes": 59315848
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71312736,
+   "sha256": "3d4423eb26466b2fc37ec45ba572c7de1632b187926c86508e954075ba6cbe0c",
+   "articles": 169164,
+   "raw_bytes": 287967215
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 9216938,
+   "sha256": "5cd790b20e6e419939899c7f20b86a6cb5ec891d208c8755163e420c691c824e",
+   "articles": 24249,
+   "raw_bytes": 38896523
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71315163,
+   "sha256": "920775ef6f04aa26d81eba6689b7d92d3489b001a8c6881ceedc93ed7509bcc8",
+   "articles": 229568,
+   "raw_bytes": 325060380
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 358858,
+   "sha256": "c9287bc44217cac669bf3032cdc32b0acc455da3c551cc18f031607c19c43b8e",
+   "articles": 1697,
+   "raw_bytes": 1813986
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 67644,
+    "first_ordinal": 0,
+    "last_ordinal": 67643,
+    "size": 12556295,
+    "sha256": "319d821d9eea1a622cfbcf336e0475019faf76c106ca3b9bbffc78fd104f53c9"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 30632,
+    "first_ordinal": 67644,
+    "last_ordinal": 98275,
+    "size": 5708474,
+    "sha256": "0ccacb83fddbff48dfab48b9d56ba0c6b850d9d7911b184fc5febbfbef8de3ca"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 136146,
+    "first_ordinal": 98276,
+    "last_ordinal": 234421,
+    "size": 25607510,
+    "sha256": "7b3394ab89281f221295095bec7dcdc89838491b0b4ca895a59e966af87c8194"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 32562,
+    "first_ordinal": 234422,
+    "last_ordinal": 266983,
+    "size": 6180104,
+    "sha256": "0004244d58ec971a0532df3ae6c2a06e9d47e98cdf6c289bfd1f04ecdd47e2a0"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 169163,
+    "first_ordinal": 266984,
+    "last_ordinal": 436146,
+    "size": 32128784,
+    "sha256": "38807aa90aabda2fab23a8b83bcfd56b343cb1e66091c30abc837b29774758b0"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 24249,
+    "first_ordinal": 436147,
+    "last_ordinal": 460395,
+    "size": 4581082,
+    "sha256": "0ab9079f8bebf1f7fd332ae93011165b4729bc5e676399ac0e54a472390c9087"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 229567,
+    "first_ordinal": 460396,
+    "last_ordinal": 689962,
+    "size": 43764934,
+    "sha256": "09c1c137cf1616f9223d25c9213bc013163d7c6a8a1711424ef62f3f3f124ae7"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 1697,
+    "first_ordinal": 689963,
+    "last_ordinal": 691659,
+    "size": 313505,
+    "sha256": "5ab8e98d3177e4322d8da783f5291cccfc3056fa1d3805c527d073ae033229c5"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 49138,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 98275,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 182629,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 266983,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 363689,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 460395,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 576027,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 691659,
+    "block": 7,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1307342424,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T04:33:01Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/norwegian/canonical.txt",
+   "dev-data/norwegian/index.json"
+  ],
+  "language": "norwegian"
+ }
+}
