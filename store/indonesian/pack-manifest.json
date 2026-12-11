@@ -1,0 +1,229 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "indonesian",
+ "catalog_key": "indonesian",
+ "sample": false,
+ "articles": 794532,
+ "canonical_bytes": 1727929532,
+ "canonical_sha256": "6abd94df7a4c3cccbc418ad2ab31c53cf8d08ee19910953765d44275b3477b7f",
+ "packed_bytes": 425974363,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 73400320,
+  "ratio": 4.056416728534435
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 71324005,
+   "sha256": "56e495abfa61fed54f7bc13e57d9ffb242f16290476570071e7ed5b5d2272c9b",
+   "articles": 122568,
+   "raw_bytes": 290068474
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 34910161,
+   "sha256": "9b42d03066aaeef6d6d4491c87da73ba8132895c7115d4083980368fc31fb879",
+   "articles": 64128,
+   "raw_bytes": 141910103
+  },
+  {
+   "name": "block-0002.zst",
+   "size": 71316307,
+   "sha256": "2dcc556a775fe74a6b6ec7202a2391b28bfbf009e40a169886f744a29713fd07",
+   "articles": 150430,
+   "raw_bytes": 299499916
+  },
+  {
+   "name": "block-0003.zst",
+   "size": 34130252,
+   "sha256": "09c163892a23826e90fcc0f358443a01d6ad20ab839d6dabed7e7744afff48a3",
+   "articles": 59482,
+   "raw_bytes": 132495427
+  },
+  {
+   "name": "block-0004.zst",
+   "size": 71325804,
+   "sha256": "7703a27fac62897bba4ae37a89a8c8c3ff2ba7ccc631708867ce84106c43fe6a",
+   "articles": 142263,
+   "raw_bytes": 281806930
+  },
+  {
+   "name": "block-0005.zst",
+   "size": 37575531,
+   "sha256": "d1a1d458869b0a6cd5ac519194441e96156d8d51759bf39aedc151a3186d3a94",
+   "articles": 70016,
+   "raw_bytes": 150189904
+  },
+  {
+   "name": "block-0006.zst",
+   "size": 71314452,
+   "sha256": "230096b6056e5ccbaab41a08bcc7ded11329c5f819393e8be659124a803c43d2",
+   "articles": 131170,
+   "raw_bytes": 286917551
+  },
+  {
+   "name": "block-0007.zst",
+   "size": 34077851,
+   "sha256": "133b5484912aea885d0e9326a3f18ab7a3034dabeee0064f1af4a360e598fbcf",
+   "articles": 54478,
+   "raw_bytes": 145041227
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 122568,
+    "first_ordinal": 0,
+    "last_ordinal": 122567,
+    "size": 29364318,
+    "sha256": "68b81926f5401c446ef4275fab31cc25d380f3e0ba2048bb3342ef1f3c8eec17"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 64128,
+    "first_ordinal": 122568,
+    "last_ordinal": 186695,
+    "size": 15412077,
+    "sha256": "7c299a942c838c08941b3aa1050d94340aceb6f924a6759393d157cb3ddb6f80"
+   },
+   {
+    "name": "block-0002.json",
+    "block": 2,
+    "part": 0,
+    "articles": 150429,
+    "first_ordinal": 186696,
+    "last_ordinal": 337124,
+    "size": 36215798,
+    "sha256": "f4ac1e11f25ec0f60a59e6c0eeea3d708da55a5de05c1c6311263b2c84dde718"
+   },
+   {
+    "name": "block-0003.json",
+    "block": 3,
+    "part": 0,
+    "articles": 59482,
+    "first_ordinal": 337125,
+    "last_ordinal": 396606,
+    "size": 14250529,
+    "sha256": "949dd5775d65e93ae266b89dea500de871b61aea7f4c799f7c5c117a4004ae31"
+   },
+   {
+    "name": "block-0004.json",
+    "block": 4,
+    "part": 0,
+    "articles": 142262,
+    "first_ordinal": 396607,
+    "last_ordinal": 538868,
+    "size": 34159208,
+    "sha256": "bb7a9c89fdda5c97d1f55e222a548caada846a0947ad8247049e1e036a02a76a"
+   },
+   {
+    "name": "block-0005.json",
+    "block": 5,
+    "part": 0,
+    "articles": 70016,
+    "first_ordinal": 538869,
+    "last_ordinal": 608884,
+    "size": 16947788,
+    "sha256": "8fe5de1ed906739faf56f93b64b3b777d05b9fe5fba9cfa406119a0b12eec8bf"
+   },
+   {
+    "name": "block-0006.json",
+    "block": 6,
+    "part": 0,
+    "articles": 131169,
+    "first_ordinal": 608885,
+    "last_ordinal": 740053,
+    "size": 31824214,
+    "sha256": "e3481484b9fcabcd5cd3ab5e4e16345aa1b7acdee517506bab492be07d270a0f"
+   },
+   {
+    "name": "block-0007.json",
+    "block": 7,
+    "part": 0,
+    "articles": 54478,
+    "first_ordinal": 740054,
+    "last_ordinal": 794531,
+    "size": 13153148,
+    "sha256": "cc5f5d4c81dd61eef6694ab42912561d61112acab55359fe6aaa55961c66e43a"
+   }
+  ]
+ },
+ "catalog_sha256": "2d96203d41987a4b40c1fd2f3527b67f71da8ec15aea776d521ee4f9fe19953f",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 93348,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 186695,
+    "block": 1,
+    "pass": true
+   },
+   {
+    "ordinal": 291651,
+    "block": 2,
+    "pass": true
+   },
+   {
+    "ordinal": 396606,
+    "block": 3,
+    "pass": true
+   },
+   {
+    "ordinal": 502745,
+    "block": 4,
+    "pass": true
+   },
+   {
+    "ordinal": 608884,
+    "block": 5,
+    "pass": true
+   },
+   {
+    "ordinal": 701708,
+    "block": 6,
+    "pass": true
+   },
+   {
+    "ordinal": 794531,
+    "block": 7,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 1727929532,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-10T22:25:15Z",
+  "generated_by": "pack_parallel.py",
+  "source_files": [
+   "dev-data/indonesian/canonical.txt",
+   "dev-data/indonesian/index.json"
+  ],
+  "language": "indonesian"
+ }
+}
