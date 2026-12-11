@@ -1,0 +1,1668 @@
+{
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-11T06:50:42Z",
+  "generated_by": "gen_store_index.py",
+  "source_files": [
+   "store/*/pack-manifest.json"
+  ],
+  "kind": "plaintext-wikipedia-store-index",
+  "languages_packed": 206
+ },
+ "languages": {
+  "abkhaz": {
+   "articles": 6791,
+   "blocks": 1,
+   "packed_bytes": 2383378,
+   "canonical_bytes": 14938167,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "acehnese": {
+   "articles": 13186,
+   "blocks": 1,
+   "packed_bytes": 656615,
+   "canonical_bytes": 4228819,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "adyghe": {
+   "articles": 804,
+   "blocks": 1,
+   "packed_bytes": 325185,
+   "canonical_bytes": 1523370,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "afrikaans": {
+   "articles": 131204,
+   "blocks": 1,
+   "packed_bytes": 70340026,
+   "canonical_bytes": 285078152,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "albanian": {
+   "articles": 116108,
+   "blocks": 1,
+   "packed_bytes": 74886315,
+   "canonical_bytes": 290803858,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "altai": {
+   "articles": 1119,
+   "blocks": 1,
+   "packed_bytes": 1147482,
+   "canonical_bytes": 8474662,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "amharic": {
+   "articles": 14485,
+   "blocks": 1,
+   "packed_bytes": 4761571,
+   "canonical_bytes": 25220904,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "amis": {
+   "articles": 1909,
+   "blocks": 1,
+   "packed_bytes": 1737540,
+   "canonical_bytes": 6914219,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "aragonese": {
+   "articles": 86975,
+   "blocks": 1,
+   "packed_bytes": 20612730,
+   "canonical_bytes": 97335253,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "aramaic-syriac": {
+   "articles": 1961,
+   "blocks": 1,
+   "packed_bytes": 173060,
+   "canonical_bytes": 759529,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "armenian": {
+   "articles": 332013,
+   "blocks": 7,
+   "packed_bytes": 280590885,
+   "canonical_bytes": 1747453540,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "arpitan": {
+   "articles": 5873,
+   "blocks": 1,
+   "packed_bytes": 1042938,
+   "canonical_bytes": 4684897,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "assamese": {
+   "articles": 25902,
+   "blocks": 1,
+   "packed_bytes": 28812681,
+   "canonical_bytes": 216111250,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "asturian": {
+   "articles": 141333,
+   "blocks": 2,
+   "packed_bytes": 141734067,
+   "canonical_bytes": 536088292,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "atayal": {
+   "articles": 2954,
+   "blocks": 1,
+   "packed_bytes": 1059980,
+   "canonical_bytes": 5095994,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "atikamekw": {
+   "articles": 2096,
+   "blocks": 1,
+   "packed_bytes": 247653,
+   "canonical_bytes": 990799,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "aymara": {
+   "articles": 5474,
+   "blocks": 1,
+   "packed_bytes": 938229,
+   "canonical_bytes": 4943282,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "azerbaijani": {
+   "articles": 217790,
+   "blocks": 2,
+   "packed_bytes": 134115266,
+   "canonical_bytes": 579509651,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "balinese": {
+   "articles": 39277,
+   "blocks": 1,
+   "packed_bytes": 6622943,
+   "canonical_bytes": 37799221,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bambara": {
+   "articles": 1343,
+   "blocks": 1,
+   "packed_bytes": 190047,
+   "canonical_bytes": 638065,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bashkir": {
+   "articles": 64289,
+   "blocks": 1,
+   "packed_bytes": 49245927,
+   "canonical_bytes": 326893000,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "basque": {
+   "articles": 486647,
+   "blocks": 2,
+   "packed_bytes": 165630035,
+   "canonical_bytes": 752005388,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "belarusian": {
+   "articles": 267075,
+   "blocks": 2,
+   "packed_bytes": 134706929,
+   "canonical_bytes": 797645670,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bengali": {
+   "articles": 192123,
+   "blocks": 4,
+   "packed_bytes": 201378914,
+   "canonical_bytes": 1690555388,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bislama": {
+   "articles": 1614,
+   "blocks": 1,
+   "packed_bytes": 114327,
+   "canonical_bytes": 412827,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bosnian": {
+   "articles": 98781,
+   "blocks": 1,
+   "packed_bytes": 69231663,
+   "canonical_bytes": 290198847,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "breton": {
+   "articles": 91840,
+   "blocks": 1,
+   "packed_bytes": 30138220,
+   "canonical_bytes": 116884725,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "bulgarian": {
+   "articles": 312259,
+   "blocks": 4,
+   "packed_bytes": 231147051,
+   "canonical_bytes": 1336638435,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "burmese": {
+   "articles": 114756,
+   "blocks": 1,
+   "packed_bytes": 35144217,
+   "canonical_bytes": 347274844,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "buryat": {
+   "articles": 2944,
+   "blocks": 1,
+   "packed_bytes": 1509259,
+   "canonical_bytes": 7528918,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "catalan": {
+   "articles": 804935,
+   "blocks": 12,
+   "packed_bytes": 650188093,
+   "canonical_bytes": 2582809436,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "central-bikol": {
+   "articles": 22899,
+   "blocks": 1,
+   "packed_bytes": 12379945,
+   "canonical_bytes": 47064018,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "central-dusun": {
+   "articles": 2242,
+   "blocks": 1,
+   "packed_bytes": 1953360,
+   "canonical_bytes": 6678733,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "chamorro": {
+   "articles": 639,
+   "blocks": 1,
+   "packed_bytes": 61526,
+   "canonical_bytes": 215169,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "chechen": {
+   "articles": 868006,
+   "blocks": 4,
+   "packed_bytes": 18478663,
+   "canonical_bytes": 1449384061,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "cheyenne": {
+   "articles": 1125,
+   "blocks": 1,
+   "packed_bytes": 50591,
+   "canonical_bytes": 175356,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "chichewa": {
+   "articles": 1289,
+   "blocks": 1,
+   "packed_bytes": 565921,
+   "canonical_bytes": 2026035,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "classical-chinese": {
+   "articles": 14552,
+   "blocks": 1,
+   "packed_bytes": 8025810,
+   "canonical_bytes": 22716550,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "cornish": {
+   "articles": 7321,
+   "blocks": 1,
+   "packed_bytes": 1754917,
+   "canonical_bytes": 6004576,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "corsican": {
+   "articles": 9512,
+   "blocks": 1,
+   "packed_bytes": 3354311,
+   "canonical_bytes": 15000578,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "croatian": {
+   "articles": 222271,
+   "blocks": 2,
+   "packed_bytes": 151992343,
+   "canonical_bytes": 548605391,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "czech": {
+   "articles": 599162,
+   "blocks": 8,
+   "packed_bytes": 553888248,
+   "canonical_bytes": 2097021192,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "dagbani": {
+   "articles": 16009,
+   "blocks": 1,
+   "packed_bytes": 11408462,
+   "canonical_bytes": 51145524,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "danish": {
+   "articles": 316155,
+   "blocks": 3,
+   "packed_bytes": 185961520,
+   "canonical_bytes": 680174145,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "dinka": {
+   "articles": 473,
+   "blocks": 1,
+   "packed_bytes": 189363,
+   "canonical_bytes": 580147,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "emilian-romagnol": {
+   "articles": 14145,
+   "blocks": 1,
+   "packed_bytes": 550018,
+   "canonical_bytes": 2732944,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "erzya": {
+   "articles": 8559,
+   "blocks": 1,
+   "packed_bytes": 1991611,
+   "canonical_bytes": 11554421,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "esperanto": {
+   "articles": 389454,
+   "blocks": 2,
+   "packed_bytes": 164901812,
+   "canonical_bytes": 659232086,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "estonian": {
+   "articles": 262341,
+   "blocks": 2,
+   "packed_bytes": 153998921,
+   "canonical_bytes": 552992105,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "ewe": {
+   "articles": 1723,
+   "blocks": 1,
+   "packed_bytes": 591369,
+   "canonical_bytes": 2237922,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "extremaduran": {
+   "articles": 4424,
+   "blocks": 1,
+   "packed_bytes": 3598532,
+   "canonical_bytes": 12070341,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "fijian": {
+   "articles": 1731,
+   "blocks": 1,
+   "packed_bytes": 275333,
+   "canonical_bytes": 1026093,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "finnish": {
+   "articles": 626113,
+   "blocks": 8,
+   "packed_bytes": 392940458,
+   "canonical_bytes": 1496949573,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "fon": {
+   "articles": 6176,
+   "blocks": 1,
+   "packed_bytes": 657133,
+   "canonical_bytes": 4029677,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "friulian": {
+   "articles": 6083,
+   "blocks": 1,
+   "packed_bytes": 2521525,
+   "canonical_bytes": 8982224,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "fulah": {
+   "articles": 34222,
+   "blocks": 1,
+   "packed_bytes": 13533633,
+   "canonical_bytes": 56385566,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "gagauz": {
+   "articles": 3143,
+   "blocks": 1,
+   "packed_bytes": 827320,
+   "canonical_bytes": 2849777,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "galician": {
+   "articles": 235151,
+   "blocks": 2,
+   "packed_bytes": 167973613,
+   "canonical_bytes": 646553870,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "georgian": {
+   "articles": 199656,
+   "blocks": 4,
+   "packed_bytes": 114117184,
+   "canonical_bytes": 949051850,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "gothic": {
+   "articles": 1159,
+   "blocks": 1,
+   "packed_bytes": 271570,
+   "canonical_bytes": 1549213,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "greek": {
+   "articles": 273374,
+   "blocks": 8,
+   "packed_bytes": 303238684,
+   "canonical_bytes": 1781546844,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "guarani": {
+   "articles": 6061,
+   "blocks": 1,
+   "packed_bytes": 2239485,
+   "canonical_bytes": 8329217,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "gujarati": {
+   "articles": 31012,
+   "blocks": 1,
+   "packed_bytes": 15218373,
+   "canonical_bytes": 128375106,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "haitian-creole": {
+   "articles": 73609,
+   "blocks": 1,
+   "packed_bytes": 11329566,
+   "canonical_bytes": 66130687,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hausa": {
+   "articles": 123808,
+   "blocks": 2,
+   "packed_bytes": 99861224,
+   "canonical_bytes": 407527924,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hawaiian": {
+   "articles": 3013,
+   "blocks": 1,
+   "packed_bytes": 657515,
+   "canonical_bytes": 2768228,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hebrew": {
+   "articles": 395778,
+   "blocks": 8,
+   "packed_bytes": 527358206,
+   "canonical_bytes": 2570005116,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hill-mari": {
+   "articles": 10545,
+   "blocks": 1,
+   "packed_bytes": 1487233,
+   "canonical_bytes": 8381058,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hindi": {
+   "articles": 175670,
+   "blocks": 2,
+   "packed_bytes": 103616844,
+   "canonical_bytes": 797161648,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "hungarian": {
+   "articles": 574744,
+   "blocks": 12,
+   "packed_bytes": 532572265,
+   "canonical_bytes": 2073859170,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "icelandic": {
+   "articles": 60593,
+   "blocks": 1,
+   "packed_bytes": 28202913,
+   "canonical_bytes": 118769241,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "ido": {
+   "articles": 65194,
+   "blocks": 1,
+   "packed_bytes": 8621965,
+   "canonical_bytes": 49987517,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "igbo": {
+   "articles": 56505,
+   "blocks": 1,
+   "packed_bytes": 41535633,
+   "canonical_bytes": 174612510,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "ilocano": {
+   "articles": 15541,
+   "blocks": 1,
+   "packed_bytes": 3866622,
+   "canonical_bytes": 18408475,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "inari-sami": {
+   "articles": 6746,
+   "blocks": 1,
+   "packed_bytes": 2335182,
+   "canonical_bytes": 10906960,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "indonesian": {
+   "articles": 794532,
+   "blocks": 8,
+   "packed_bytes": 425974363,
+   "canonical_bytes": 1727929532,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "inuktitut": {
+   "articles": 619,
+   "blocks": 1,
+   "packed_bytes": 123322,
+   "canonical_bytes": 533991,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "inupiaq": {
+   "articles": 850,
+   "blocks": 1,
+   "packed_bytes": 79250,
+   "canonical_bytes": 232187,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "irish": {
+   "articles": 64462,
+   "blocks": 1,
+   "packed_bytes": 19882278,
+   "canonical_bytes": 78901176,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "jamaican-patois": {
+   "articles": 1786,
+   "blocks": 1,
+   "packed_bytes": 379685,
+   "canonical_bytes": 1132530,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "javanese": {
+   "articles": 76148,
+   "blocks": 1,
+   "packed_bytes": 20209768,
+   "canonical_bytes": 81722661,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kabardian": {
+   "articles": 1717,
+   "blocks": 1,
+   "packed_bytes": 688321,
+   "canonical_bytes": 3411696,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kabyle": {
+   "articles": 6373,
+   "blocks": 1,
+   "packed_bytes": 1953546,
+   "canonical_bytes": 6470829,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kalmyk": {
+   "articles": 1756,
+   "blocks": 1,
+   "packed_bytes": 162634,
+   "canonical_bytes": 894561,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kannada": {
+   "articles": 36954,
+   "blocks": 1,
+   "packed_bytes": 64166402,
+   "canonical_bytes": 498319628,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kapampangan": {
+   "articles": 10514,
+   "blocks": 1,
+   "packed_bytes": 2888432,
+   "canonical_bytes": 11231933,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "karachay-balkar": {
+   "articles": 3019,
+   "blocks": 1,
+   "packed_bytes": 1498677,
+   "canonical_bytes": 8296608,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kazakh": {
+   "articles": 248574,
+   "blocks": 1,
+   "packed_bytes": 79249683,
+   "canonical_bytes": 585857083,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "khmer": {
+   "articles": 14558,
+   "blocks": 1,
+   "packed_bytes": 15674912,
+   "canonical_bytes": 129264862,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kinyarwanda": {
+   "articles": 12370,
+   "blocks": 1,
+   "packed_bytes": 5407714,
+   "canonical_bytes": 21617040,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kirundi": {
+   "articles": 1170,
+   "blocks": 1,
+   "packed_bytes": 318444,
+   "canonical_bytes": 1253458,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "komi": {
+   "articles": 6170,
+   "blocks": 1,
+   "packed_bytes": 1887369,
+   "canonical_bytes": 10913723,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "komi-permyak": {
+   "articles": 3525,
+   "blocks": 1,
+   "packed_bytes": 918391,
+   "canonical_bytes": 5414608,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kongo": {
+   "articles": 2245,
+   "blocks": 1,
+   "packed_bytes": 342229,
+   "canonical_bytes": 1493952,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "korean": {
+   "articles": 765873,
+   "blocks": 11,
+   "packed_bytes": 590453164,
+   "canonical_bytes": 2411626635,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kurdish": {
+   "articles": 92069,
+   "blocks": 1,
+   "packed_bytes": 13977086,
+   "canonical_bytes": 64803471,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "kyrgyz": {
+   "articles": 77015,
+   "blocks": 1,
+   "packed_bytes": 22392027,
+   "canonical_bytes": 169146819,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "ladino": {
+   "articles": 4128,
+   "blocks": 1,
+   "packed_bytes": 1619747,
+   "canonical_bytes": 5976402,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "lao": {
+   "articles": 6143,
+   "blocks": 1,
+   "packed_bytes": 2832993,
+   "canonical_bytes": 19752662,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "latin": {
+   "articles": 142447,
+   "blocks": 1,
+   "packed_bytes": 42024930,
+   "canonical_bytes": 173428686,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "latvian": {
+   "articles": 146200,
+   "blocks": 1,
+   "packed_bytes": 77028077,
+   "canonical_bytes": 314424170,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "ligurian": {
+   "articles": 11610,
+   "blocks": 1,
+   "packed_bytes": 4352626,
+   "canonical_bytes": 16246047,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "lingala": {
+   "articles": 5600,
+   "blocks": 1,
+   "packed_bytes": 1149048,
+   "canonical_bytes": 4667870,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "lithuanian": {
+   "articles": 224286,
+   "blocks": 2,
+   "packed_bytes": 104028582,
+   "canonical_bytes": 409708245,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "livvi-karelian": {
+   "articles": 5412,
+   "blocks": 1,
+   "packed_bytes": 988134,
+   "canonical_bytes": 3683287,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "lojban": {
+   "articles": 1758,
+   "blocks": 1,
+   "packed_bytes": 444017,
+   "canonical_bytes": 2691754,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "lombard": {
+   "articles": 80294,
+   "blocks": 1,
+   "packed_bytes": 9709586,
+   "canonical_bytes": 43893271,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "luganda": {
+   "articles": 7145,
+   "blocks": 1,
+   "packed_bytes": 4075033,
+   "canonical_bytes": 17435290,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "luxembourgish": {
+   "articles": 67970,
+   "blocks": 1,
+   "packed_bytes": 26442624,
+   "canonical_bytes": 109716307,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "macedonian": {
+   "articles": 165064,
+   "blocks": 4,
+   "packed_bytes": 143205370,
+   "canonical_bytes": 885959280,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "malagasy": {
+   "articles": 104115,
+   "blocks": 1,
+   "packed_bytes": 17613450,
+   "canonical_bytes": 111783639,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "malay": {
+   "articles": 444993,
+   "blocks": 2,
+   "packed_bytes": 142413578,
+   "canonical_bytes": 623666723,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "malayalam": {
+   "articles": 89966,
+   "blocks": 1,
+   "packed_bytes": 74335905,
+   "canonical_bytes": 575271521,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "maltese": {
+   "articles": 8039,
+   "blocks": 1,
+   "packed_bytes": 14942611,
+   "canonical_bytes": 58289804,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "manx": {
+   "articles": 7126,
+   "blocks": 1,
+   "packed_bytes": 2191127,
+   "canonical_bytes": 8789727,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "maori": {
+   "articles": 8117,
+   "blocks": 1,
+   "packed_bytes": 558953,
+   "canonical_bytes": 4436757,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "marathi": {
+   "articles": 103461,
+   "blocks": 1,
+   "packed_bytes": 36870202,
+   "canonical_bytes": 357130397,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "meadow-mari": {
+   "articles": 11437,
+   "blocks": 1,
+   "packed_bytes": 2532056,
+   "canonical_bytes": 20570853,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "minangkabau": {
+   "articles": 230269,
+   "blocks": 1,
+   "packed_bytes": 9379272,
+   "canonical_bytes": 110682519,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "mirandese": {
+   "articles": 4599,
+   "blocks": 1,
+   "packed_bytes": 5659154,
+   "canonical_bytes": 20425989,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "moksha": {
+   "articles": 7722,
+   "blocks": 1,
+   "packed_bytes": 1899426,
+   "canonical_bytes": 12602834,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "mongolian": {
+   "articles": 31958,
+   "blocks": 1,
+   "packed_bytes": 22817701,
+   "canonical_bytes": 137246575,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "nahuatl": {
+   "articles": 1492,
+   "blocks": 1,
+   "packed_bytes": 289145,
+   "canonical_bytes": 972232,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "navajo": {
+   "articles": 22621,
+   "blocks": 1,
+   "packed_bytes": 830064,
+   "canonical_bytes": 12919968,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "neapolitan": {
+   "articles": 15059,
+   "blocks": 1,
+   "packed_bytes": 1648090,
+   "canonical_bytes": 6694218,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "nepali": {
+   "articles": 30450,
+   "blocks": 1,
+   "packed_bytes": 16754858,
+   "canonical_bytes": 138807451,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "nigerian-pidgin": {
+   "articles": 1901,
+   "blocks": 1,
+   "packed_bytes": 1028586,
+   "canonical_bytes": 3354040,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "norman": {
+   "articles": 5107,
+   "blocks": 1,
+   "packed_bytes": 794608,
+   "canonical_bytes": 3578592,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "northern-sami": {
+   "articles": 8096,
+   "blocks": 1,
+   "packed_bytes": 985409,
+   "canonical_bytes": 3772627,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "northern-sotho": {
+   "articles": 9543,
+   "blocks": 1,
+   "packed_bytes": 835247,
+   "canonical_bytes": 4262539,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "norwegian": {
+   "articles": 691660,
+   "blocks": 8,
+   "packed_bytes": 329544215,
+   "canonical_bytes": 1307342424,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "occitan": {
+   "articles": 91101,
+   "blocks": 1,
+   "packed_bytes": 34932927,
+   "canonical_bytes": 138845669,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "odia": {
+   "articles": 21137,
+   "blocks": 1,
+   "packed_bytes": 11576918,
+   "canonical_bytes": 96107114,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "old-english": {
+   "articles": 5399,
+   "blocks": 1,
+   "packed_bytes": 1188164,
+   "canonical_bytes": 3698060,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "oromo": {
+   "articles": 2418,
+   "blocks": 1,
+   "packed_bytes": 1465973,
+   "canonical_bytes": 5390576,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "paiwan": {
+   "articles": 442,
+   "blocks": 1,
+   "packed_bytes": 304307,
+   "canonical_bytes": 1090553,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "pangasinan": {
+   "articles": 2811,
+   "blocks": 1,
+   "packed_bytes": 307004,
+   "canonical_bytes": 1668748,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "papiamento": {
+   "articles": 5777,
+   "blocks": 1,
+   "packed_bytes": 2739839,
+   "canonical_bytes": 10251289,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "pashto": {
+   "articles": 23247,
+   "blocks": 1,
+   "packed_bytes": 25822445,
+   "canonical_bytes": 129390229,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "persian": {
+   "articles": 1093898,
+   "blocks": 8,
+   "packed_bytes": 439217007,
+   "canonical_bytes": 2730916380,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "picard": {
+   "articles": 6280,
+   "blocks": 1,
+   "packed_bytes": 1994064,
+   "canonical_bytes": 7299504,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "piedmontese": {
+   "articles": 71562,
+   "blocks": 1,
+   "packed_bytes": 6268761,
+   "canonical_bytes": 37198340,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "pipil-nawat": {
+   "articles": 989,
+   "blocks": 1,
+   "packed_bytes": 529204,
+   "canonical_bytes": 1999868,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "portuguese": {
+   "articles": 559,
+   "blocks": 1,
+   "packed_bytes": 3971807,
+   "canonical_bytes": 14908431,
+   "round_trip_pass": true,
+   "sample": true
+  },
+  "punjabi": {
+   "articles": 60014,
+   "blocks": 1,
+   "packed_bytes": 38839731,
+   "canonical_bytes": 276188218,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "quechua": {
+   "articles": 24900,
+   "blocks": 1,
+   "packed_bytes": 4424707,
+   "canonical_bytes": 21115402,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "romani": {
+   "articles": 840,
+   "blocks": 1,
+   "packed_bytes": 238596,
+   "canonical_bytes": 671323,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "romanian": {
+   "articles": 549266,
+   "blocks": 7,
+   "packed_bytes": 304050569,
+   "canonical_bytes": 1260569837,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sakha": {
+   "articles": 18457,
+   "blocks": 1,
+   "packed_bytes": 9516194,
+   "canonical_bytes": 62208705,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sakizaya": {
+   "articles": 5625,
+   "blocks": 1,
+   "packed_bytes": 4544076,
+   "canonical_bytes": 18027424,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "samoan": {
+   "articles": 1274,
+   "blocks": 1,
+   "packed_bytes": 346193,
+   "canonical_bytes": 1230653,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sardinian": {
+   "articles": 7981,
+   "blocks": 1,
+   "packed_bytes": 3894770,
+   "canonical_bytes": 13828300,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "scots": {
+   "articles": 34313,
+   "blocks": 1,
+   "packed_bytes": 11950735,
+   "canonical_bytes": 47119545,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "scottish-gaelic": {
+   "articles": 16153,
+   "blocks": 1,
+   "packed_bytes": 3599130,
+   "canonical_bytes": 15686099,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "seediq": {
+   "articles": 1973,
+   "blocks": 1,
+   "packed_bytes": 1481646,
+   "canonical_bytes": 5224079,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "serbian": {
+   "articles": 709216,
+   "blocks": 8,
+   "packed_bytes": 400219021,
+   "canonical_bytes": 4293650734,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "serbo-croatian": {
+   "articles": 461894,
+   "blocks": 2,
+   "packed_bytes": 126155819,
+   "canonical_bytes": 572627794,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "shilha": {
+   "articles": 10968,
+   "blocks": 1,
+   "packed_bytes": 1771393,
+   "canonical_bytes": 20994676,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "shona": {
+   "articles": 12226,
+   "blocks": 1,
+   "packed_bytes": 2317852,
+   "canonical_bytes": 10355797,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "simpleenglish": {
+   "articles": 286102,
+   "blocks": 2,
+   "packed_bytes": 101184353,
+   "canonical_bytes": 422649347,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sindhi": {
+   "articles": 23018,
+   "blocks": 1,
+   "packed_bytes": 20850586,
+   "canonical_bytes": 105562352,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sinhala": {
+   "articles": 29036,
+   "blocks": 1,
+   "packed_bytes": 26071612,
+   "canonical_bytes": 191746035,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "slovak": {
+   "articles": 257300,
+   "blocks": 2,
+   "packed_bytes": 136684470,
+   "canonical_bytes": 544487741,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "slovenian": {
+   "articles": 199166,
+   "blocks": 2,
+   "packed_bytes": 169930714,
+   "canonical_bytes": 633387000,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "somali": {
+   "articles": 15560,
+   "blocks": 1,
+   "packed_bytes": 7647183,
+   "canonical_bytes": 29608293,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "southern-sotho": {
+   "articles": 2713,
+   "blocks": 1,
+   "packed_bytes": 1225752,
+   "canonical_bytes": 4627462,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "spanish": {
+   "articles": 2070348,
+   "blocks": 29,
+   "packed_bytes": 1994895290,
+   "canonical_bytes": 8007804985,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "standard-moroccan-amazigh": {
+   "articles": 12253,
+   "blocks": 1,
+   "packed_bytes": 2419854,
+   "canonical_bytes": 38299631,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "sundanese": {
+   "articles": 62947,
+   "blocks": 1,
+   "packed_bytes": 10946686,
+   "canonical_bytes": 52139903,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "swahili": {
+   "articles": 129188,
+   "blocks": 1,
+   "packed_bytes": 27117140,
+   "canonical_bytes": 124058205,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "swati": {
+   "articles": 1472,
+   "blocks": 1,
+   "packed_bytes": 608838,
+   "canonical_bytes": 2082205,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "swedish": {
+   "articles": 2628260,
+   "blocks": 8,
+   "packed_bytes": 494191548,
+   "canonical_bytes": 2579616334,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tagalog": {
+   "articles": 49706,
+   "blocks": 1,
+   "packed_bytes": 31004826,
+   "canonical_bytes": 131591004,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tahitian": {
+   "articles": 1392,
+   "blocks": 1,
+   "packed_bytes": 94009,
+   "canonical_bytes": 405539,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tajik": {
+   "articles": 119134,
+   "blocks": 1,
+   "packed_bytes": 22619878,
+   "canonical_bytes": 172416981,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tamil": {
+   "articles": 192428,
+   "blocks": 4,
+   "packed_bytes": 112991881,
+   "canonical_bytes": 1026929221,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tatar": {
+   "articles": 709451,
+   "blocks": 4,
+   "packed_bytes": 45939961,
+   "canonical_bytes": 1482708282,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "telugu": {
+   "articles": 129539,
+   "blocks": 4,
+   "packed_bytes": 113752133,
+   "canonical_bytes": 1200779430,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "thai": {
+   "articles": 188425,
+   "blocks": 4,
+   "packed_bytes": 192799983,
+   "canonical_bytes": 1524725013,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tigre": {
+   "articles": 386,
+   "blocks": 1,
+   "packed_bytes": 1061858,
+   "canonical_bytes": 5292513,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tigrinya": {
+   "articles": 551,
+   "blocks": 1,
+   "packed_bytes": 265835,
+   "canonical_bytes": 1146897,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tok-pisin": {
+   "articles": 1451,
+   "blocks": 1,
+   "packed_bytes": 155729,
+   "canonical_bytes": 532722,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "toki-pona": {
+   "articles": 4519,
+   "blocks": 1,
+   "packed_bytes": 1043740,
+   "canonical_bytes": 4629377,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tongan": {
+   "articles": 1937,
+   "blocks": 1,
+   "packed_bytes": 277238,
+   "canonical_bytes": 1095404,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tsonga": {
+   "articles": 1578,
+   "blocks": 1,
+   "packed_bytes": 660849,
+   "canonical_bytes": 2504929,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tswana": {
+   "articles": 7323,
+   "blocks": 1,
+   "packed_bytes": 7104557,
+   "canonical_bytes": 30689733,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "turkish": {
+   "articles": 701576,
+   "blocks": 8,
+   "packed_bytes": 346127609,
+   "canonical_bytes": 1433520924,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "tuvan": {
+   "articles": 4221,
+   "blocks": 1,
+   "packed_bytes": 3016301,
+   "canonical_bytes": 16814539,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "twi": {
+   "articles": 5633,
+   "blocks": 1,
+   "packed_bytes": 3169924,
+   "canonical_bytes": 13012946,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "udmurt": {
+   "articles": 5923,
+   "blocks": 1,
+   "packed_bytes": 1385182,
+   "canonical_bytes": 7630786,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "urdu": {
+   "articles": 704428,
+   "blocks": 4,
+   "packed_bytes": 122052199,
+   "canonical_bytes": 981618244,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "uyghur": {
+   "articles": 10598,
+   "blocks": 1,
+   "packed_bytes": 12815313,
+   "canonical_bytes": 81427336,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "uzbek": {
+   "articles": 366563,
+   "blocks": 2,
+   "packed_bytes": 110322964,
+   "canonical_bytes": 491607676,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "venda": {
+   "articles": 1298,
+   "blocks": 1,
+   "packed_bytes": 301569,
+   "canonical_bytes": 1200716,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "venetian": {
+   "articles": 69653,
+   "blocks": 1,
+   "packed_bytes": 8068869,
+   "canonical_bytes": 38182587,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "veps": {
+   "articles": 7113,
+   "blocks": 1,
+   "packed_bytes": 3795563,
+   "canonical_bytes": 16162390,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "vietnamese": {
+   "articles": 1304751,
+   "blocks": 8,
+   "packed_bytes": 406693788,
+   "canonical_bytes": 2070404104,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "volapuk": {
+   "articles": 56351,
+   "blocks": 1,
+   "packed_bytes": 3701536,
+   "canonical_bytes": 26832480,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "walloon": {
+   "articles": 13064,
+   "blocks": 1,
+   "packed_bytes": 3897132,
+   "canonical_bytes": 14462266,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "waray": {
+   "articles": 1267077,
+   "blocks": 1,
+   "packed_bytes": 34526569,
+   "canonical_bytes": 599336900,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "welsh": {
+   "articles": 284725,
+   "blocks": 1,
+   "packed_bytes": 50257460,
+   "canonical_bytes": 400510257,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "west-frisian": {
+   "articles": 60885,
+   "blocks": 1,
+   "packed_bytes": 44165471,
+   "canonical_bytes": 176730907,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "wolof": {
+   "articles": 1811,
+   "blocks": 1,
+   "packed_bytes": 906677,
+   "canonical_bytes": 3535559,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "xhosa": {
+   "articles": 3097,
+   "blocks": 1,
+   "packed_bytes": 1881325,
+   "canonical_bytes": 5974973,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "yoruba": {
+   "articles": 42333,
+   "blocks": 1,
+   "packed_bytes": 9493263,
+   "canonical_bytes": 43623121,
+   "round_trip_pass": true,
+   "sample": false
+  },
+  "zulu": {
+   "articles": 13617,
+   "blocks": 1,
+   "packed_bytes": 3027170,
+   "canonical_bytes": 11903065,
+   "round_trip_pass": true,
+   "sample": false
+  }
+ }
+}

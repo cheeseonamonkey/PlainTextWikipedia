@@ -1,5 +1,19 @@
 {
  "kind": "plaintext-wikipedia-merged-manifests",
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-08T18:40:03Z",
+  "generated_by": "build_publish.py",
+  "source_files": [
+   "languages/*/data/manifest.json (merged)"
+  ]
+ },
  "note": "Full per-language data/manifest.json contents, merged and keyed by language key. 'planned_not_downloaded' entries carry sha256 null/pending honestly — hashes are only present where verified (Portuguese, packaged locally) or published by the source (HF LFS oids). Dataset chunk files themselves are not in this skeleton.",
  "total_languages": 218,
  "total_chunks": 3006,

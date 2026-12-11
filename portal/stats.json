@@ -1,0 +1,4788 @@
+{
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-08T18:20:01Z",
+  "generated_by": "aggregate_stats.py",
+  "source_files": [
+   "publish/registry.json (language DOIs)",
+   "Zenodo API",
+   "Hugging Face API"
+  ]
+ },
+ "generated_at": "2026-12-08T18:20:01Z",
+ "join_key": "zenodo_doi",
+ "sources": {
+  "zenodo": "Zenodo API record stats (all-time, all versions per concept DOI)",
+  "huggingface": "HF datasets list API; downloads = last 30 days, likes = current",
+  "kaggle": null
+ },
+ "fleet": {
+  "zenodo_downloads_all_time": 1634,
+  "zenodo_unique_downloads_all_time": 1634,
+  "zenodo_views_all_time": 602,
+  "zenodo_unique_views_all_time": 566,
+  "hf_downloads_30d": 28274,
+  "languages_with_stats": 214,
+  "zenodo_records_fetched": 215,
+  "zenodo_records_failed": 0
+ },
+ "languages": {
+  "abkhaz": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192017",
+     "downloads": 14,
+     "unique_downloads": 14,
+     "views": 7,
+     "unique_views": 7
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 14,
+    "unique_downloads": 14,
+    "views": 7,
+    "unique_views": 7
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 113,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "acehnese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192769",
+     "downloads": 9,
+     "unique_downloads": 9,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 9,
+    "unique_downloads": 9,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 98,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "adyghe": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192477",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 136,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "afrikaans": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194250",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 68,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "albanian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196719",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 59,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "altai": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192988",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 85,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "amharic": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192893",
+     "downloads": 16,
+     "unique_downloads": 16,
+     "views": 10,
+     "unique_views": 10
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 16,
+    "unique_downloads": 16,
+    "views": 10,
+    "unique_views": 10
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "amis": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192916",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 134,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "arabic": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24198020",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 116,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "aragonese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194039",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 103,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "aramaic-syriac": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192726",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "armenian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195330",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 104,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "arpitan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193991",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 142,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "assamese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193454",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 5,
+     "unique_views": 5
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 5,
+    "unique_views": 5
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 79,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "asturian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194463",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 74,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "atayal": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196561",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "atikamekw": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192152",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 78,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "aymara": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193860",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 8,
+     "unique_views": 8
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 8,
+    "unique_views": 8
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "azerbaijani": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194443",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 135,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "balinese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192937",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 152,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bambara": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192824",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 143,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bashkir": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193600",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 5,
+     "unique_views": 5
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 5,
+    "unique_views": 5
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 111,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "basque": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194550",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 136,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "belarusian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194404",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 122,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bengali": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194607",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 163,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bislama": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193085",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 123,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bosnian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194224",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 80,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "breton": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193572",
+     "downloads": 3,
+     "unique_downloads": 3,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 3,
+    "unique_downloads": 3,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "bulgarian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195315",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 125,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "burmese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195665",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 95,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "buryat": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192999",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 79,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "catalan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197429",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 254,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "cebuano": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24198198",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 74,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "central-bikol": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192924",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 84,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "central-dusun": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193586",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 115,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "chamorro": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192909",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "chechen": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194546",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 173,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "cheyenne": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193173",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "chichewa": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195560",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 128,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "chinese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24556174",
+     "downloads": 30,
+     "unique_downloads": 30,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 30,
+    "unique_downloads": 30,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 1560,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "classical-chinese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197207",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 120,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "cornish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194846",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 151,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "corsican": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193063",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "croatian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195123",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "czech": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197463",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "dagbani": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193761",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "danish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194554",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 116,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "dinka": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193221",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 98,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "dutch": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24200138",
+     "downloads": 10,
+     "unique_downloads": 10,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 10,
+    "unique_downloads": 10,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 1,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "emilian-romagnol": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193890",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "english": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24021398",
+     "downloads": 22,
+     "unique_downloads": 22,
+     "views": 27,
+     "unique_views": 26
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 22,
+    "unique_downloads": 22,
+    "views": 27,
+    "unique_views": 26
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 1182,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "erzya": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195513",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 200,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "esperanto": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195040",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "estonian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194634",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ewe": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193401",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "extremaduran": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193995",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "fijian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194000",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "finnish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196972",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "fon": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193839",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "french": {
+   "dois": [],
+   "zenodo_totals": null,
+   "zenodo_partial": false,
+   "hf_downloads_30d": 277,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "friulian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194103",
+     "downloads": 9,
+     "unique_downloads": 9,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 9,
+    "unique_downloads": 9,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 101,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "fulah": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194097",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 156,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "gagauz": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194049",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 91,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "galician": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194675",
+     "downloads": 7,
+     "unique_downloads": 7,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 7,
+    "unique_downloads": 7,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 240,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "georgian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195188",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 94,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "german": {
+   "dois": [],
+   "zenodo_totals": null,
+   "zenodo_partial": false,
+   "hf_downloads_30d": 183,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "gothic": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194082",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 87,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "greek": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195435",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 174,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "guarani": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194136",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 92,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "gujarati": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194199",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 116,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "haitian-creole": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194329",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 111,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hausa": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194516",
+     "downloads": 9,
+     "unique_downloads": 9,
+     "views": 6,
+     "unique_views": 5
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 9,
+    "unique_downloads": 9,
+    "views": 6,
+    "unique_views": 5
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 71,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hawaiian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194214",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 114,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hebrew": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197196",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 83,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hill-mari": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195417",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 101,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hindi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194565",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 78,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "hungarian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197739",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 83,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "icelandic": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194750",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ido": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194685",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "igbo": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194743",
+     "downloads": 9,
+     "unique_downloads": 9,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 9,
+    "unique_downloads": 9,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 170,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ilocano": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194650",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 98,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "inari-sami": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196513",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 148,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "indonesian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197323",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 158,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "inuktitut": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194708",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 91,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "inupiaq": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194509",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 92,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "irish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194165",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 91,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "italian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24556394",
+     "downloads": 30,
+     "unique_downloads": 30,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 30,
+    "unique_downloads": 30,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 305,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "jamaican-patois": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194693",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 112,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "japanese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24203478",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 645,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "javanese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194792",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 5,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 5,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kabardian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194768",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 132,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kabyle": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194733",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kalmyk": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197116",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kannada": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194911",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 101,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kapampangan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195768",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 92,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "karachay-balkar": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194829",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kazakh": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195067",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 81,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "khmer": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194805",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 123,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kinyarwanda": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196162",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 68,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kirundi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196024",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 127,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "komi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194861",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 105,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "komi-permyak": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194817",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 107,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kongo": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194752",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 115,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "korean": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197631",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kurdish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194898",
+     "downloads": 8,
+     "unique_downloads": 8,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 8,
+    "unique_downloads": 8,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 85,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "kyrgyz": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194923",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 173,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ladino": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194902",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "lao": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195163",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "latin": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195087",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 69,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "latvian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195945",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 98,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ligurian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195012",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "lingala": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195138",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 7,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 7,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "lithuanian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196509",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 69,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "livvi-karelian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195575",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 91,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "lojban": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194725",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 84,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "lombard": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195168",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 73,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "luganda": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194904",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "luxembourgish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195036",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 74,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "macedonian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196593",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "malagasy": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195357",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 114,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "malay": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196660",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 82,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "malayalam": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196062",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 79,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "maltese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195482",
+     "downloads": 13,
+     "unique_downloads": 13,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 13,
+    "unique_downloads": 13,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 163,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "manx": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194158",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 137,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "maori": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195399",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 124,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "marathi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195592",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 128,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "meadow-mari": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195262",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 113,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "minangkabau": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195373",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 109,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "mirandese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195477",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "moksha": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195206",
+     "downloads": 7,
+     "unique_downloads": 7,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 7,
+    "unique_downloads": 7,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 126,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "mongolian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195517",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 115,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "nahuatl": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195466",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 95,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "navajo": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195571",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 94,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "neapolitan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195496",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 148,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "nepali": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195584",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 126,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "nigerian-pidgin": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195843",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 97,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "norman": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195532",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 107,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "northern-sami": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196088",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 92,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "northern-sotho": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195550",
+     "downloads": 8,
+     "unique_downloads": 8,
+     "views": 3,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 8,
+    "unique_downloads": 8,
+    "views": 3,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 84,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "norwegian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24551985",
+     "downloads": 30,
+     "unique_downloads": 30,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 30,
+    "unique_downloads": 30,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 71,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "occitan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196070",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "odia": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195828",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 109,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "old-english": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24192063",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 110,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "oromo": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195566",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 129,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "paiwan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195907",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 103,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "pangasinan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195728",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 133,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "papiamento": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195830",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 76,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "pashto": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196315",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 27,
+     "unique_views": 23
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 27,
+    "unique_views": 23
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 126,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "persian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196645",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 127,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "picard": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195951",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 71,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "piedmontese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195965",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 106,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "pipil-nawat": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195897",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 157,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "polish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24199238",
+     "downloads": 10,
+     "unique_downloads": 10,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 10,
+    "unique_downloads": 10,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 579,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "portuguese": {
+   "dois": [],
+   "zenodo_totals": null,
+   "zenodo_partial": false,
+   "hf_downloads_30d": 216,
+   "hf_likes": 1,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "punjabi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196135",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 110,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "quechua": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195987",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 77,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "romani": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24195961",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 114,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "romanian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197532",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 233,
+   "hf_likes": 1,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "russian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24560564",
+     "downloads": 23,
+     "unique_downloads": 23,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 23,
+    "unique_downloads": 23,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 399,
+   "hf_likes": 1,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sakha": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196248",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 149,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sakizaya": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196565",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 79,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "samoan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196505",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 107,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sardinian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196263",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "scots": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196405",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 77,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "scottish-gaelic": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24193361",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "seediq": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196736",
+     "downloads": 13,
+     "unique_downloads": 13,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 13,
+    "unique_downloads": 13,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "serbian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24198511",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 101,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "serbo-croatian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196960",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 64,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "shilha": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196230",
+     "downloads": 8,
+     "unique_downloads": 8,
+     "views": 8,
+     "unique_views": 8
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 8,
+    "unique_downloads": 8,
+    "views": 8,
+    "unique_views": 8
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 166,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "shona": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196515",
+     "downloads": 3,
+     "unique_downloads": 3,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 3,
+    "unique_downloads": 3,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 110,
+   "hf_likes": 1,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "simpleenglish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24148436",
+     "downloads": 16,
+     "unique_downloads": 16,
+     "views": 20,
+     "unique_views": 18
+    },
+    {
+     "doi": "10.5281/zenodo.24021254",
+     "downloads": 19,
+     "unique_downloads": 19,
+     "views": 11,
+     "unique_views": 10
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 35,
+    "unique_downloads": 35,
+    "views": 31,
+    "unique_views": 28
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 289,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sindhi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196458",
+     "downloads": 8,
+     "unique_downloads": 8,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 8,
+    "unique_downloads": 8,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 73,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sinhala": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196559",
+     "downloads": 7,
+     "unique_downloads": 7,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 7,
+    "unique_downloads": 7,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 68,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "slovak": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196861",
+     "downloads": 13,
+     "unique_downloads": 13,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 13,
+    "unique_downloads": 13,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 74,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "slovenian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197250",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "somali": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196537",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 76,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "southern-sotho": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196533",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 84,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "spanish": {
+   "dois": [],
+   "zenodo_totals": null,
+   "zenodo_partial": false,
+   "hf_downloads_30d": 161,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "standard-moroccan-amazigh": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197139",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "sundanese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196571",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 76,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "swahili": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196578",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "swati": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196553",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 4,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 4,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 131,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "swedish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24198101",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 146,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tagalog": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196774",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 86,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tahitian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196750",
+     "downloads": 12,
+     "unique_downloads": 12,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 125,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tajik": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196580",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 123,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tamil": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197078",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 129,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tatar": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197465",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 5,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 5,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "telugu": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196913",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 74,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "thai": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197610",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 108,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tigre": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196612",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 108,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tigrinya": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196628",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 137,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tok-pisin": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196717",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 93,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "toki-pona": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196670",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 128,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tongan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196599",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 6,
+     "unique_views": 6
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 6,
+    "unique_views": 6
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 96,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tsonga": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196728",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 104,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tswana": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196694",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 102,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "turkish": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197777",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 114,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "tuvan": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196814",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 185,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "twi": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196763",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 100,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "udmurt": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196800",
+     "downloads": 7,
+     "unique_downloads": 7,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 7,
+    "unique_downloads": 7,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 99,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "ukrainian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24199517",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 108,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "urdu": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197648",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 84,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "uyghur": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196827",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 5,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 5,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 167,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "uzbek": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197267",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 131,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "venda": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196837",
+     "downloads": 10,
+     "unique_downloads": 10,
+     "views": 5,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 10,
+    "unique_downloads": 10,
+    "views": 5,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 115,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "venetian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197016",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 2,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 2,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "veps": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196868",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 125,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "vietnamese": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24198479",
+     "downloads": 5,
+     "unique_downloads": 5,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 5,
+    "unique_downloads": 5,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 79,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "volapuk": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196927",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 89,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "walloon": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196886",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 1,
+     "unique_views": 1
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 1,
+    "unique_views": 1
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 112,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "waray": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197419",
+     "downloads": 11,
+     "unique_downloads": 11,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 11,
+    "unique_downloads": 11,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 88,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "welsh": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194359",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 81,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "west-frisian": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24194222",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 2,
+     "unique_views": 2
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 2,
+    "unique_views": 2
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 215,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "wolof": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196964",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 4,
+     "unique_views": 4
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 4,
+    "unique_views": 4
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 143,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "xhosa": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196946",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 151,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "yoruba": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24197152",
+     "downloads": 6,
+     "unique_downloads": 6,
+     "views": 3,
+     "unique_views": 3
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 3,
+    "unique_views": 3
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 94,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  },
+  "zulu": {
+   "dois": [
+    {
+     "doi": "10.5281/zenodo.24196985",
+     "downloads": 4,
+     "unique_downloads": 4,
+     "views": 0,
+     "unique_views": 0
+    }
+   ],
+   "zenodo_totals": {
+    "downloads": 4,
+    "unique_downloads": 4,
+    "views": 0,
+    "unique_views": 0
+   },
+   "zenodo_partial": false,
+   "hf_downloads_30d": 158,
+   "hf_likes": 0,
+   "kaggle_downloads": null,
+   "kaggle_downloads_reason": "not_publicly_available"
+  }
+ }
+}

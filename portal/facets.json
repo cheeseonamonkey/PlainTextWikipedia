@@ -1,0 +1,5197 @@
+{
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-08T18:40:04Z",
+  "generated_by": "facets inventory pass (see FACETS.md)",
+  "source_files": [
+   "per-dataset manifest.json (schema v8) on HF",
+   "corpus-profile.json (Amis, local)"
+  ]
+ },
+ "project": "Plain Text Wikipedia — compose facets (stats + models)",
+ "generated": "2026-12-08",
+ "note": "Only values recorded in a named source appear. A language absent from this file (or with an absent field) has no recorded value — the facet is unavailable for it, never estimated. See FACETS.md in the portal root.",
+ "coverage": {
+  "languages_total": 218,
+  "with_stats": 215,
+  "with_models": 215
+ },
+ "languages": {
+  "abkhaz": {
+   "stats": {
+    "articles": {
+     "value": 6791,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 989679,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 152539,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-abkhaz",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "acehnese": {
+   "stats": {
+    "articles": {
+     "value": 13186,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 599387,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 43904,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-acehnese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "adyghe": {
+   "stats": {
+    "articles": {
+     "value": 804,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 106023,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 38972,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-adyghe",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "afrikaans": {
+   "stats": {
+    "articles": {
+     "value": 131204,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 43517865,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1205223,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-afrikaans",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "albanian": {
+   "stats": {
+    "articles": {
+     "value": 116108,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 43305903,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1220115,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-albanian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "altai": {
+   "stats": {
+    "articles": {
+     "value": 1119,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 629025,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 73351,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-altai",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "amharic": {
+   "stats": {
+    "articles": {
+     "value": 14485,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2050601,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 273357,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-amharic",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "amis": {
+   "stats": {
+    "articles": {
+     "value": 1909,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1163616,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 111830,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    },
+    "characters": {
+     "value": 6338027,
+     "source": "derived: fields.char_count mean x documents, local corpus-profile.json (plaintext-wikipedia-fasttext-v2/data/amis/) — the only corpus-profile held locally"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-amis",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "arabic": {
+   "stats": {
+    "articles": {
+     "value": 1334051,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 404776250,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 5702145,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-arabic",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "aragonese": {
+   "stats": {
+    "articles": {
+     "value": 86975,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 14617016,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 596133,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-aragonese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "aramaic-syriac": {
+   "stats": {
+    "articles": {
+     "value": 1961,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 71543,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 19931,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-aramaic-syriac",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "armenian": {
+   "stats": {
+    "articles": {
+     "value": 332013,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 129210179,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 4163471,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-armenian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "arpitan": {
+   "stats": {
+    "articles": {
+     "value": 5873,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 647384,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 75904,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-arpitan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "assamese": {
+   "stats": {
+    "articles": {
+     "value": 25902,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 12765096,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 777759,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-assamese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "asturian": {
+   "stats": {
+    "articles": {
+     "value": 141333,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 80291814,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1706625,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-asturian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "atayal": {
+   "stats": {
+    "articles": {
+     "value": 2954,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 956146,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 91955,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-atayal",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "atikamekw": {
+   "stats": {
+    "articles": {
+     "value": 2096,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 128479,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 21300,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-atikamekw",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "aymara": {
+   "stats": {
+    "articles": {
+     "value": 5474,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 618937,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 66349,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-aymara",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "azerbaijani": {
+   "stats": {
+    "articles": {
+     "value": 217790,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 65045871,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2202429,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-azerbaijani",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "balinese": {
+   "stats": {
+    "articles": {
+     "value": 39277,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5020902,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 351253,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-balinese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bambara": {
+   "stats": {
+    "articles": {
+     "value": 1343,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 98415,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 17762,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bambara",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bashkir": {
+   "stats": {
+    "articles": {
+     "value": 64289,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 24102626,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1144346,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bashkir",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "basque": {
+   "stats": {
+    "articles": {
+     "value": 486647,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 92614917,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2787048,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-basque",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "belarusian": {
+   "stats": {
+    "articles": {
+     "value": 267075,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 65470072,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3007607,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-belarusian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bengali": {
+   "stats": {
+    "articles": {
+     "value": 192123,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 93889874,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2752331,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bengali",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bislama": {
+   "stats": {
+    "articles": {
+     "value": 1614,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 67595,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 10331,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-9256 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bislama",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bosnian": {
+   "stats": {
+    "articles": {
+     "value": 98781,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 41330235,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1350889,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bosnian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "breton": {
+   "stats": {
+    "articles": {
+     "value": 91840,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 18414698,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 727846,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-breton",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "bulgarian": {
+   "stats": {
+    "articles": {
+     "value": 312259,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 118148175,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2299984,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-bulgarian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "burmese": {
+   "stats": {
+    "articles": {
+     "value": 114756,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11232863,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2585984,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-burmese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "buryat": {
+   "stats": {
+    "articles": {
+     "value": 2944,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 599163,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 106559,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-buryat",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "catalan": {
+   "stats": {
+    "articles": {
+     "value": 804935,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 409834641,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 4675568,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-catalan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "cebuano": {
+   "stats": {
+    "articles": {
+     "value": 6116340,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 813686148,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2910025,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-cebuano",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "central-bikol": {
+   "stats": {
+    "articles": {
+     "value": 22899,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7187119,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 405810,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-central-bikol",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "central-dusun": {
+   "stats": {
+    "articles": {
+     "value": 2242,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1005698,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 91776,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-central-dusun",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "chamorro": {
+   "stats": {
+    "articles": {
+     "value": 639,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 32548,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 7105,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-6296 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-chamorro",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "chechen": {
+   "stats": {
+    "articles": {
+     "value": 868006,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 110668056,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 692500,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-chechen",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "cheyenne": {
+   "stats": {
+    "articles": {
+     "value": 1125,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 18104,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 5945,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-5344 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-cheyenne",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "chichewa": {
+   "stats": {
+    "articles": {
+     "value": 1289,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 282735,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 38134,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-chichewa",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "chinese": {
+   "stats": {
+    "articles": {
+     "value": 1558748,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1065480394,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 11272713,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-chinese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "classical-chinese": {
+   "stats": {
+    "articles": {
+     "value": 14552,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5033183,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 884828,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-classical-chinese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "cornish": {
+   "stats": {
+    "articles": {
+     "value": 7321,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 964025,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 89297,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-cornish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "corsican": {
+   "stats": {
+    "articles": {
+     "value": 9512,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2334564,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 141459,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-corsican",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "croatian": {
+   "stats": {
+    "articles": {
+     "value": 222271,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 78757481,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2057062,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-croatian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "czech": {
+   "stats": {
+    "articles": {
+     "value": 599162,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 283625872,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 4685711,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-czech",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "dagbani": {
+   "stats": {
+    "articles": {
+     "value": 16009,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7873353,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 343265,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-dagbani",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "danish": {
+   "stats": {
+    "articles": {
+     "value": 316155,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 100043176,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2596894,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-danish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "dinka": {
+   "stats": {
+    "articles": {
+     "value": 473,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 90859,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 16636,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-dinka",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "dutch": {
+   "stats": {
+    "articles": {
+     "value": 2228100,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 516342130,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 6737976,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-dutch",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "emilian-romagnol": {
+   "stats": {
+    "articles": {
+     "value": 14145,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 411294,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 57103,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-emilian-romagnol",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "english": {
+   "stats": {
+    "articles": {
+     "value": 7245301,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 4552106916,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 23031916,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-english",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    },
+    {
+     "kind": "fasttext-model",
+     "detail": "standalone Kaggle Models entry ffatty/plaintext-wikipedia-fasttext, instance \"en\", trained from the full-English Kaggle dataset (DOI 10.34740/kaggle/dsv/22202340)",
+     "url": "https://www.kaggle.com/models/ffatty/plaintext-wikipedia-fasttext",
+     "source": "seo-audit-2026-12-01/models-tidy.md (Kaggle models census, 2026-12-07)"
+    }
+   ]
+  },
+  "erzya": {
+   "stats": {
+    "articles": {
+     "value": 8559,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 868366,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 140172,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-erzya",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "esperanto": {
+   "stats": {
+    "articles": {
+     "value": 389454,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 95743959,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3087130,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-esperanto",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "estonian": {
+   "stats": {
+    "articles": {
+     "value": 262341,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 67937412,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3006033,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-estonian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ewe": {
+   "stats": {
+    "articles": {
+     "value": 1723,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 353475,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 34183,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ewe",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "extremaduran": {
+   "stats": {
+    "articles": {
+     "value": 4424,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1802912,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 181086,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-extremaduran",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "fijian": {
+   "stats": {
+    "articles": {
+     "value": 1731,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 180396,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 14750,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-fijian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "finnish": {
+   "stats": {
+    "articles": {
+     "value": 626113,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 173823629,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 7085323,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-finnish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "fon": {
+   "stats": {
+    "articles": {
+     "value": 6176,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 659576,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 36363,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-fon",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "french": {
+   "stats": {
+    "articles": {
+     "value": 2782390,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1549150186,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 11718372,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-french",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "friulian": {
+   "stats": {
+    "articles": {
+     "value": 6083,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1477405,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 112328,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-friulian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "fulah": {
+   "stats": {
+    "articles": {
+     "value": 34222,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 8475314,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 370504,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-fulah",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "gagauz": {
+   "stats": {
+    "articles": {
+     "value": 3143,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 365778,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 77373,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-gagauz",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "galician": {
+   "stats": {
+    "articles": {
+     "value": 235151,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 99427244,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1679391,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-galician",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "georgian": {
+   "stats": {
+    "articles": {
+     "value": 199656,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 46653069,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2076993,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-georgian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "german": {
+   "stats": {
+    "articles": {
+     "value": 3151370,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1713985377,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 20958195,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-german",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "gothic": {
+   "stats": {
+    "articles": {
+     "value": 1159,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 106754,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 29368,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-gothic",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "greek": {
+   "stats": {
+    "articles": {
+     "value": 273374,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 153671814,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2936118,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-greek",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "guarani": {
+   "stats": {
+    "articles": {
+     "value": 6061,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1065124,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 125251,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-guarani",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "gujarati": {
+   "stats": {
+    "articles": {
+     "value": 31012,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 8031860,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 516157,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-gujarati",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "haitian-creole": {
+   "stats": {
+    "articles": {
+     "value": 73609,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 9971850,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 302478,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-haitian-creole",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hausa": {
+   "stats": {
+    "articles": {
+     "value": 123808,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 68535742,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1109768,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hausa",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hawaiian": {
+   "stats": {
+    "articles": {
+     "value": 3013,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 480173,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 33467,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hawaiian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hebrew": {
+   "stats": {
+    "articles": {
+     "value": 395778,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 247235294,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3478608,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hebrew",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hill-mari": {
+   "stats": {
+    "articles": {
+     "value": 10545,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 716121,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 114702,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hill-mari",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hindi": {
+   "stats": {
+    "articles": {
+     "value": 175670,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 58121229,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1550073,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hindi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "hungarian": {
+   "stats": {
+    "articles": {
+     "value": 574744,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 255492275,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 6645982,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-hungarian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "icelandic": {
+   "stats": {
+    "articles": {
+     "value": 60593,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 16817849,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 725889,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-icelandic",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ido": {
+   "stats": {
+    "articles": {
+     "value": 65194,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 8035807,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 269505,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ido",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "igbo": {
+   "stats": {
+    "articles": {
+     "value": 56505,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 26831930,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 632463,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-igbo",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ilocano": {
+   "stats": {
+    "articles": {
+     "value": 15541,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2799774,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 181532,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ilocano",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "inari-sami": {
+   "stats": {
+    "articles": {
+     "value": 6746,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1348811,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 148074,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-inari-sami",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "indonesian": {
+   "stats": {
+    "articles": {
+     "value": 794532,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 239704409,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3767534,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-indonesian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "inuktitut": {
+   "stats": {
+    "articles": {
+     "value": 619,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 32412,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 16065,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-inuktitut",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "inupiaq": {
+   "stats": {
+    "articles": {
+     "value": 850,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 25398,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 10628,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-9893 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-inupiaq",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "irish": {
+   "stats": {
+    "articles": {
+     "value": 64462,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11872608,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 434181,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-irish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "italian": {
+   "stats": {
+    "articles": {
+     "value": 1988954,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 949979328,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 7992235,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-italian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "jamaican-patois": {
+   "stats": {
+    "articles": {
+     "value": 1786,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 187509,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 26346,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-jamaican-patois",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "japanese": {
+   "stats": {
+    "articles": {
+     "value": 1519327,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2573904921,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 7419527,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-japanese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "javanese": {
+   "stats": {
+    "articles": {
+     "value": 76148,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11003586,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 602372,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-javanese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kabardian": {
+   "stats": {
+    "articles": {
+     "value": 1717,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 250430,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 67535,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kabardian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kabyle": {
+   "stats": {
+    "articles": {
+     "value": 6373,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 976960,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 125527,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kabyle",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kalmyk": {
+   "stats": {
+    "articles": {
+     "value": 1756,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 78106,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 18981,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kalmyk",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kannada": {
+   "stats": {
+    "articles": {
+     "value": 36954,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 23513494,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1912935,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kannada",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kapampangan": {
+   "stats": {
+    "articles": {
+     "value": 10514,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1590475,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 222342,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kapampangan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "karachay-balkar": {
+   "stats": {
+    "articles": {
+     "value": 3019,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 592087,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 96630,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-karachay-balkar",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kazakh": {
+   "stats": {
+    "articles": {
+     "value": 248574,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 41899916,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1713669,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kazakh",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "khmer": {
+   "stats": {
+    "articles": {
+     "value": 14558,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 4515480,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1033580,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-khmer",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kinyarwanda": {
+   "stats": {
+    "articles": {
+     "value": 12370,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2838336,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 229649,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kinyarwanda",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kirundi": {
+   "stats": {
+    "articles": {
+     "value": 1170,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 169104,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 26842,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kirundi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "komi": {
+   "stats": {
+    "articles": {
+     "value": 6170,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 923848,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 135416,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-komi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "komi-permyak": {
+   "stats": {
+    "articles": {
+     "value": 3525,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 453181,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 76110,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-komi-permyak",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kongo": {
+   "stats": {
+    "articles": {
+     "value": 2245,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 242778,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 20497,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kongo",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "korean": {
+   "stats": {
+    "articles": {
+     "value": 765873,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 255883640,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 11622299,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-korean",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kurdish": {
+   "stats": {
+    "articles": {
+     "value": 92069,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 8988139,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 560396,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kurdish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "kyrgyz": {
+   "stats": {
+    "articles": {
+     "value": 77015,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11696886,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 649218,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kyrgyz",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ladino": {
+   "stats": {
+    "articles": {
+     "value": 4128,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 920799,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 93215,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ladino",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "lao": {
+   "stats": {
+    "articles": {
+     "value": 6143,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 980847,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 213023,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-lao",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "latin": {
+   "stats": {
+    "articles": {
+     "value": 142447,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 22684252,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1528502,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-latin",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "latvian": {
+   "stats": {
+    "articles": {
+     "value": 146200,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 38955569,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1262901,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-latvian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ligurian": {
+   "stats": {
+    "articles": {
+     "value": 11610,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2434331,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 214884,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ligurian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "lingala": {
+   "stats": {
+    "articles": {
+     "value": 5600,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 709274,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 58928,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-lingala",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "lithuanian": {
+   "stats": {
+    "articles": {
+     "value": 224286,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 50191350,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1836452,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-lithuanian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "livvi-karelian": {
+   "stats": {
+    "articles": {
+     "value": 5412,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 445588,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 84205,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-livvi-karelian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "lojban": {
+   "stats": {
+    "articles": {
+     "value": 1758,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 515670,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 29367,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-lojban",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "lombard": {
+   "stats": {
+    "articles": {
+     "value": 80294,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7243257,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 363631,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-lombard",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "luganda": {
+   "stats": {
+    "articles": {
+     "value": 7145,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2272372,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 192822,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-luganda",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "luxembourgish": {
+   "stats": {
+    "articles": {
+     "value": 67970,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 15169947,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 742011,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-luxembourgish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "macedonian": {
+   "stats": {
+    "articles": {
+     "value": 165064,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 77451879,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1832997,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-macedonian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "malagasy": {
+   "stats": {
+    "articles": {
+     "value": 104115,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 16030927,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1486140,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-malagasy",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "malay": {
+   "stats": {
+    "articles": {
+     "value": 444993,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 86301537,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1751425,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-malay",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "malayalam": {
+   "stats": {
+    "articles": {
+     "value": 89966,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 25574184,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2518309,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-malayalam",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "maltese": {
+   "stats": {
+    "articles": {
+     "value": 8039,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7435675,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 441293,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-maltese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "manx": {
+   "stats": {
+    "articles": {
+     "value": 7126,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1310715,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 94004,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-manx",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "maori": {
+   "stats": {
+    "articles": {
+     "value": 8117,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 725592,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 35919,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-maori",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "marathi": {
+   "stats": {
+    "articles": {
+     "value": 103461,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 20767376,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 949051,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-marathi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "meadow-mari": {
+   "stats": {
+    "articles": {
+     "value": 11437,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1537947,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 132222,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-meadow-mari",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "minangkabau": {
+   "stats": {
+    "articles": {
+     "value": 230269,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 14832716,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 358795,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-minangkabau",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "mirandese": {
+   "stats": {
+    "articles": {
+     "value": 4599,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 3201940,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 176356,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-mirandese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "moksha": {
+   "stats": {
+    "articles": {
+     "value": 7722,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1327475,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 135176,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-moksha",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "mongolian": {
+   "stats": {
+    "articles": {
+     "value": 31958,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11228222,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 536389,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-mongolian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "nahuatl": {
+   "stats": {
+    "articles": {
+     "value": 1492,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 115161,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 30442,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nahuatl",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "navajo": {
+   "stats": {
+    "articles": {
+     "value": 22621,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1345640,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 40413,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-navajo",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "neapolitan": {
+   "stats": {
+    "articles": {
+     "value": 15059,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1049222,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 108430,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-neapolitan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "nepali": {
+   "stats": {
+    "articles": {
+     "value": 30450,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 8068261,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 529228,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "nigerian-pidgin": {
+   "stats": {
+    "articles": {
+     "value": 1901,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 606050,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 44077,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nigerian-pidgin",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "norman": {
+   "stats": {
+    "articles": {
+     "value": 5107,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 497346,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 59236,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-norman",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "northern-sami": {
+   "stats": {
+    "articles": {
+     "value": 8096,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 429419,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 88605,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-northern-sami",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "northern-sotho": {
+   "stats": {
+    "articles": {
+     "value": 9543,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 689526,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 40931,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-northern-sotho",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "occitan": {
+   "stats": {
+    "articles": {
+     "value": 91101,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 20574245,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 819090,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-occitan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "odia": {
+   "stats": {
+    "articles": {
+     "value": 21137,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5532432,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 385421,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-odia",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "old-english": {
+   "stats": {
+    "articles": {
+     "value": 5399,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 524954,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 97594,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-old-english",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "oromo": {
+   "stats": {
+    "articles": {
+     "value": 2418,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 686214,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 94387,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-oromo",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "paiwan": {
+   "stats": {
+    "articles": {
+     "value": 442,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 182681,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 28887,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-paiwan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "pangasinan": {
+   "stats": {
+    "articles": {
+     "value": 2811,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 249017,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 26248,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pangasinan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "papiamento": {
+   "stats": {
+    "articles": {
+     "value": 5777,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1701305,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 86324,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-papiamento",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "pashto": {
+   "stats": {
+    "articles": {
+     "value": 23247,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 15473562,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 566319,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "persian": {
+   "stats": {
+    "articles": {
+     "value": 1093898,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 292363905,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3404726,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-persian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "picard": {
+   "stats": {
+    "articles": {
+     "value": 6280,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1027155,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 127213,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-picard",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "piedmontese": {
+   "stats": {
+    "articles": {
+     "value": 71562,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5785112,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 216573,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-piedmontese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "pipil-nawat": {
+   "stats": {
+    "articles": {
+     "value": 989,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 294166,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 35794,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pipil-nawat",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "polish": {
+   "stats": {
+    "articles": {
+     "value": 1709717,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 519731265,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 6674168,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-polish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "punjabi": {
+   "stats": {
+    "articles": {
+     "value": 60014,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 21041377,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 717266,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-punjabi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "quechua": {
+   "stats": {
+    "articles": {
+     "value": 24900,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2704914,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 231778,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-quechua",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "romani": {
+   "stats": {
+    "articles": {
+     "value": 840,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 103467,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 23974,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-romani",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "romanian": {
+   "stats": {
+    "articles": {
+     "value": 549266,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 179997740,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3075533,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-romanian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "russian": {
+   "stats": {
+    "articles": {
+     "value": 2119955,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 993667042,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 12992934,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-russian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sakha": {
+   "stats": {
+    "articles": {
+     "value": 18457,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 4370325,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 310933,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sakha",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sakizaya": {
+   "stats": {
+    "articles": {
+     "value": 5625,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 3595770,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 401357,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sakizaya",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "samoan": {
+   "stats": {
+    "articles": {
+     "value": 1274,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 233468,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 19174,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-samoan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sardinian": {
+   "stats": {
+    "articles": {
+     "value": 7981,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2176187,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 172294,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sardinian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "scots": {
+   "stats": {
+    "articles": {
+     "value": 34313,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7296936,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 334233,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-scots",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "scottish-gaelic": {
+   "stats": {
+    "articles": {
+     "value": 16153,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2345804,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 159507,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-scottish-gaelic",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "seediq": {
+   "stats": {
+    "articles": {
+     "value": 1973,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 898207,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 89074,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-seediq",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "serbian": {
+   "stats": {
+    "articles": {
+     "value": 709216,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 404139307,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3925087,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-serbian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "serbo-croatian": {
+   "stats": {
+    "articles": {
+     "value": 461894,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 81643101,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2049022,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-serbo-croatian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "shilha": {
+   "stats": {
+    "articles": {
+     "value": 10968,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 3580781,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 86368,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-shilha",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "shona": {
+   "stats": {
+    "articles": {
+     "value": 12226,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1373171,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 167420,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-shona",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "simpleenglish": {
+   "stats": {
+    "articles": {
+     "value": 286102,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 65936395,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1399681,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plain-text-wikipedia-simpleenglish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sindhi": {
+   "stats": {
+    "articles": {
+     "value": 23018,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 11683961,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 397710,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sindhi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sinhala": {
+   "stats": {
+    "articles": {
+     "value": 29036,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 13159775,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 671027,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sinhala",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "slovak": {
+   "stats": {
+    "articles": {
+     "value": 257300,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 74176106,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2223282,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-slovak",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "slovenian": {
+   "stats": {
+    "articles": {
+     "value": 199166,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 91797154,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2528685,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-slovenian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "somali": {
+   "stats": {
+    "articles": {
+     "value": 15560,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 4359731,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 285507,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-somali",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "southern-sotho": {
+   "stats": {
+    "articles": {
+     "value": 2713,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 784712,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 52572,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-southern-sotho",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "standard-moroccan-amazigh": {
+   "stats": {
+    "articles": {
+     "value": 12253,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 3739468,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 99251,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-standard-moroccan-amazigh",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "sundanese": {
+   "stats": {
+    "articles": {
+     "value": 62947,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 7164719,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 334089,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sundanese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "swahili": {
+   "stats": {
+    "articles": {
+     "value": 129188,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 18776026,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 610437,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-swahili",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "swati": {
+   "stats": {
+    "articles": {
+     "value": 1472,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 235442,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 63270,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-swati",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "swedish": {
+   "stats": {
+    "articles": {
+     "value": 2628260,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 355917360,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 5525420,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-swedish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tagalog": {
+   "stats": {
+    "articles": {
+     "value": 49706,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 20102489,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 772140,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tagalog",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tahitian": {
+   "stats": {
+    "articles": {
+     "value": 1392,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 72572,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 8242,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-7495 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tahitian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tajik": {
+   "stats": {
+    "articles": {
+     "value": 119134,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 13937263,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 617078,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tajik",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tamil": {
+   "stats": {
+    "articles": {
+     "value": 192428,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 46041348,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2629539,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tamil",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tatar": {
+   "stats": {
+    "articles": {
+     "value": 709451,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 116452868,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1360772,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tatar",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "telugu": {
+   "stats": {
+    "articles": {
+     "value": 129539,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 63264196,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2305159,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-telugu",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "thai": {
+   "stats": {
+    "articles": {
+     "value": 188425,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 457247385,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1134524,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-thai",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tigre": {
+   "stats": {
+    "articles": {
+     "value": 386,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 468655,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 77055,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tigre",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tigrinya": {
+   "stats": {
+    "articles": {
+     "value": 551,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 98363,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 25347,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tigrinya",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tok-pisin": {
+   "stats": {
+    "articles": {
+     "value": 1451,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 88833,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 12270,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-11072 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tok-pisin",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "toki-pona": {
+   "stats": {
+    "articles": {
+     "value": 4519,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 789945,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 84126,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-toki-pona",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tongan": {
+   "stats": {
+    "articles": {
+     "value": 1937,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 179270,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 19275,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tongan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tsonga": {
+   "stats": {
+    "articles": {
+     "value": 1578,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 398359,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 34916,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tsonga",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tswana": {
+   "stats": {
+    "articles": {
+     "value": 7323,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5391163,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 178373,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tswana",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "turkish": {
+   "stats": {
+    "articles": {
+     "value": 701576,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 178240899,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 4145565,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-turkish",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "tuvan": {
+   "stats": {
+    "articles": {
+     "value": 4221,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1317132,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 279037,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-tuvan",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "twi": {
+   "stats": {
+    "articles": {
+     "value": 5633,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2218770,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 98604,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-twi",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "udmurt": {
+   "stats": {
+    "articles": {
+     "value": 5923,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 594268,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 97325,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-udmurt",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "ukrainian": {
+   "stats": {
+    "articles": {
+     "value": 1436197,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 526802125,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 9501571,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-ukrainian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "urdu": {
+   "stats": {
+    "articles": {
+     "value": 704428,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 110782343,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 1435729,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-urdu",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "uyghur": {
+   "stats": {
+    "articles": {
+     "value": 10598,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 5628510,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 485388,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-uyghur",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "uzbek": {
+   "stats": {
+    "articles": {
+     "value": 366563,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 59494446,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 2194638,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-uzbek",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "venda": {
+   "stats": {
+    "articles": {
+     "value": 1298,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 193231,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 18045,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-venda",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "venetian": {
+   "stats": {
+    "articles": {
+     "value": 69653,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 6003980,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 332289,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-venetian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "veps": {
+   "stats": {
+    "articles": {
+     "value": 7113,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1907904,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 210254,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-veps",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "vietnamese": {
+   "stats": {
+    "articles": {
+     "value": 1304751,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 336275370,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 3262208,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-vietnamese",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "volapuk": {
+   "stats": {
+    "articles": {
+     "value": 56351,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 4031771,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 158405,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-volapuk",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "walloon": {
+   "stats": {
+    "articles": {
+     "value": 13064,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 2323552,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 141492,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-walloon",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "waray": {
+   "stats": {
+    "articles": {
+     "value": 1267077,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 84851967,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 865672,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-waray",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "welsh": {
+   "stats": {
+    "articles": {
+     "value": 284725,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 60532781,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 914865,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-welsh",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "west-frisian": {
+   "stats": {
+    "articles": {
+     "value": 60885,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 27346065,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 923736,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-west-frisian",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "wolof": {
+   "stats": {
+    "articles": {
+     "value": 1811,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 646834,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 46463,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-wolof",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "xhosa": {
+   "stats": {
+    "articles": {
+     "value": 3097,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 574688,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 137132,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-xhosa",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "yoruba": {
+   "stats": {
+    "articles": {
+     "value": 42333,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 6075962,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 255118,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-yoruba",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  },
+  "zulu": {
+   "stats": {
+    "articles": {
+     "value": 13617,
+     "source": "dataset manifest.json (schema v8), HF dataset file — documents"
+    },
+    "words": {
+     "value": 1308923,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_tokens"
+    },
+    "vocab": {
+     "value": 240482,
+     "source": "dataset manifest.json (schema v8), HF dataset file — raw_vocabulary"
+    }
+   },
+   "models": [
+    {
+     "kind": "fasttext-article-embeddings",
+     "detail": "per-article fastText vectors in articles.parquet (fasttext column); CBOW, dim 180, trained on shared top-12000 stemmed vocabulary",
+     "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-zulu",
+     "source": "dataset manifest.json (schema v8) fasttext section, HF dataset file"
+    }
+   ]
+  }
+ }
+}

@@ -580,3 +580,276 @@ of keeping the layers separate, and it cuts both ways: delivery
 arguments will no longer be used to kill backend candidates, and
 backend size wins will no longer be used to justify bad delivery
 formats.
+
+## Round 3 — merging re-tested at fleet scale: script buckets, families, and the knobs table (2026-12-09)
+
+Rounds 1–2 tested cross-language merging on exactly two languages —
+Amis + a Portuguese sample, both small, both Latin-script, Amis
+genuinely unusual. That verdict ("merging buys ~0%") was challenged,
+fairly. Round 3 re-tests merging against the dev fleet: **192
+languages of canonical text** in `dev-data/`, grouped every way that
+was proposed — by coarse character-set bucket (the user's original
+steer: "categorize and group by character set more than anything"),
+by language family, and not at all — with an unrelated control and
+the original Amis+Portuguese pair re-run as a sanity anchor.
+
+**Method.** Python `zstandard` 0.26.0 / libzstd 1.6.0 (rounds 1–2
+used libzstd 1.5.5, so absolute sizes are not byte-comparable across
+rounds; every delta *within* this round is internally consistent —
+and the pipeline proved deterministic: the Slavic family merged size
+and the window-test default arm each reproduced byte-exactly across
+separate processes). zstd level 19, default window (log 23) unless
+stated. Each group ran two arms over **identical bytes**: (a) the sum
+of per-language solid streams, (b) one merged solid stream over the
+concatenation. Groups larger than the cap were cut to a
+**proportional prefix of every member language** (buckets 300 MB,
+families/control/Devanagari 200 MB — caps lowered from 1 GB after
+measuring level-19 encode at ~1.3 MB/s on this shared VM); both arms
+always saw the same bytes, so deltas are not sampling noise. Bucket
+membership was **measured, not assumed**: each language's dominant
+script was computed from a 200k-character sample of its own text —
+which is why Tatar, Uzbek and Azerbaijani sit in the Latin bucket
+and Mongolian in Cyrillic: the buckets follow the text, not the
+language name. Portuguese is present only as a 559-article sample
+and is excluded from the buckets (used in the anchor and one Romance
+variant). Romanian is not in the dev fleet (its fetch was stopped),
+so the Romance cluster runs without it, flagged.
+
+**The ≤10 script buckets** (191 fleet languages; the Portuguese
+sample makes 192 catalog entries):
+
+| Bucket | Languages | Fleet raw |
+|---|---|---|
+| Latin | 134 | 17.07 GB |
+| Cyrillic | 25 | 6.06 GB |
+| Indic (all Brahmi-derived) | 13 | 7.19 GB |
+| Arabic-script (Pashto, Sindhi, Urdu, Uyghur) | 4 | 1.30 GB |
+| SE-Asian (Thai, Lao, Khmer, Myanmar) | 4 | 2.02 GB |
+| Other (Syriac, Gothic, Inuktitut syllabics, Tifinagh) | 4 | 41 MB |
+| Ethiopic (Amharic, Tigre, Tigrinya) | 3 | 32 MB |
+| Armenian+Georgian | 2 | 2.70 GB |
+| Greek | 1 (Greek) | 1.78 GB |
+| CJK/Han | 1 (Classical Chinese) | 23 MB |
+
+Arabic proper, Hebrew, Korean and Japanese are not in the dev
+fleet, so those buckets are partial or absent by construction.
+
+### Whole-bucket results (merged vs sum of per-language, identical bytes)
+
+| Bucket | Raw used | Separate (B) | Merged (B) | Δ |
+|---|---|---|---|---|
+| Latin (134) | 300 MB | 79,584,910 | 78,773,103 | **−1.020%** |
+| Cyrillic (25) | 300 MB | 41,154,189 | 40,987,111 | −0.406% |
+| Indic (13) | 300 MB | 37,782,934 | 37,705,733 | −0.204% |
+| SE-Asian (4) | 300 MB | 37,083,128 | 37,040,685 | −0.114% |
+| Arabic-script (4) | 300 MB | 49,216,881 | 49,199,132 | −0.036% |
+| Ethiopic (3) | 32 MB (full) | 6,089,264 | 6,065,795 | −0.385% |
+| Other (4) | 41 MB (full) | 2,987,806 | 2,975,764 | −0.403% |
+| Armenian+Georgian (2) | 300 MB | 40,734,937 | 40,742,435 | **+0.018%** |
+| Greek (1) | 300 MB | 52,030,862 | 52,030,862 | 0.000% (degenerate) |
+| CJK/Han (1) | 23 MB (full) | 8,025,810 | 8,025,810 | 0.000% (degenerate) |
+
+The two single-language buckets are pipeline sanity checks: same
+bytes in one stream must give the same bytes out, and they do,
+exactly. Armenian+Georgian — a bucket of two *unrelated* scripts —
+is the one grouping that got (negligibly) worse merged.
+
+### Small-language sub-test (the user's intuition, tested directly)
+
+Pooling should matter most where a lone language gives zstd almost
+no context. Per bucket, only the members with **<20 MB of text**,
+full files, pooled vs separate:
+
+| Small pool | Languages | Raw | Separate (B) | Merged (B) | Δ |
+|---|---|---|---|---|---|
+| Cyrillic smalls | 14 | 118.4 MB | 20,300,449 | 19,890,915 | **−2.017%** |
+| Latin smalls | 75 | 432.8 MB | 105,785,105 | 104,891,934 | −0.844% |
+| Other smalls | 3 | 2.8 MB | 567,952 | 563,049 | −0.863% |
+| Ethiopic smalls | 2 | 6.4 MB | 1,327,693 | 1,323,653 | −0.304% |
+
+The intuition is **confirmed for Cyrillic** (−2.02% pooled, 5× its
+whole-bucket gain) and directionally present elsewhere, but it is
+not a Latin effect: Latin smalls gain *less* (−0.84%) than the whole
+Latin bucket did (−1.02%). What pooling a small language buys is
+mostly shared boilerplate/markup residue and stream warm-up — real,
+and largest exactly where the user predicted (small languages,
+non-Latin scripts), but the absolute bytes are small because the
+smalls' total compressed size is small.
+
+### Family clusters (secondary) and controls
+
+| Group | Raw used | Separate (B) | Merged (B) | Δ |
+|---|---|---|---|---|
+| Slavic (8) | 200 MB | 45,561,419 | 45,264,252 | −0.652% |
+| Romance (13, no Romanian) | 200 MB | 52,069,174 | 51,833,316 | −0.453% |
+| Romance + PT sample (14) | 200 MB | 52,148,141 | 51,892,875 | −0.490% |
+| Germanic (6) | 200 MB | 54,686,099 | 54,562,258 | −0.226% |
+| Turkic (7) | 200 MB | 28,846,215 | 28,807,229 | −0.135% |
+| Devanagari-only subset (3) | 200 MB | 26,408,953 | 26,379,982 | −0.110% |
+| **Control: unrelated mix (6)** | 200 MB | 30,721,659 | 30,698,884 | **−0.074%** |
+| Anchor: Amis + PT sample | 21.8 MB (full) | 5,709,347 | 5,702,467 | −0.121% |
+
+The control is the tell: six unrelated languages from six families
+and five scripts (Georgian, Burmese, Khmer, Sinhala, Hausa, Amharic)
+gain −0.074% merged — the same order as the Arabic-script bucket
+(−0.036%) and the Turkic family (−0.135%). Genuine kinship adds a
+little on top (Slavic −0.65% is the best family result, Romance
+−0.45%), but most of every gain is stream-count/warm-up, not shared
+vocabulary. The anchor pair lands at −0.121% at this scale and byte
+mix (round 1's pairing measured +204 B on different bytes; both are
+"~0" wearing different clothes). Script purity doesn't rescue it
+either: Devanagari-only (−0.110%) is *worse* than the whole Indic
+bucket (−0.204%).
+
+### The knobs table
+
+Settled constant, **not a knob**: block cap **95 MB** (user decision,
+2026-12-08). Everything below was measured at level 19 unless the
+knob itself is level.
+
+**PRIMARY KNOB — pool count / granularity.** All three settings over
+the *identical* 2,195,519,141 raw bytes (the union of the bucket
+samples above):
+
+| Pools | Compressed total (B) | Δ vs per-language | Extraction: one mid-pool article | Extraction: one whole small language |
+|---|---|---|---|---|
+| Per-language (191 pools) | 354,690,721 | — | Danish mid article from its own block: 62.4 MB decompressed, **0.12 s** | Chamorro (215 KB raw) from its own stream: **0.001 s** |
+| Script buckets (10 pools) | 353,546,430 | −0.323% | Same Danish article from the Latin bucket's single 78.8 MB block: 76.8 MB decompressed, **0.139 s** | Chamorro from the Latin pool: 53.9 MB decompressed, **0.096 s** |
+| All-together (1 pool) | 353,606,888 | −0.306% | (bounded by the same 95 MB block cap; not separately timed) | (same block bound) |
+
+Read it carefully: **going from 191 pools to 10 buys −0.32%; going
+from 10 to 1 buys nothing at all (+0.017%, i.e. slightly worse).**
+And extraction *time* is a non-issue at every granularity — zstd
+decodes at ~550 MB/s on this VM, so even the worst case above is
+0.14 s. What pool count actually trades is **fetch granularity**:
+a pooled small language rides inside a block it shares with its
+neighbours, so a client fetching just that language pulls up to a
+full block (~95 MB cap) of other languages' text, versus a
+kilobyte-scale block of its own. The cost of pooling is download
+overshoot, not seconds; the benefit is ~0.3% of size. (Popular
+languages keep independent pools under the user's standing decision
+regardless of this table.)
+
+**SECONDARY KNOB — zstd level** (Slavic merged stream, 200 MB raw;
+decode = full-stream decompress, median of 3):
+
+| Level | Compressed (B) | Δ size vs 19 | Encode | Decode |
+|---|---|---|---|---|
+| 19 | 45,264,252 | — | 195.9 s | 0.34 s |
+| 13 | 51,665,849 | **+14.1%** | 52.9 s | 0.30 s |
+| 9 | 54,588,547 | **+20.6%** | 8.8 s | 0.31 s |
+
+Level is **not** second-order for size: 19→13 costs +14% — forty
+times the entire pooling gain. Its price is encode time, paid once,
+by us, in CI; decode speed is level-independent. Level 19 stands.
+
+**SECONDARY KNOB — long window** (Slavic merged stream, 300 MB raw,
+level 19; window log 23 default vs 27):
+
+| Window | Compressed (B) | Δ |
+|---|---|---|
+| Default (log 23, 8 MB) | 66,781,374 | — |
+| `--long` (log 27, 128 MB) | 64,672,411 | **−3.158%** |
+
+This is the largest single size lever measured in round 3 — ten
+times the pooling gain — and it has nothing to do with merging: a
+128 MB window finds matches across any long stream, pooled or not.
+Its costs: encode ran ~3× slower than the same bytes at default
+window, and decoding a log-27 frame requires a 128 MB window
+buffer. *Measurement note:* the first attempt at this test reported
++40.4% (93,778,443 B) and was **wrong** — a bare
+`ZstdCompressionParameters(window_log=27)` in python-zstandard
+zeroes every other match parameter (chain/hash/search/strategy all
+0), so it measured a crippled parameter set, not a long window. The
+corrected run holds all level-19 parameters and raises only
+`window_log`; its default arm reproduced the earlier 66,781,374 B
+exactly. The +40.4% figure is retracted and should not be quoted.
+
+### Round-3 verdict
+
+The hypothesis "pool count is the only knob that matters" is
+**refuted in both directions**:
+
+1. **Pool count matters less than hypothesized — for size.** Across
+   every grouping principle tried (script bucket, language family,
+   unrelated control), merging whole languages into shared streams
+   gains between +0.02% and −1.02%, with the fleet-level aggregate
+   at **−0.32%** for 10 script pools and **nothing further** for 1
+   pool. Extrapolated to the ~44 GB canonical fleet estimate, script
+   pooling would save on the order of **140 MB** — real, and not
+   worth much. The one place pooling earns its keep is small
+   non-Latin languages (Cyrillic smalls −2.02%), where the absolute
+   bytes are minor. Kinship is worth a little (Slavic −0.65%,
+   Romance −0.45%); script sameness alone is worth almost nothing
+   beyond stream-count effects (Arabic bucket −0.04% vs unrelated
+   control −0.07%).
+2. **The "secondary" knobs are the first-order ones.** Level moves
+   size by +14–21% (down) and long window by −3.16% (up) — an order
+   of magnitude more than any pooling decision. If size is ever
+   worth real money, it is in `--long`, not in merging.
+
+What pool count genuinely controls is **extraction granularity and
+fetch overshoot**, and there the user's standing criteria already
+answer it: efficiency/speed get deference, popular languages keep
+independent fast access. Per-language pools with 95 MB blocks keep
+every extraction a sub-second, single-block affair and cost ~0.3%
+against the best pooled alternative. **The per-language design
+stands — now against family clusters, script buckets, small-language
+pools, a control, and a 2.2 GB three-way pool-count comparison, not
+against two weird languages.**
+
+---
+
+## DECISION — chosen pack configuration (2026-12-08, overnight watch, from the Round-3 knobs table)
+
+Chosen under the user's standing criteria: efficiency and speed get
+deference over raw compression; the most popular languages keep fast,
+independent access whatever the pool verdict; block cap 95 MB is a
+settled constant, not a knob.
+
+- **Pools: per-language.** Each language packs as its own independent
+  pool of solid blocks (`pack_store.py`, `store/<lang>/`). The script
+  buckets were measured in full (10 buckets, fleet aggregate −0.32%
+  vs per-language; 10 → 1 pool gains nothing further, +0.017%) and
+  are **not** adopted: ~0.3% (≈140 MB on the fleet estimate) does not
+  pay for fetch overshoot — a pooled small language forces a client
+  to pull up to a full shared block to get kilobytes of its own text.
+  Extraction time is a non-issue at every granularity (≤0.14 s
+  measured); granularity, not seconds, is what pooling costs. The
+  bucket membership table above is retained as the measured record.
+  Popular languages are therefore independent by construction, not
+  by exception.
+- **Codec: zstd, level 19, default window (log 23).** Level is
+  first-order (19→13 costs +14.1% size); its price is encode time,
+  paid once by us. Decode speed is level-independent.
+- **Long window (log 27): NOT adopted.** It is the largest single
+  size lever measured (−3.158% on the Slavic stream), but it costs
+  ~3× encode time and a 128 MB decode window buffer on every client
+  — the wrong trade under speed/efficiency deference for dumb blocks
+  decoded on arbitrary client hardware. Revisit only if stored size
+  ever becomes worth real money; the layered design makes that a
+  backend-only change.
+- **Block cap: 95 MB settled.** The packer enforces a 90 MiB
+  (94,371,840 B) hard cap per block file, under the cap with margin
+  for the host's 100 MiB per-file limit. Blocks never mix languages
+  and never split an article.
+- **Not adopted (unchanged, measured):** trained dictionaries (hurt),
+  transformer codec (loses to solid zstd), any lossy transform in
+  stored data (delivery-time choice only).
+
+This is the configuration the smoke pack and full pack run under.
+
+## Addendum — block cap tiers (user decision, 2026-12-09 18:51)
+
+- Fleet rule for everything packed from now on: **70 MB** block cap (the 13 remaining mid languages pack at 70; the 179 already packed stay at 90 MiB — repacking for a measured-noise difference is not worth it, and manifests self-describe their blocks).
+- Exception: **top 3 languages by downloads pack at 50 MB** (Chinese and English lead the fleet download stats today; third to be named from stats.json when the giants are packed in CI/VPS). Rationale: block size = minimum fetch unit; the benefit of a smaller unit pays out per fetch, and the top 3 carry the majority of all fetches. Cost at 50 MB is ~+0.5% packed size, one-time.
+- Block size was measured to be a noise knob for ratio (64 MiB +0.29%, 90 MiB +0.36%, 32 MiB +0.98% vs full-solid); its real effect is fetch granularity and file count only.
+- Correction (same evening, 21:51): the last four languages (tatar, telugu, thai, urdu) pack at the ORIGINAL cap (pack_store default 94,371,840 B = 90 MiB, the user's "95") like the original fleet. The nine of the 13 finished earlier that evening (armenian, bengali, bulgarian, chechen, georgian, greek, macedonian, norwegian, tamil) stay at 70 MB.
+
+## Addendum — index layout v2: per-block shards (2026-12-10)
+
+- The per-language article index moved from one monolithic `index.json` (layout v1) to **per-block shards** (layout v2): `store/<lang>/index/block-NNNN.json`, one shard per block file, holding exactly that block's records `{ordinal,title,url,block,offset,length,sha256}` in stream (ordinal) order, plain JSON, same record format as v1. Concatenating a language's shards in block order reproduces the v1 record sequence record-for-record.
+- Rationale: 22 v1 indexes exceed GitHub's 100 MB per-file push limit (spanish 382 MB the worst; the fleet's indexes total ~7 GB). Sharding by block plus a per-part size cap keeps every file far under the limit for any language, English included. The same granularity also serves clients: fetching one article needs only that block's index shard plus the block, not a several-hundred-MB index.
+- Parts: a block's shard is split into parts of at most 48 MiB (`pack_store.SHARD_PART_CAP`), split between records in ordinal order, strictly within the block: part 0 is `block-NNNN.json`, later parts `block-NNNN.part-PPPP.json` (filename sort preserves stream order). This cap is load-bearing, not decorative: articles-per-block is unbounded — a 90 MiB block of tiny stub articles (waray, chechen) holds ~1.6M records ≈ 300 MB of index — so the block byte cap alone does NOT bound shard size. First migration pass wrote one file per block and left 7 shards over 100 MB (waray block-0000: 301 MB); the reshard pass split those into parts and verified each one the same way.
+- Organization is by block + stream ordinal — the only ordering identical in all languages. Alphabetical order does not cross languages (per-script collation), and Wikidata QIDs do not exist for most articles; cross-language sameness belongs to the article map (dimensional compose), not the storage index.
+- Mechanics: `pack-manifest.json` gained an additive `index` field (`layout: "shards-v2"`, per-shard name/block/article-count/ordinal-range/size/sha256); all pre-existing fields are unchanged. Producers (`pack_store.py`, `pack_parallel.py`) write shards directly via the shared `pack_store.write_index_shard`; `split_index.py` migrated the existing packs, verifying each language by reassembling its shards and comparing against the original index record-for-record plus a sha256 over a canonical re-serialization, before deleting the monolith. Readers (`store_reader.py`, `pack_store.iter_store_index`) switch on the manifest's declared layout and fall back to a monolithic `index.json` when v2 is not declared, so mid-migration packs stay readable. Blocks and all other files are untouched in content.

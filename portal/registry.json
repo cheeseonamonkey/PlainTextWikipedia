@@ -1,5 +1,13 @@
 {
  "project": "Plain Text Wikipedia — dataset portal",
+ "author": {
+  "name": "Alexander Huso",
+  "orcid": "0009-0005-9369-1297",
+  "aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ]
+ },
  "sources": [
   "datasets_enriched.csv (HF + Kaggle)",
   "zenodo_records.csv"
@@ -1903,7 +1911,7 @@
   {
    "key": "french",
    "language": "French",
-   "wiki_code": null,
+   "wiki_code": "fr",
    "hf_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-french",
    "kaggle_url": "https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-french",
    "zenodo_doi": null,
@@ -2093,7 +2101,7 @@
   {
    "key": "german",
    "language": "German",
-   "wiki_code": null,
+   "wiki_code": "de",
    "hf_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-german",
    "kaggle_url": null,
    "zenodo_doi": null,
@@ -4906,7 +4914,7 @@
   {
    "key": "portuguese",
    "language": "Portuguese",
-   "wiki_code": null,
+   "wiki_code": "pt",
    "hf_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-portuguese",
    "kaggle_url": "https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-portuguese",
    "zenodo_doi": null,
@@ -5671,7 +5679,7 @@
   {
    "key": "spanish",
    "language": "Spanish",
-   "wiki_code": null,
+   "wiki_code": "es",
    "hf_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-spanish",
    "kaggle_url": "https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-spanish",
    "zenodo_doi": null,
