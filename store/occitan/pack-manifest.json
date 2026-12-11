@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "occitan",
+ "catalog_key": "occitan",
+ "sample": false,
+ "articles": 91101,
+ "canonical_bytes": 138845669,
+ "canonical_sha256": "2f16e7afd99fdafb2ea6a1934699d6b67b31dcece4cf839f9849f4adbfe019df",
+ "packed_bytes": 34932927,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.974635993141943
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 34932927,
+   "sha256": "277b5e5a3a1f1fd7049263ca856cf10e27a68065930d0c5a4105b527fb2ee746",
+   "articles": 91101,
+   "raw_bytes": 138845669
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 91101,
+    "first_ordinal": 0,
+    "last_ordinal": 91100,
+    "size": 20810057,
+    "sha256": "f0c27c5b8265a3c4091a37a2b28330268cc788017a109f5c4f05724b56f546bf"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 45550,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 91100,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 138845669,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:47:20Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/occitan/canonical.txt",
+   "dev-data/occitan/index.json"
+  ],
+  "language": "occitan"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "icelandic",
+ "catalog_key": "icelandic",
+ "sample": false,
+ "articles": 60593,
+ "canonical_bytes": 118769241,
+ "canonical_sha256": "c1e68f06cb56fba8dd0f1223d2a60eb78ba0ac63e098b4d05e6d68198e3506c3",
+ "packed_bytes": 28202913,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.21124020061332
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 28202913,
+   "sha256": "7713a0a76a2959259c3503962c2c392f5ff79395c678d9fa22cf5e0fa3567ca9",
+   "articles": 60593,
+   "raw_bytes": 118769241
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 60593,
+    "first_ordinal": 0,
+    "last_ordinal": 60592,
+    "size": 14194477,
+    "sha256": "bc185c118ce0c67c95bf42e3539eb454e00d33d745f4a5e25e15124226cc9669"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 30296,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 60592,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 118769241,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:30:34Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/icelandic/canonical.txt",
+   "dev-data/icelandic/index.json"
+  ],
+  "language": "icelandic"
+ }
+}

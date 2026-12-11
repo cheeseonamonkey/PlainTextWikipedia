@@ -1,0 +1,90 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "minangkabau",
+ "catalog_key": "minangkabau",
+ "sample": false,
+ "articles": 230269,
+ "canonical_bytes": 110682519,
+ "canonical_sha256": "c181cf73593278824065b6a23eda068e17229b9301ae56d8bdc209a754fc7259",
+ "packed_bytes": 9379272,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 11.800757990598845
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 9379272,
+   "sha256": "efc350af5af7d646e001df7e2723ab4a569fd39ece68095188128a8ddff2aeae",
+   "articles": 230269,
+   "raw_bytes": 110682519
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 210464,
+    "first_ordinal": 0,
+    "last_ordinal": 210463,
+    "size": 50331470,
+    "sha256": "030b3c92c148e28a3aca1fafe8616fa6885f772c91780aea2c41453ae58d194b"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 19805,
+    "first_ordinal": 210464,
+    "last_ordinal": 230268,
+    "size": 4685404,
+    "sha256": "19ce17e9e7789851fb63265987420a065122cfafa42209a9cc5ba1e6749faeb4"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 115134,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 230268,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 110682519,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:25:00Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/minangkabau/canonical.txt",
+   "dev-data/minangkabau/index.json"
+  ],
+  "language": "minangkabau"
+ }
+}
