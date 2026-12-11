@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "serbo-croatian",
+ "catalog_key": "serbo-croatian",
+ "sample": false,
+ "articles": 461894,
+ "canonical_bytes": 572627794,
+ "canonical_sha256": "f49ca7c66262381eaa7b3b703412267da2fa9bff718307279a29c0ce0b9d9a3c",
+ "packed_bytes": 126155819,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.539051773743389
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92291569,
+   "sha256": "12d2e429fd399f50133daf4973f9b89daf323011a307d5017c12ba5f1cd931f2",
+   "articles": 272988,
+   "raw_bytes": 404100815
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 33864250,
+   "sha256": "c3529dba590ffe655f163a8930d6275d2a8c90c0a2e23c659767d31442136dfa",
+   "articles": 188906,
+   "raw_bytes": 168526979
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 217395,
+    "first_ordinal": 0,
+    "last_ordinal": 217394,
+    "size": 50331443,
+    "sha256": "3c42c185cbc18c9af52c0a6a64635cae0a76be54cd8019f699bebf4048fe7078"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 55593,
+    "first_ordinal": 217395,
+    "last_ordinal": 272987,
+    "size": 13344170,
+    "sha256": "d47d7a0b82b6e2b17c16e4f47aa343e028d368d949fea7e8dc8dde44b89e3355"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 188906,
+    "first_ordinal": 272988,
+    "last_ordinal": 461893,
+    "size": 47739971,
+    "sha256": "564d3037e5b1875a37cfcd3e63267984bab8ac58afa9f38900d4ab1b70f84281"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 230947,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 461893,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 572627794,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T15:51:58Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/serbo-croatian/canonical.txt",
+   "dev-data/serbo-croatian/index.json"
+  ],
+  "language": "serbo-croatian"
+ }
+}

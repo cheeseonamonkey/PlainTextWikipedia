@@ -1,0 +1,107 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "belarusian",
+ "catalog_key": "belarusian",
+ "sample": false,
+ "articles": 267075,
+ "canonical_bytes": 797645670,
+ "canonical_sha256": "915e6d5b0f693787c667d5fabf213c5f712a6006835541881c353b6534491d9e",
+ "packed_bytes": 134706929,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 5.921341061824667
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92291621,
+   "sha256": "98cacc4a1479edb112122c7b9e5b63ac3222c94d9e424a6d94a1e068049f6873",
+   "articles": 178672,
+   "raw_bytes": 548674000
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 42415308,
+   "sha256": "fce859aabcfc234043f5bff17e70f297e1324f719dbac1ffd62db181621c951d",
+   "articles": 88403,
+   "raw_bytes": 248971670
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 159866,
+    "first_ordinal": 0,
+    "last_ordinal": 159865,
+    "size": 50331476,
+    "sha256": "e1165b97459cf80b7e212bf566da7200706f3a230523e91fbed5c59821e4f2f6"
+   },
+   {
+    "name": "block-0000.part-0001.json",
+    "block": 0,
+    "part": 1,
+    "articles": 18806,
+    "first_ordinal": 159866,
+    "last_ordinal": 178671,
+    "size": 6502229,
+    "sha256": "6652eb0581170d57a60db7b9c66c190a0ad33902630abf13740a40009d5e0046"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 88403,
+    "first_ordinal": 178672,
+    "last_ordinal": 267074,
+    "size": 30215580,
+    "sha256": "7b30dbcb94dbb37516675f35921800aee4e80ee7bfb805b080104ae8521d08e4"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 133537,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 267074,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 797645670,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T19:49:38Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/belarusian/canonical.txt",
+   "dev-data/belarusian/index.json"
+  ],
+  "language": "belarusian"
+ }
+}

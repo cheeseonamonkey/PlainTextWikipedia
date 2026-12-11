@@ -1,0 +1,97 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "galician",
+ "catalog_key": "galician",
+ "sample": false,
+ "articles": 235151,
+ "canonical_bytes": 646553870,
+ "canonical_sha256": "86b01aa978f75f44ac0751056e38dae4e3c4d711b4009063a773140d1b084997",
+ "packed_bytes": 167973613,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.8491395074058445
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 92282244,
+   "sha256": "2786c70b0b07fdd2579af4d00f6d9e9d767b46bfd1245593434f7e43b08b98ee",
+   "articles": 117748,
+   "raw_bytes": 352322056
+  },
+  {
+   "name": "block-0001.zst",
+   "size": 75691369,
+   "sha256": "c97e278d3d08e45aba1a7bd134c5bb724f1e25f852729242e06e69d25b1cbb38",
+   "articles": 117403,
+   "raw_bytes": 294231814
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 117748,
+    "first_ordinal": 0,
+    "last_ordinal": 117747,
+    "size": 28070369,
+    "sha256": "4e67c2838f8afa725d57d4b779ed607618c07a7dc67d562bfc57524019d7e525"
+   },
+   {
+    "name": "block-0001.json",
+    "block": 1,
+    "part": 0,
+    "articles": 117403,
+    "first_ordinal": 117748,
+    "last_ordinal": 235150,
+    "size": 28627408,
+    "sha256": "d1edd575f5951f86fcf69ac027f2a8a5b60a40846f4d2e288c344a25e86bee92"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 117575,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 235150,
+    "block": 1,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 646553870,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T17:59:35Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/galician/canonical.txt",
+   "dev-data/galician/index.json"
+  ],
+  "language": "galician"
+ }
+}
