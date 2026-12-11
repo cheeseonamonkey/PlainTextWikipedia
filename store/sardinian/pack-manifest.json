@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "sardinian",
+ "catalog_key": "sardinian",
+ "sample": false,
+ "articles": 7981,
+ "canonical_bytes": 13828300,
+ "canonical_sha256": "e3a20b79d8d071cd5dd3d67bcf76109f800a8c17a1a84b214fafbc5d254b9922",
+ "packed_bytes": 3894770,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.550479232406535
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 3894770,
+   "sha256": "99a8ed739cf570799baa3db3626c4cf7c290e66a408b809e6fd735a1b32f0b02",
+   "articles": 7981,
+   "raw_bytes": 13828300
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 7981,
+    "first_ordinal": 0,
+    "last_ordinal": 7980,
+    "size": 1800486,
+    "sha256": "3bb1fb03d0778808c6dcda9b278edfd5ded2ed91bfd51b721ff0804e9a3987d5"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 3990,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 7980,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 13828300,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T10:55:34Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/sardinian/canonical.txt",
+   "dev-data/sardinian/index.json"
+  ],
+  "language": "sardinian"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "haitian-creole",
+ "catalog_key": "haitian-creole",
+ "sample": false,
+ "articles": 73609,
+ "canonical_bytes": 66130687,
+ "canonical_sha256": "c5d0a8d7447b1110e5d4e71dbdf1d6fadb61af32772305c4582b20468a7289c8",
+ "packed_bytes": 11329566,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 5.837000905418619
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 11329566,
+   "sha256": "9c9468400ef7418f6cc794b892a586a4932cfcc2ddc801c3b36848e28c3be7f2",
+   "articles": 73609,
+   "raw_bytes": 66130687
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 73609,
+    "first_ordinal": 0,
+    "last_ordinal": 73608,
+    "size": 17251707,
+    "sha256": "e7d53f6377ee59e69eb70b60649ff5079cbdc1db0da159c7ea3ff695299c32b7"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 36804,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 73608,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 66130687,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:13:04Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/haitian-creole/canonical.txt",
+   "dev-data/haitian-creole/index.json"
+  ],
+  "language": "haitian-creole"
+ }
+}

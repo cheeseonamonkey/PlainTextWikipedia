@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "somali",
+ "catalog_key": "somali",
+ "sample": false,
+ "articles": 15560,
+ "canonical_bytes": 29608293,
+ "canonical_sha256": "3db1ef0750f2ba560214dd5f9041e8d3196576e8f980144e1351c22e20051e6c",
+ "packed_bytes": 7647183,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.8717908280735536
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 7647183,
+   "sha256": "6fc5cb4df0608bd41722d6ba19b555dae0760ddaf226cd105ae408e349292b99",
+   "articles": 15560,
+   "raw_bytes": 29608293
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 15560,
+    "first_ordinal": 0,
+    "last_ordinal": 15559,
+    "size": 3501464,
+    "sha256": "c29a061ff58060b565cf3f3b9bf99565d72b9f5c35cff91ccd626b7fb33dfb00"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 7780,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 15559,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 29608293,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:01:53Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/somali/canonical.txt",
+   "dev-data/somali/index.json"
+  ],
+  "language": "somali"
+ }
+}

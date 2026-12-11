@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "kurdish",
+ "catalog_key": "kurdish",
+ "sample": false,
+ "articles": 92069,
+ "canonical_bytes": 64803471,
+ "canonical_sha256": "3545557a918d5bc67a6b5d60fc7aa221afaddaf5c3edb599569e29ea155a9055",
+ "packed_bytes": 13977086,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 4.636407832076014
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 13977086,
+   "sha256": "0a6cadc62d5e67bb5699b3c612e2a82d88052c3bb3a06215207f814bc77fbb35",
+   "articles": 92069,
+   "raw_bytes": 64803471
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 92069,
+    "first_ordinal": 0,
+    "last_ordinal": 92068,
+    "size": 20858391,
+    "sha256": "d735409b327cce52e2924e2bdd0371ac43f90d4055d784304bee5f1b25e2639b"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 46034,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 92068,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 64803471,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:12:26Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/kurdish/canonical.txt",
+   "dev-data/kurdish/index.json"
+  ],
+  "language": "kurdish"
+ }
+}

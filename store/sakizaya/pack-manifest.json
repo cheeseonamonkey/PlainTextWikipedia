@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "sakizaya",
+ "catalog_key": "sakizaya",
+ "sample": false,
+ "articles": 5625,
+ "canonical_bytes": 18027424,
+ "canonical_sha256": "55ed61d3ee1ba22dfcfe663152af4627593c9f801bd72ea6e06eccc1e806a860",
+ "packed_bytes": 4544076,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 3.9672364634746424
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 4544076,
+   "sha256": "acf71f5e47cf26302cde1dde62bd145f600a9c6df622e16d504bce9537d59b0b",
+   "articles": 5625,
+   "raw_bytes": 18027424
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 5625,
+    "first_ordinal": 0,
+    "last_ordinal": 5624,
+    "size": 1317256,
+    "sha256": "941c3b8008c334ffc4e7c6f002412b2d33470751d98da50916ac46cab901128b"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 2812,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 5624,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 18027424,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T10:57:53Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/sakizaya/canonical.txt",
+   "dev-data/sakizaya/index.json"
+  ],
+  "language": "sakizaya"
+ }
+}

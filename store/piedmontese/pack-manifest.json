@@ -1,0 +1,80 @@
+{
+ "kind": "ptw-canonical-block-store",
+ "language": "piedmontese",
+ "catalog_key": "piedmontese",
+ "sample": false,
+ "articles": 71562,
+ "canonical_bytes": 37198340,
+ "canonical_sha256": "9ce0973d73dd5f454ccfe5113b5caf6b79dfd60b2972903ff0ab774dfb463899",
+ "packed_bytes": 6268761,
+ "compression": {
+  "codec": "zstd",
+  "level": 19,
+  "block_cap_bytes": 94371840,
+  "ratio": 5.933922189727763
+ },
+ "blocks": [
+  {
+   "name": "block-0000.zst",
+   "size": 6268761,
+   "sha256": "51aa490e94cfa7ad3bf5b2c9cb64e96f6ac299c98f37a8e5af2cbaa1bf2da641",
+   "articles": 71562,
+   "raw_bytes": 37198340
+  }
+ ],
+ "index": {
+  "layout": "shards-v2",
+  "dir": "index",
+  "shards": [
+   {
+    "name": "block-0000.json",
+    "block": 0,
+    "part": 0,
+    "articles": 71562,
+    "first_ordinal": 0,
+    "last_ordinal": 71561,
+    "size": 16279891,
+    "sha256": "2bb51b884466ef7bb89c462dfe7906d52f3a852e0b39cb80383161c43e089d50"
+   }
+  ]
+ },
+ "catalog_sha256": "0d9eb5d76aea1f739d1564b2687dc48fa2249aced8ab19048a6c8044317cd08d",
+ "verification": {
+  "round_trip_pass": true,
+  "spot_checks": [
+   {
+    "ordinal": 0,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 35781,
+    "block": 0,
+    "pass": true
+   },
+   {
+    "ordinal": 71561,
+    "block": 0,
+    "pass": true
+   }
+  ],
+  "round_trip_bytes": 37198340,
+  "spot_pass": true
+ },
+ "_credit": {
+  "project": "Plain Text Wikipedia",
+  "author": "Alexander Huso",
+  "author_aliases": [
+   "ffatty",
+   "cheeseonamonkey"
+  ],
+  "orcid": "0009-0005-9369-1297",
+  "generated_at": "2026-12-09T11:02:26Z",
+  "generated_by": "pack_store.py",
+  "source_files": [
+   "dev-data/piedmontese/canonical.txt",
+   "dev-data/piedmontese/index.json"
+  ],
+  "language": "piedmontese"
+ }
+}
